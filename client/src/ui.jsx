@@ -1,13 +1,10 @@
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { UIContext } from './ui-context'
 import {
-  createContext,
-  useCallback,
-  useContext,
-  useEffect,
-  useRef,
-  useState,
-} from 'react'
-
-const UIContext = createContext(null)
+  prefersReducedMotion,
+  useInView,
+  useReducedMotion,
+} from './ui-hooks'
 
 export function UIProvider({ children }) {
   const [toast, setToast] = useState(null)
@@ -34,61 +31,21 @@ export function UIProvider({ children }) {
   )
 }
 
-export function useUI() {
-  return useContext(UIContext)
-}
-
-export function scrollToId(id) {
-  const el = document.getElementById(id)
-  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' })
-}
-
-export function useInView(options) {
-  const ref = useRef(null)
-  const [inView, setInView] = useState(false)
-
-  useEffect(() => {
-    const el = ref.current
-    if (!el) return
-    if (typeof IntersectionObserver === 'undefined') {
-      setInView(true)
-      return
-    }
-    const rect = el.getBoundingClientRect()
-    if (rect.top < window.innerHeight && rect.bottom > 0) {
-      setInView(true)
-      return
-    }
-    const io = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setInView(true)
-          io.disconnect()
-        }
-      },
-      { threshold: 0.15, rootMargin: '0px 0px -60px 0px', ...options },
-    )
-    io.observe(el)
-    return () => io.disconnect()
-  }, [options])
-
-  return [ref, inView]
-}
-
 export function Reveal({
   as: Tag = 'div',
   className = '',
   delay = 0,
+  variant = 'up',
   style,
   children,
   ...rest
 }) {
-  const [ref, inView] = useInView()
   return (
     <Tag
-      ref={ref}
-      className={`reveal ${inView ? 'in' : ''} ${className}`.trim()}
-      style={{ '--d': `${delay}ms`, ...style }}
+      className={`reveal ${className}`.trim()}
+      data-reveal={variant}
+      data-reveal-delay={delay ? String(delay) : undefined}
+      style={{ '--reveal-delay': `${delay}ms`, ...style }}
       {...rest}
     >
       {children}
@@ -98,62 +55,58 @@ export function Reveal({
 
 const COUNTER_OPTS = { threshold: 0.5 }
 
-export function Counter({ to, suffix = '', duration = 1400 }) {
+export function Counter({
+  to,
+  prefix = '',
+  suffix = '',
+  duration = 1400,
+  decimals = 0,
+}) {
+  const target = Number(to)
+  const safeTarget = Number.isFinite(target) ? target : 0
+  const reduced = useReducedMotion()
   const [ref, inView] = useInView(COUNTER_OPTS)
-  const [value, setValue] = useState(0)
+  const [value, setValue] = useState(() =>
+    prefersReducedMotion() ? safeTarget : 0,
+  )
 
   useEffect(() => {
-    if (!inView) return
+    if (reduced || !inView) return undefined
+
     let raf = 0
     const start = performance.now()
     const tick = (now) => {
       const p = Math.min((now - start) / duration, 1)
       const eased = 1 - Math.pow(1 - p, 3)
-      setValue(Math.floor(to * eased))
+      const next = safeTarget * eased
+      setValue(decimals ? Number(next.toFixed(decimals)) : Math.floor(next))
       if (p < 1) raf = requestAnimationFrame(tick)
-      else setValue(to)
+      else setValue(safeTarget)
     }
     raf = requestAnimationFrame(tick)
-    const fallback = window.setTimeout(() => setValue(to), duration + 500)
+    const fallback = window.setTimeout(
+      () => setValue(safeTarget),
+      duration + 500,
+    )
     return () => {
       cancelAnimationFrame(raf)
       window.clearTimeout(fallback)
     }
-  }, [inView, to, duration])
+  }, [inView, safeTarget, duration, decimals, reduced])
+
+  const shown = reduced ? safeTarget : value
+  const formatted = decimals
+    ? shown.toLocaleString('fr-FR', {
+        minimumFractionDigits: decimals,
+        maximumFractionDigits: decimals,
+      })
+    : shown.toLocaleString('fr-FR')
 
   return (
     <span ref={ref}>
-      {value.toLocaleString('fr-FR')}
+      {prefix}
+      {formatted}
       {suffix}
     </span>
   )
-}
-
-export function useScrolled(threshold = 10) {
-  const [scrolled, setScrolled] = useState(false)
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > threshold)
-    onScroll()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
-  }, [threshold])
-  return scrolled
-}
-
-export function useActiveSection(ids) {
-  const [active, setActive] = useState(ids[0])
-  useEffect(() => {
-    const onScroll = () => {
-      let current = ids[0]
-      for (const id of ids) {
-        const el = document.getElementById(id)
-        if (el && window.scrollY >= el.offsetTop - 220) current = id
-      }
-      setActive(current)
-    }
-    onScroll()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
-  }, [ids])
-  return active
 }

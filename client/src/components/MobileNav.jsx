@@ -1,4 +1,5 @@
-import { scrollToId, useActiveSection } from '../ui'
+import { Link } from '../router'
+import { scrollToId, useActiveSection } from '../ui-hooks'
 import Icon from './Icon'
 
 const items = [
@@ -32,6 +33,12 @@ export default function MobileNav() {
           {it.label}
         </a>
       ))}
+      <Link to="/communaute">
+        <span>
+          <Icon name="message" size={18} />
+        </span>
+        Communauté
+      </Link>
     </nav>
   )
 }

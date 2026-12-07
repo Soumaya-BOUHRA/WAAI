@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { dossiers } from '../data'
-import { Reveal, useUI } from '../ui'
+import { Reveal } from '../ui'
+import { useUI } from '../ui-hooks'
 import Icon from './Icon'
 
 const cats = [
@@ -80,8 +81,8 @@ export default function Dossiers({ query }) {
           <Reveal
             as="article"
             key={d.title}
-            delay={(i % 4) * 80}
-            className="dossier"
+            delay={(i % 4) * 120}
+            className={`dossier${i === 0 ? ' is-feature' : ''}`}
           >
             <div className="d-img" style={{ background: d.grad }}>
               <span>

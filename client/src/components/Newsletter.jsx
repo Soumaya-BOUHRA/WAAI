@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import { Reveal, useUI } from '../ui'
+import { Reveal } from '../ui'
+import { useUI } from '../ui-hooks'
 
 export default function Newsletter() {
   const { notify } = useUI()

@@ -1,4 +1,4 @@
-import { useUI } from '../ui'
+import { useUI } from '../ui-hooks'
 
 export default function Toast() {
   const { toast } = useUI()

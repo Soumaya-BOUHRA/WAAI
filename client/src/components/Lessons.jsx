@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { fetchLessons, formatDate } from '../api'
-import { Reveal, useUI } from '../ui'
+import { Reveal } from '../ui'
+import { useUI } from '../ui-hooks'
 import Icon from './Icon'
 
 const categoryLabels = {
@@ -107,7 +108,7 @@ export default function Lessons({ lang }) {
           <Reveal
             as="article"
             key={lesson.slug}
-            delay={(i % 3) * 70}
+            delay={(i % 3) * 120}
             className="lesson-card"
           >
             <div className="lesson-top">

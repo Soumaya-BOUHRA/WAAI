@@ -3,6 +3,7 @@ import bcrypt from 'bcryptjs';
 
 const ROLES = ['citizen', 'moderator', 'admin'];
 const LANGUAGES = ['ar', 'fr'];
+const PROVIDERS = ['local', 'google'];
 const BCRYPT_ROUNDS = 12;
 
 const userSchema = new mongoose.Schema(
@@ -12,6 +13,18 @@ const userSchema = new mongoose.Schema(
       required: [true, 'Le nom est requis.'],
       trim: true,
       maxlength: 80,
+    },
+    firstName: {
+      type: String,
+      trim: true,
+      maxlength: 60,
+      default: '',
+    },
+    lastName: {
+      type: String,
+      trim: true,
+      maxlength: 60,
+      default: '',
     },
     displayName: {
       type: String,
@@ -29,8 +42,31 @@ const userSchema = new mongoose.Schema(
     },
     password: {
       type: String,
-      required: [true, 'Le mot de passe est requis.'],
+      required: function requiredPassword() {
+        return this.provider !== 'google' && !this.googleId;
+      },
       select: false,
+    },
+    googleId: {
+      type: String,
+      default: undefined,
+    },
+    provider: {
+      type: String,
+      enum: PROVIDERS,
+      default: 'local',
+    },
+    avatarUrl: {
+      type: String,
+      trim: true,
+      maxlength: 2048,
+      default: '',
+    },
+    bio: {
+      type: String,
+      trim: true,
+      maxlength: 280,
+      default: '',
     },
     role: {
       type: String,
@@ -42,12 +78,43 @@ const userSchema = new mongoose.Schema(
       enum: LANGUAGES,
       default: 'ar',
     },
+    lastLoginAt: {
+      type: Date,
+      default: null,
+    },
+    termsAcceptedAt: {
+      type: Date,
+      default: null,
+    },
+    favorites: [
+      {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'Lesson',
+      },
+    ],
+    completedLessons: [
+      {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'Lesson',
+      },
+    ],
+    viewedLessons: [
+      {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'Lesson',
+      },
+    ],
+    achievements: {
+      type: [String],
+      default: [],
+    },
   },
   {
     timestamps: true,
     toJSON: {
       transform(_doc, ret) {
         delete ret.password;
+        delete ret.googleId;
         delete ret.__v;
         return ret;
       },
@@ -55,8 +122,10 @@ const userSchema = new mongoose.Schema(
   },
 );
 
+userSchema.index({ googleId: 1 }, { unique: true, sparse: true });
+
 userSchema.pre('save', async function hashPassword(next) {
-  if (!this.isModified('password')) {
+  if (!this.password || !this.isModified('password')) {
     return next();
   }
 
@@ -70,11 +139,15 @@ userSchema.pre('save', async function hashPassword(next) {
 });
 
 userSchema.methods.comparePassword = function comparePassword(candidate) {
+  if (!this.password || typeof candidate !== 'string') {
+    return Promise.resolve(false);
+  }
   return bcrypt.compare(candidate, this.password);
 };
 
 export const USER_ROLES = ROLES;
 export const USER_LANGUAGES = LANGUAGES;
+export const USER_PROVIDERS = PROVIDERS;
 
 const User = mongoose.models.User || mongoose.model('User', userSchema);
 

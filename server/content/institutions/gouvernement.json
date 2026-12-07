@@ -1,0 +1,93 @@
+{
+  "slug": "gouvernement",
+  "kind": "institution",
+  "parent": null,
+  "order": 3,
+  "icon": "building",
+  "name": {
+    "fr": "Le Gouvernement",
+    "ar": "الحكومة"
+  },
+  "tagline": {
+    "fr": "L’organe qui conduit la politique générale de l’État et met en œuvre les lois à travers les ministères.",
+    "ar": "الجهاز الذي يقود السياسة العامة للدولة وينفذ القوانين عبر الوزارات."
+  },
+  "definition": {
+    "fr": "Le Gouvernement est l’organe exécutif chargé de conduire la politique générale du pays. Il prépare et applique les décisions publiques, coordonne les ministères et rend compte de son action devant le Parlement selon les règles constitutionnelles.",
+    "ar": "الحكومة هي الجهاز التنفيذي المكلف بقيادة السياسة العامة للبلاد. تعد القرارات العمومية وتطبقها، وتنسق بين الوزارات، وتقدم حسابات عملها أمام البرلمان وفق القواعد الدستورية."
+  },
+  "role": {
+    "fr": "Le Gouvernement élabore des projets de loi, prend des décisions réglementaires et gère l’administration. Il conduit les politiques sectorielles comme l’éducation, la santé, l’équipement ou l’emploi, et assure la continuité des services publics.",
+    "ar": "تعد الحكومة مشاريع القوانين، وتتخذ قرارات تنظيمية، وتدبر الإدارة. وتقود السياسات القطاعية مثل التعليم والصحة والتجهيز والتشغيل، وتضمن استمرارية الخدمات العمومية."
+  },
+  "stakes": {
+    "fr": "Les choix du Gouvernement ont un effet direct sur les services publics et sur la vie quotidienne. Les enjeux portent sur la transparence des décisions, l’efficacité de l’administration, l’évaluation des politiques publiques et la reddition de comptes.",
+    "ar": "لخيارات الحكومة أثر مباشر على الخدمات العمومية والحياة اليومية. وتتعلق الرهانات بشفافية القرارات، ونجاعة الإدارة، وتقييم السياسات العمومية، وتقديم الحسابات."
+  },
+  "limits": {
+    "fr": "Le Gouvernement agit dans le cadre des lois et sous le contrôle du Parlement et des juridictions compétentes. Il ne peut pas modifier seul la Constitution ni se substituer aux décisions de justice. Son action est aussi encadrée par les procédures administratives et budgétaires.",
+    "ar": "تعمل الحكومة في إطار القوانين وتحت رقابة البرلمان والجهات القضائية المختصة. ولا يمكنها تعديل الدستور وحدها ولا الحلول محل القرارات القضائية. كما يخضع عملها للإجراءات الإدارية والميزانياتية."
+  },
+  "topics": [
+    {
+      "slug": "politiques-publiques",
+      "label": {
+        "fr": "Politiques publiques",
+        "ar": "السياسات العمومية"
+      },
+      "body": {
+        "fr": "Une politique publique est un ensemble d’objectifs et de mesures adoptés pour traiter un problème collectif. Elle peut concerner l’école, la santé, l’eau, les transports ou l’emploi. Son élaboration associe généralement plusieurs administrations et fait l’objet d’un suivi.",
+        "ar": "السياسة العمومية مجموعة من الأهداف والتدابير المعتمدة لمعالجة مشكلة جماعية. وقد تتعلق بالمدرسة أو الصحة أو الماء أو النقل أو التشغيل. ويشارك في إعدادها عادة عدة إدارات، وتخضع للتتبع."
+      },
+      "sources": []
+    },
+    {
+      "slug": "services-publics",
+      "label": {
+        "fr": "Services publics",
+        "ar": "الخدمات العمومية"
+      },
+      "body": {
+        "fr": "Les services publics sont les prestations assurées par l’État ou par d’autres organismes publics pour répondre à des besoins collectifs. Ils obéissent à des règles de continuité, d’égalité d’accès et d’adaptation aux usagers. Leur organisation varie selon les secteurs.",
+        "ar": "الخدمات العمومية هي الخدمات التي تؤمنها الدولة أو هيئات عمومية أخرى لتلبية حاجات جماعية. وتخضع لقواعد الاستمرارية والمساواة في الولوج والتلاؤم مع المرتفقين. ويتفاوت تنظيمها حسب القطاعات."
+      },
+      "sources": []
+    }
+  ],
+  "reality": {
+    "findings": [],
+    "viewpoints": [],
+    "note": {
+      "fr": "",
+      "ar": ""
+    }
+  },
+  "keyTerms": [
+    {
+      "term": {
+        "fr": "Politique générale",
+        "ar": "السياسة العامة"
+      },
+      "meaning": {
+        "fr": "Orientation d’ensemble que le Gouvernement donne à l’action de l’État.",
+        "ar": "التوجه العام الذي تعطيه الحكومة لعمل الدولة."
+      }
+    },
+    {
+      "term": {
+        "fr": "Administration",
+        "ar": "الإدارة"
+      },
+      "meaning": {
+        "fr": "Ensemble des services chargés de préparer et d’appliquer les décisions publiques.",
+        "ar": "مجموع المصالح المكلفة بإعداد القرارات العمومية وتطبيقها."
+      }
+    }
+  ],
+  "sources": [],
+  "related": ["parlement", "constitution", "justice"],
+  "lessons": ["institutions-publiques-reperes", "enjeux-sociaux-reperes"],
+  "needsReview": true,
+  "lastReviewedAt": null,
+  "status": "published"
+}

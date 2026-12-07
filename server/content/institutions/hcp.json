@@ -1,0 +1,93 @@
+{
+  "slug": "hcp",
+  "kind": "institution",
+  "parent": "institutions-de-gouvernance",
+  "order": 5,
+  "icon": "trending-up",
+  "name": {
+    "fr": "HCP",
+    "ar": "المندوبية السامية للتخطيط"
+  },
+  "tagline": {
+    "fr": "L’institution publique chargée de produire des statistiques et des études sur la population et l’économie.",
+    "ar": "المؤسسة العمومية المكلفة بإنتاج الإحصاءات والدراسات حول السكان والاقتصاد."
+  },
+  "definition": {
+    "fr": "Le HCP est une institution publique spécialisée dans la statistique et les études économiques et sociales. Il réalise des recensements, des enquêtes et des analyses qui servent de référence pour décrire la situation du pays.",
+    "ar": "المندوبية السامية للتخطيط مؤسسة عمومية متخصصة في الإحصاء والدراسات الاقتصادية والاجتماعية. تنجز إحصاءات سكانية وبحوثاً وتحليلات تُستخدم مرجعاً لوصف وضع البلاد."
+  },
+  "role": {
+    "fr": "Le HCP produit des données sur la population, l’emploi, les conditions de vie ou l’économie. Il publie des études et des indicateurs et contribue à l’évaluation des politiques publiques. Ses travaux sont utilisés par les administrations, les chercheurs et le public.",
+    "ar": "تنتج المندوبية معطيات حول السكان والتشغيل وظروف العيش والاقتصاد. وتنشر دراسات ومؤشرات وتساهم في تقييم السياسات العمومية. ويستخدم أعمالها الإدارات والباحثون والجمهور."
+  },
+  "stakes": {
+    "fr": "Les statistiques officielles sont utiles pour comprendre les tendances sociales et économiques. Les enjeux portent sur la rigueur méthodologique, la transparence des sources et la bonne interprétation des chiffres, qui doivent toujours être replacés dans leur contexte.",
+    "ar": "تُفيد الإحصاءات الرسمية في فهم الاتجاهات الاجتماعية والاقتصادية. وتتعلق الرهانات بالدقة المنهجية، وشفافية المصادر، وحسن تفسير الأرقام التي ينبغي دائماً وضعها في سياقها."
+  },
+  "limits": {
+    "fr": "Le HCP ne décide pas des politiques publiques et ne remplace pas les autres administrations. Il produit des données selon des méthodes et des calendriers propres. Un chiffre doit être lu avec sa définition, sa période et sa source pour éviter les contresens.",
+    "ar": "لا تقرر المندوبية السياسات العمومية ولا تحل محل الإدارات الأخرى. بل تنتج معطيات وفق مناهج ومواعيد خاصة. وينبغي قراءة الرقم مع تعريفه وفترته ومصدره لتجنب سوء الفهم."
+  },
+  "topics": [
+    {
+      "slug": "recensement",
+      "label": {
+        "fr": "Recensement",
+        "ar": "الإحصاء العام"
+      },
+      "body": {
+        "fr": "Le recensement est une opération de collecte d’informations sur la population à un moment donné. Il permet de connaître la structure démographique et sert de base à de nombreuses statistiques. Ses résultats sont publiés selon des règles méthodologiques.",
+        "ar": "الإحصاء العام عملية لجمع معلومات عن السكان في لحظة معينة. ويتيح معرفة البنية الديموغرافية ويُستخدم أساساً لعديد من الإحصاءات. وتُنشر نتائجه وفق قواعد منهجية."
+      },
+      "sources": []
+    },
+    {
+      "slug": "indicateurs",
+      "label": {
+        "fr": "Indicateurs",
+        "ar": "المؤشرات"
+      },
+      "body": {
+        "fr": "Un indicateur est une mesure qui résume une réalité complexe, comme le chômage ou le niveau de vie. Il doit être accompagné de sa définition et de sa méthode de calcul. Comparer des indicateurs suppose de vérifier qu’ils portent sur la même période et la même population.",
+        "ar": "المؤشر قياس يلخص واقعاً مركباً، مثل البطالة أو مستوى العيش. وينبغي أن يُرفق بتعريفه وطريقة حسابه. وتقتضي مقارنة المؤشرات التحقق من أنها تتعلق بالفترة نفسها والسكان نفسهم."
+      },
+      "sources": []
+    }
+  ],
+  "reality": {
+    "findings": [],
+    "viewpoints": [],
+    "note": {
+      "fr": "",
+      "ar": ""
+    }
+  },
+  "keyTerms": [
+    {
+      "term": {
+        "fr": "Statistique officielle",
+        "ar": "إحصاء رسمي"
+      },
+      "meaning": {
+        "fr": "Donnée produite par une institution publique selon une méthode définie.",
+        "ar": "معطى تنتجه مؤسسة عمومية وفق منهجية محددة."
+      }
+    },
+    {
+      "term": {
+        "fr": "Indicateur",
+        "ar": "مؤشر"
+      },
+      "meaning": {
+        "fr": "Mesure synthétique utilisée pour décrire une situation.",
+        "ar": "قياس تركيبي يُستخدم لوصف وضع."
+      }
+    }
+  ],
+  "sources": [],
+  "related": ["institutions-de-gouvernance", "bank-al-maghrib"],
+  "lessons": ["economie-notions-de-base", "verifier-une-information"],
+  "needsReview": true,
+  "lastReviewedAt": null,
+  "status": "published"
+}

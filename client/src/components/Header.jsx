@@ -1,46 +1,151 @@
-import { useState } from 'react'
-import { LOGO_URL, navLinks } from '../data'
-import { scrollToId, useActiveSection, useScrolled, useUI } from '../ui'
+import { useEffect, useRef, useState } from 'react'
+import { LOGO_URL } from '../data'
+import { useScrolled, useActiveSection, useUI } from '../ui-hooks'
+import { Link } from '../router'
+import { useLocation } from '../router-hooks'
+import { useAuth } from '../auth-hooks'
+import { useLang } from '../i18n-hooks'
+import { useTheme } from '../theme-hooks'
 import Icon from './Icon'
 
 const sectionIds = [
   'accueil',
   'institutions',
   'verifier',
+  'dossiers',
   'lecons',
   'quiz',
+  'droits',
   'initiatives',
   'methodologie',
 ]
 
-const mobileLinks = [
-  { id: 'institutions', icon: 'landmark', label: 'Institutions' },
-  { id: 'verifier', icon: 'search', label: 'Vérifier une info' },
-  { id: 'lecons', icon: 'book-open', label: 'Leçons publiées' },
-  { id: 'quiz', icon: 'brain', label: 'Quiz esprit critique' },
-  { id: 'droits', icon: 'scale', label: 'Droits & Démarches' },
-  { id: 'initiatives', icon: 'users', label: 'Initiatives citoyennes' },
-  { id: 'methodologie', icon: 'shield-check', label: 'Méthodologie' },
+const menuLinks = [
+  { id: 'accueil', icon: 'house', key: 'common.home' },
+  { id: 'institutions', icon: 'landmark', key: 'nav.institutions' },
+  { id: 'lecons', icon: 'book-open', key: 'nav.lessons' },
+  { id: 'verifier', icon: 'search', key: 'nav.verify' },
+  { id: 'dossiers', icon: 'file-text', key: 'nav.dossiers' },
+  { id: 'droits', icon: 'scale', key: 'nav.rights' },
+  { id: 'quiz', icon: 'brain', key: 'nav.quiz' },
+  { id: 'initiatives', icon: 'users', key: 'nav.initiatives' },
+  { id: 'methodologie', icon: 'shield-check', key: 'nav.methodology' },
 ]
+
+const focusableSelector =
+  'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
 
 export default function Header({ lang, setLang }) {
   const scrolled = useScrolled(8)
   const active = useActiveSection(sectionIds)
   const [menuOpen, setMenuOpen] = useState(false)
   const { notify } = useUI()
+  const { t, lang: contextLang, setLang: contextSetLang } = useLang()
+  const { user, isAuthenticated, logout } = useAuth()
+  const { pathname } = useLocation()
+  const { isDark, toggleTheme } = useTheme()
 
-  const handleLang = (l) => {
-    setLang(l)
-    if (l === 'ar') {
+  const currentLang = lang || contextLang
+  const changeLang = setLang || contextSetLang
+  const themeLabel =
+    currentLang === 'ar'
+      ? isDark
+        ? 'الوضع الفاتح'
+        : 'الوضع الداكن'
+      : isDark
+        ? 'Mode clair'
+        : 'Mode sombre'
+  const accountName =
+    user?.firstName || user?.name || user?.email || t('common.dashboard')
+  const panelId = 'waai-navigation-panel'
+
+  const panelRef = useRef(null)
+  const buttonRef = useRef(null)
+
+  const closeMenu = () => setMenuOpen(false)
+
+  useEffect(() => {
+    if (!menuOpen) return undefined
+
+    const panel = panelRef.current
+    const button = buttonRef.current
+    const previousOverflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+
+    const focusables = () =>
+      Array.from(panel?.querySelectorAll(focusableSelector) || []).filter(
+        (el) => el.offsetParent !== null || el === document.activeElement,
+      )
+
+    const onKeyDown = (event) => {
+      if (event.key === 'Escape') {
+        event.preventDefault()
+        closeMenu()
+        return
+      }
+
+      if (event.key !== 'Tab') return
+
+      const items = focusables()
+      if (items.length === 0) {
+        event.preventDefault()
+        return
+      }
+
+      const first = items[0]
+      const last = items[items.length - 1]
+      const activeEl = document.activeElement
+
+      if (event.shiftKey) {
+        if (activeEl === first || !panel?.contains(activeEl)) {
+          event.preventDefault()
+          last.focus()
+        }
+      } else if (activeEl === last || !panel?.contains(activeEl)) {
+        event.preventDefault()
+        first.focus()
+      }
+    }
+
+    const onPointerDown = (event) => {
+      const target = event.target
+      if (panel?.contains(target)) return
+      if (buttonRef.current?.contains(target)) return
+      closeMenu()
+    }
+
+    document.addEventListener('keydown', onKeyDown)
+    document.addEventListener('mousedown', onPointerDown)
+    document.addEventListener('touchstart', onPointerDown, { passive: true })
+
+    const frame = window.requestAnimationFrame(() => {
+      focusables()[0]?.focus()
+    })
+
+    return () => {
+      window.cancelAnimationFrame(frame)
+      document.removeEventListener('keydown', onKeyDown)
+      document.removeEventListener('mousedown', onPointerDown)
+      document.removeEventListener('touchstart', onPointerDown)
+      document.body.style.overflow = previousOverflow
+      button?.focus()
+    }
+  }, [menuOpen])
+
+  const handleLang = (next) => {
+    changeLang(next)
+    if (next === 'ar') {
       notify('تم التبديل إلى العربية — مرحباً بك في وعي !')
     } else {
       notify('Bienvenue sur WAAI — version française activée.')
     }
   }
 
-  const go = (id) => {
-    setMenuOpen(false)
-    scrollToId(id)
+  const linkTo = (id) => {
+    if (id === 'accueil') {
+      return pathname === '/accueil' ? '#accueil' : '/accueil'
+    }
+    return pathname === '/accueil' ? `#${id}` : `/accueil#${id}`
   }
 
   return (
@@ -59,13 +164,10 @@ export default function Header({ lang, setLang }) {
 
       <header className={scrolled ? 'scrolled' : ''}>
         <div className="nav">
-          <a
-            href="#accueil"
+          <Link
+            to={pathname === '/accueil' ? '#accueil' : '/accueil'}
             className="logo"
-            onClick={(e) => {
-              e.preventDefault()
-              go('accueil')
-            }}
+            aria-label="WAAI"
           >
             <span className="logo-img">
               <img src={LOGO_URL} alt="WAAI" />
@@ -79,50 +181,102 @@ export default function Header({ lang, setLang }) {
               </span>
               <small>CONSCIENCE • MAROC</small>
             </span>
-          </a>
+          </Link>
 
-          <nav className="links">
-            {navLinks.map((l) => (
-              <a
-                key={l.id}
-                href={`#${l.id}`}
-                className={active === l.id ? 'active' : ''}
-                onClick={(e) => {
-                  e.preventDefault()
-                  go(l.id)
-                }}
-              >
-                {l.label}
-              </a>
-            ))}
-          </nav>
+          <div className="links">
+            <Link
+              to="/institutions"
+              className={pathname.startsWith('/institutions') ? 'active' : ''}
+            >
+              {t('nav.institutions')}
+            </Link>
+            <Link
+              to={linkTo('verifier')}
+              className={active === 'verifier' ? 'active' : ''}
+            >
+              {t('nav.verify')}
+            </Link>
+            <Link to={linkTo('lecons')} className={active === 'lecons' ? 'active' : ''}>
+              {t('nav.lessons')}
+            </Link>
+            <Link to={linkTo('dossiers')} className={active === 'dossiers' ? 'active' : ''}>
+              {t('nav.dossiers')}
+            </Link>
+            <Link
+              to={linkTo('methodologie')}
+              className={active === 'methodologie' ? 'active' : ''}
+            >
+              {t('nav.methodology')}
+            </Link>
+            <Link
+              to="/communaute"
+              className={`nav-community${pathname.startsWith('/communaute') ? ' active' : ''}`}
+            >
+              <Icon name="users" size={15} />
+              {t('nav.community')}
+            </Link>
+          </div>
 
           <div className="nav-actions">
-            <div className="lang">
+            {isAuthenticated ? (
+              <span className="nav-account">
+                <Link to="/dashboard" className="nav-user-name">
+                  {accountName}
+                </Link>
+                <button
+                  type="button"
+                  className="nav-logout"
+                  onClick={() => logout()}
+                >
+                  <Icon name="log-out" size={16} />
+                  <span>{t('nav.logout')}</span>
+                </button>
+              </span>
+            ) : (
+              <Link to="/connexion" className="nav-login">
+                <Icon name="user" size={16} />
+                <span>{t('nav.login')}</span>
+              </Link>
+            )}
+
+            <button
+              type="button"
+              className="theme-toggle"
+              onClick={toggleTheme}
+              aria-label={themeLabel}
+              title={themeLabel}
+              aria-pressed={isDark}
+            >
+              <Icon name={isDark ? 'sun' : 'moon'} size={17} />
+            </button>
+
+            <div className="lang" role="group" aria-label={t('common.language')}>
               <button
-                className={lang === 'fr' ? 'on' : ''}
+                type="button"
+                className={currentLang === 'fr' ? 'on' : ''}
                 onClick={() => handleLang('fr')}
+                aria-pressed={currentLang === 'fr'}
               >
                 FR
               </button>
               <button
-                className={lang === 'ar' ? 'on' : ''}
+                type="button"
+                className={currentLang === 'ar' ? 'on' : ''}
                 onClick={() => handleLang('ar')}
+                aria-pressed={currentLang === 'ar'}
               >
                 عربي
               </button>
             </div>
+
             <button
-              className="btn btn-red nav-verify"
-              onClick={() => go('verifier')}
-            >
-              <Icon name="check" size={16} /> Vérifier une info
-            </button>
-            <button
+              ref={buttonRef}
+              type="button"
               className={`burger ${menuOpen ? 'open' : ''}`}
-              onClick={() => setMenuOpen((v) => !v)}
-              aria-label="Menu"
+              onClick={() => setMenuOpen((value) => !value)}
+              aria-label={menuOpen ? t('nav.closeMenu') : t('nav.openMenu')}
               aria-expanded={menuOpen}
+              aria-controls={panelId}
             >
               <span />
               <span />
@@ -131,14 +285,48 @@ export default function Header({ lang, setLang }) {
           </div>
         </div>
 
-        <div className={`mobile-menu ${menuOpen ? 'show' : ''}`}>
-          {mobileLinks.map((link) => (
-            <a key={link.id} onClick={() => go(link.id)}>
-              <Icon name={link.icon} size={18} />
-              {link.label}
-            </a>
-          ))}
-        </div>
+        <nav
+          ref={panelRef}
+          id={panelId}
+          className={`menu-panel ${menuOpen ? 'open' : ''}`}
+          aria-label={t('nav.menu')}
+          aria-hidden={!menuOpen}
+        >
+          <ul className="menu-list">
+            {menuLinks.map((link) => (
+              <li key={link.id}>
+                <Link
+                  to={linkTo(link.id)}
+                  className={active === link.id ? 'active' : ''}
+                  aria-current={active === link.id ? 'page' : undefined}
+                  onClick={closeMenu}
+                >
+                  <Icon name={link.icon} size={18} />
+                  <span>{t(link.key)}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+
+          <Link to="/communaute" className="menu-verify" onClick={closeMenu}>
+            <Icon name="users" size={18} />
+            <span>{t('nav.community')}</span>
+          </Link>
+
+          <Link to="/institutions" className="menu-verify" onClick={closeMenu}>
+            <Icon name="landmark" size={18} />
+            <span>{t('inst.all')}</span>
+          </Link>
+
+          <Link
+            to={pathname === '/accueil' ? '#verifier' : '/accueil#verifier'}
+            className="menu-verify"
+            onClick={closeMenu}
+          >
+            <Icon name="check" size={18} />
+            <span>{t('nav.verifyInfo')}</span>
+          </Link>
+        </nav>
       </header>
     </>
   )

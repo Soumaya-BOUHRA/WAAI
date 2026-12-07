@@ -1,0 +1,103 @@
+{
+  "slug": "parlement",
+  "kind": "institution",
+  "parent": null,
+  "order": 2,
+  "icon": "landmark",
+  "name": {
+    "fr": "Le Parlement",
+    "ar": "البرلمان"
+  },
+  "tagline": {
+    "fr": "L’institution qui représente les citoyens, débat et vote les lois, et contrôle l’action du gouvernement.",
+    "ar": "المؤسسة التي تمثل المواطنين وتناقش القوانين وتصوت عليها وتراقب عمل الحكومة."
+  },
+  "definition": {
+    "fr": "Le Parlement est l’institution législative. Il est composé de chambres qui représentent les citoyens et les collectivités. Il examine les projets et propositions de loi, vote le budget de l’État et exerce un contrôle politique sur le gouvernement.",
+    "ar": "البرلمان هو المؤسسة التشريعية. يتكون من غرف تمثل المواطنين والجماعات الترابية. ويدرس مشاريع ومقترحات القوانين، ويصوت على ميزانية الدولة، ويمارس رقابة سياسية على الحكومة."
+  },
+  "role": {
+    "fr": "Le Parlement débat des textes, les amende et les vote. Il examine le budget annuel, pose des questions au gouvernement et peut créer des commissions d’enquête selon les règles prévues. Ses travaux sont organisés par des procédures et des règlements internes.",
+    "ar": "يناقش البرلمان النصوص ويعدلها ويصوت عليها. ويدرس الميزانية السنوية، ويوجه أسئلة إلى الحكومة، ويمكنه تشكيل لجان تقصٍّ حسب القواعد المقررة. وتنظم أشغاله إجراءات وأنظمة داخلية."
+  },
+  "stakes": {
+    "fr": "Le Parlement est un lieu où les choix publics sont débattus et votés. Les enjeux portent sur la représentation des citoyens, la qualité du débat législatif, le suivi de l’application des lois et la possibilité pour le public de comprendre les décisions.",
+    "ar": "البرلمان فضاء لمناقشة الخيارات العامة والتصويت عليها. وتتعلق الرهانات بتمثيل المواطنين، وجودة النقاش التشريعي، وتتبع تطبيق القوانين، وإمكانية فهم الجمهور للقرارات."
+  },
+  "limits": {
+    "fr": "Le Parlement ne gouverne pas directement et ne rend pas la justice. Son action s’inscrit dans un cadre constitutionnel qui répartit les compétences et prévoit des contrôles. Les textes qu’il adopte doivent respecter la Constitution et suivre les procédures prévues.",
+    "ar": "لا يحكم البرلمان مباشرة ولا يفصل في القضايا. بل يندرج عمله في إطار دستوري يوزع الاختصاصات وينص على رقابات. ويتعين أن تحترم النصوص التي يقرها الدستور وأن تتبع الإجراءات المقررة."
+  },
+  "topics": [
+    {
+      "slug": "vote-des-lois",
+      "label": {
+        "fr": "Vote des lois",
+        "ar": "التصويت على القوانين"
+      },
+      "body": {
+        "fr": "Le vote des lois suit un parcours qui comprend généralement le dépôt du texte, son examen en commission, la discussion en séance et le vote. Le texte adopté est ensuite transmis pour la suite de la procédure prévue. Le public peut suivre les étapes lorsque les informations sont publiées.",
+        "ar": "يتبع التصويت على القوانين مساراً يشمل عادة إيداع النص، ودراسته في اللجنة، ومناقشته في الجلسة، ثم التصويت. ويُحال النص المعتمد بعد ذلك لاستكمال الإجراءات المقررة. ويمكن للجمهور متابعة المراحل عندما تُنشر المعلومات."
+      },
+      "sources": []
+    },
+    {
+      "slug": "questions-au-gouvernement",
+      "label": {
+        "fr": "Questions au gouvernement",
+        "ar": "أسئلة إلى الحكومة"
+      },
+      "body": {
+        "fr": "Les parlementaires peuvent interroger le gouvernement sur ses politiques et sa gestion. Ces questions permettent de rendre compte publiquement de certains choix et de demander des explications. Les modalités et la publicité de ces échanges dépendent des règles de chaque chambre.",
+        "ar": "يمكن للبرلمانيين مساءلة الحكومة حول سياساتها وتدبيرها. وتتيح هذه الأسئلة تقديم حسابات علنية حول بعض الخيارات وطلب توضيحات. وتتوقف كيفية هذه المبادلات وعلنيتها على قواعد كل غرفة."
+      },
+      "sources": []
+    }
+  ],
+  "reality": {
+    "findings": [],
+    "viewpoints": [],
+    "note": {
+      "fr": "",
+      "ar": ""
+    }
+  },
+  "keyTerms": [
+    {
+      "term": {
+        "fr": "Projet de loi",
+        "ar": "مشروع قانون"
+      },
+      "meaning": {
+        "fr": "Texte présenté par le gouvernement en vue de son adoption.",
+        "ar": "نص تقدمه الحكومة قصد اعتماده."
+      }
+    },
+    {
+      "term": {
+        "fr": "Proposition de loi",
+        "ar": "مقترح قانون"
+      },
+      "meaning": {
+        "fr": "Texte présenté par des parlementaires.",
+        "ar": "نص يقدمه برلمانيون."
+      }
+    },
+    {
+      "term": {
+        "fr": "Commission",
+        "ar": "لجنة"
+      },
+      "meaning": {
+        "fr": "Groupe de travail chargé d’examiner un texte en détail.",
+        "ar": "فريق عمل مكلف بدراسة نص بالتفصيل."
+      }
+    }
+  ],
+  "sources": [],
+  "related": ["constitution", "gouvernement", "justice"],
+  "lessons": ["institutions-publiques-reperes"],
+  "needsReview": true,
+  "lastReviewedAt": null,
+  "status": "published"
+}

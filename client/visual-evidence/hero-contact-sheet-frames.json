@@ -1,0 +1,118 @@
+{
+  "desktopFrames": [
+    {
+      "file": "frame-00023.jpg",
+      "wall": 1796334600648,
+      "chromeTimestamp": 1796334600.505875,
+      "requested": -108,
+      "actual": -108.125
+    },
+    {
+      "file": "frame-00025.jpg",
+      "wall": 1796334600838,
+      "chromeTimestamp": 1796334600.705867,
+      "requested": 92,
+      "actual": 91.866943359375
+    },
+    {
+      "file": "frame-00028.jpg",
+      "wall": 1796334600988,
+      "chromeTimestamp": 1796334600.889193,
+      "requested": 275,
+      "actual": 275.193115234375
+    },
+    {
+      "file": "frame-00030.jpg",
+      "wall": 1796334601113,
+      "chromeTimestamp": 1796334601.005855,
+      "requested": 392,
+      "actual": 391.85498046875
+    },
+    {
+      "file": "frame-00033.jpg",
+      "wall": 1796334601295,
+      "chromeTimestamp": 1796334601.155849,
+      "requested": 542,
+      "actual": 541.848876953125
+    },
+    {
+      "file": "frame-00036.jpg",
+      "wall": 1796334601519,
+      "chromeTimestamp": 1796334601.339175,
+      "requested": 725,
+      "actual": 725.175048828125
+    },
+    {
+      "file": "frame-00039.jpg",
+      "wall": 1796334601701,
+      "chromeTimestamp": 1796334601.555833,
+      "requested": 942,
+      "actual": 941.8330078125
+    },
+    {
+      "file": "frame-00043.jpg",
+      "wall": 1796334601972,
+      "chromeTimestamp": 1796334601.789157,
+      "requested": 1175,
+      "actual": 1175.156982421875
+    }
+  ],
+  "mobileFrames": [
+    {
+      "file": "frame-00056.jpg",
+      "wall": 1796334605237,
+      "chromeTimestamp": 1796334605.189021,
+      "requested": -175,
+      "actual": -174.97900390625
+    },
+    {
+      "file": "frame-00061.jpg",
+      "wall": 1796334605429,
+      "chromeTimestamp": 1796334605.372347,
+      "requested": 8,
+      "actual": 8.34716796875
+    },
+    {
+      "file": "frame-00062.jpg",
+      "wall": 1796334605680,
+      "chromeTimestamp": 1796334605.639003,
+      "requested": 275,
+      "actual": 275.0029296875
+    },
+    {
+      "file": "frame-00070.jpg",
+      "wall": 1796334605856,
+      "chromeTimestamp": 1796334605.805663,
+      "requested": 442,
+      "actual": 441.6630859375
+    },
+    {
+      "file": "frame-00076.jpg",
+      "wall": 1796334606187,
+      "chromeTimestamp": 1796334605.955657,
+      "requested": 592,
+      "actual": 591.656982421875
+    },
+    {
+      "file": "frame-00078.jpg",
+      "wall": 1796334606254,
+      "chromeTimestamp": 1796334606.138983,
+      "requested": 775,
+      "actual": 774.98291015625
+    },
+    {
+      "file": "frame-00081.jpg",
+      "wall": 1796334606492,
+      "chromeTimestamp": 1796334606.305643,
+      "requested": 942,
+      "actual": 941.64306640625
+    },
+    {
+      "file": "frame-00084.jpg",
+      "wall": 1796334606690,
+      "chromeTimestamp": 1796334606.488969,
+      "requested": 1125,
+      "actual": 1124.968994140625
+    }
+  ]
+}

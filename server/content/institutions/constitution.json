@@ -1,0 +1,93 @@
+{
+  "slug": "constitution",
+  "kind": "text",
+  "parent": null,
+  "order": 1,
+  "icon": "file-text",
+  "name": {
+    "fr": "La Constitution",
+    "ar": "الدستور"
+  },
+  "tagline": {
+    "fr": "Le texte de référence qui organise les pouvoirs publics et reconnaît les droits et libertés.",
+    "ar": "النص المرجعي الذي ينظم السلط العمومية ويقر الحقوق والحريات."
+  },
+  "definition": {
+    "fr": "La Constitution est le texte juridique suprême de l’État. Elle fixe les grandes règles de l’organisation des pouvoirs publics, les principes de la Nation et les droits et libertés reconnus aux citoyens. Les autres textes doivent être compatibles avec elle.",
+    "ar": "الدستور هو النص القانوني الأعلى في الدولة. يحدد القواعد الكبرى لتنظيم السلط العمومية ومبادئ الأمة والحقوق والحريات المعترف بها للمواطنين. وينبغي أن تكون النصوص الأخرى مطابقة له."
+  },
+  "role": {
+    "fr": "La Constitution définit les institutions principales et leurs rapports généraux. Elle prévoit les principes de séparation et d’équilibre des pouvoirs, l’organisation territoriale et les garanties fondamentales. Elle sert aussi de référence pour le contrôle de la conformité des lois.",
+    "ar": "يحدد الدستور المؤسسات الرئيسية وعلاقاتها العامة. وينص على مبادئ فصل السلط والتوازن بينها، والتنظيم الترابي، والضمانات الأساسية. كما يُعد مرجعاً لمراقبة مطابقة القوانين."
+  },
+  "stakes": {
+    "fr": "Comprendre la Constitution aide à saisir pourquoi une loi, une décision administrative ou un débat public renvoie à des principes généraux. Les questions ouvertes concernent notamment la portée concrète des droits, les équilibres entre institutions et les garanties de leur application.",
+    "ar": "يساعد فهم الدستور على إدراك لماذا تُحال القوانين والقرارات الإدارية والنقاشات العامة إلى مبادئ عامة. وتتعلق الأسئلة المطروحة بأثر الحقوق في الواقع، وبالتوازنات بين المؤسسات، وبضمانات تطبيقها."
+  },
+  "limits": {
+    "fr": "La Constitution ne règle pas seule le détail de la vie administrative. Elle renvoie à des lois et à des institutions chargées de préciser et d’appliquer ses principes. Son application dépend aussi des mécanismes de contrôle et des voies de recours prévus par le cadre juridique.",
+    "ar": "لا ينظم الدستور وحده تفاصيل الحياة الإدارية. بل يحيل إلى قوانين ومؤسسات تتولى توضيح مبادئه وتطبيقها. ويتوقف تطبيقه أيضاً على آليات الرقابة وسبل الطعن المنصوص عليها في الإطار القانوني."
+  },
+  "topics": [
+    {
+      "slug": "droits-fondamentaux",
+      "label": {
+        "fr": "Droits fondamentaux",
+        "ar": "الحقوق الأساسية"
+      },
+      "body": {
+        "fr": "La Constitution reconnaît des droits et libertés qui encadrent la relation entre l’État et les citoyens. Il peut s’agir, selon les dispositions, de libertés d’expression et d’association, d’égalité devant la loi, d’accès à l’information ou de droits sociaux. Leur mise en œuvre concrète dépend des lois et des garanties institutionnelles.",
+        "ar": "يقر الدستور حقوقاً وحريات تؤطر العلاقة بين الدولة والمواطنين. وقد تشمل، حسب المقتضيات، حرية التعبير وتكوين الجمعيات، والمساواة أمام القانون، والولوج إلى المعلومة، والحقوق الاجتماعية. ويتوقف تنفيذها العملي على القوانين والضمانات المؤسسية."
+      },
+      "sources": []
+    },
+    {
+      "slug": "separation-des-pouvoirs",
+      "label": {
+        "fr": "Séparation des pouvoirs",
+        "ar": "فصل السلط"
+      },
+      "body": {
+        "fr": "La séparation des pouvoirs est un principe d’organisation qui distingue les fonctions de législation, d’exécution et de justice. Elle vise à éviter la concentration des pouvoirs et à permettre des contrôles réciproques. Les modalités précises de ces équilibres sont fixées par la Constitution et par les textes qui la complètent.",
+        "ar": "فصل السلط مبدأ تنظيمي يميز بين وظائف التشريع والتنفيذ والقضاء. ويهدف إلى تجنب تركيز السلط وإتاحة رقابة متبادلة. وتحدد الدستور والنصوص المكملة له التفاصيل الدقيقة لهذه التوازنات."
+      },
+      "sources": []
+    }
+  ],
+  "reality": {
+    "findings": [],
+    "viewpoints": [],
+    "note": {
+      "fr": "",
+      "ar": ""
+    }
+  },
+  "keyTerms": [
+    {
+      "term": {
+        "fr": "Texte suprême",
+        "ar": "النص الأعلى"
+      },
+      "meaning": {
+        "fr": "Qualification du texte qui prime sur les autres normes juridiques internes.",
+        "ar": "وصف النص الذي يسمو على باقي القواعد القانونية الداخلية."
+      }
+    },
+    {
+      "term": {
+        "fr": "Contrôle de conformité",
+        "ar": "مراقبة المطابقة"
+      },
+      "meaning": {
+        "fr": "Vérification de la compatibilité d’un texte avec une norme supérieure.",
+        "ar": "التحقق من مطابقة نص لقاعدة أعلى."
+      }
+    }
+  ],
+  "sources": [],
+  "related": ["parlement", "gouvernement", "justice"],
+  "lessons": ["institutions-publiques-reperes", "droits-et-libertes-reperes"],
+  "needsReview": true,
+  "lastReviewedAt": null,
+  "status": "published"
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "haca",
+  "kind": "institution",
+  "parent": "institutions-de-gouvernance",
+  "order": 2,
+  "icon": "volume",
+  "name": {
+    "fr": "HACA",
+    "ar": "الهيئة العليا للاتصال السمعي البصري"
+  },
+  "tagline": {
+    "fr": "Une autorité de régulation du secteur de la communication audiovisuelle.",
+    "ar": "سلطة لتنظيم قطاع الاتصال السمعي البصري."
+  },
+  "definition": {
+    "fr": "La HACA est une autorité de régulation de l’audiovisuel. Elle veille au respect des règles qui encadrent les médias audiovisuels et rend des avis dans son domaine. Son organisation et ses pouvoirs sont fixés par la loi.",
+    "ar": "الهيئة العليا للاتصال السمعي البصري سلطة تنظيمية للسمعي البصري. تسهر على احترام القواعد المؤطرة للإعلام السمعي البصري وتصدر آراءً في مجالها. ويحدد القانون تنظيمها وسلطها."
+  },
+  "role": {
+    "fr": "La HACA suit les contenus audiovisuels, examine des plaintes selon ses procédures et peut formuler des observations. Elle contribue à la régulation du pluralisme et des règles professionnelles dans son champ de compétence.",
+    "ar": "تتتبع الهيئة المحتويات السمعية البصرية، وتدرس الشكايات وفق مساطرها، ويمكنها إبداء ملاحظات. وتساهم في تنظيم التعددية والقواعد المهنية في مجال اختصاصها."
+  },
+  "stakes": {
+    "fr": "La régulation de l’audiovisuel touche à la liberté d’expression, au pluralisme et à la qualité de l’information. Les enjeux portent sur l’indépendance de l’autorité, la transparence de ses décisions et l’accès du public à des recours clairs.",
+    "ar": "يمس تنظيم السمعي البصري حرية التعبير والتعددية وجودة المعلومة. وتتعلق الرهانات باستقلال السلطة، وشفافية قراراتها، وولوج الجمهور إلى سبل طعن واضحة."
+  },
+  "limits": {
+    "fr": "La HACA agit dans le périmètre défini par la loi et ne juge pas les infractions. Elle ne remplace ni les tribunaux ni les autres autorités. Ses décisions peuvent être soumises aux recours prévus par le cadre juridique.",
+    "ar": "تعمل الهيئة في النطاق الذي يحدده القانون ولا تفصل في الجرائم. ولا تحل محل المحاكم ولا السلط الأخرى. ويمكن أن تخضع قراراتها لسبل الطعن المقررة في الإطار القانوني."
+  },
+  "topics": [
+    {
+      "slug": "regulation-audiovisuelle",
+      "label": {
+        "fr": "Régulation audiovisuelle",
+        "ar": "تنظيم السمعي البصري"
+      },
+      "body": {
+        "fr": "La régulation audiovisuelle consiste à appliquer des règles aux médias du secteur : pluralisme, traitement de l’information, respect des droits et obligations professionnelles. Elle s’appuie sur des textes et des procédures de suivi.",
+        "ar": "يتمثل تنظيم السمعي البصري في تطبيق قواعد على وسائل الإعلام بالقطاع: التعددية، ومعالجة المعلومة، واحترام الحقوق والواجبات المهنية. ويستند إلى نصوص ومساطر تتبع."
+      },
+      "sources": []
+    }
+  ],
+  "reality": {
+    "findings": [],
+    "viewpoints": [],
+    "note": {
+      "fr": "",
+      "ar": ""
+    }
+  },
+  "keyTerms": [
+    {
+      "term": {
+        "fr": "Pluralisme",
+        "ar": "التعددية"
+      },
+      "meaning": {
+        "fr": "Prise en compte de la diversité des opinions et des acteurs dans l’espace médiatique.",
+        "ar": "مراعاة تنوع الآراء والفاعلين في الفضاء الإعلامي."
+      }
+    }
+  ],
+  "sources": [],
+  "related": ["institutions-de-gouvernance", "cndh"],
+  "lessons": ["education-aux-medias-reperes", "verifier-une-information"],
+  "needsReview": true,
+  "lastReviewedAt": null,
+  "status": "published"
+}

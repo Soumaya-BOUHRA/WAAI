@@ -1,0 +1,93 @@
+{
+  "slug": "inpplc",
+  "kind": "institution",
+  "parent": "institutions-de-gouvernance",
+  "order": 4,
+  "icon": "shield-check",
+  "name": {
+    "fr": "INPPLC",
+    "ar": "الهيئة الوطنية للنزاهة والوقاية من الفساد ومكافحته"
+  },
+  "tagline": {
+    "fr": "Une institution nationale chargée de la prévention et de la lutte contre la corruption.",
+    "ar": "مؤسسة وطنية مكلفة بالوقاية من الفساد ومكافحته."
+  },
+  "definition": {
+    "fr": "L’INPPLC est une institution nationale dont la mission porte sur la prévention et la lutte contre la corruption. Elle peut recevoir des signalements, produire des rapports et formuler des recommandations. Son cadre d’action est fixé par la loi.",
+    "ar": "الهيئة الوطنية للنزاهة والوقاية من الفساد ومكافحته مؤسسة وطنية تهدف إلى الوقاية من الفساد ومكافحته. ويمكنها تلقي التبليغات وإنتاج تقارير وتقديم توصيات. ويحدد القانون إطار عملها."
+  },
+  "role": {
+    "fr": "L’INPPLC collecte des informations, analyse des situations de corruption et propose des mesures de prévention. Elle contribue à la transparence et à la coopération entre institutions. Ses rapports peuvent alimenter le débat public.",
+    "ar": "تجمع الهيئة المعلومات، وتحلل حالات الفساد، وتقترح تدابير للوقاية. وتساهم في الشفافية والتعاون بين المؤسسات. ويمكن أن تغذي تقاريرها النقاش العام."
+  },
+  "stakes": {
+    "fr": "La lutte contre la corruption concerne l’égalité d’accès aux services, la confiance dans les institutions et l’usage des ressources publiques. Les enjeux portent sur la protection des signalants, l’indépendance de l’institution et la suite donnée aux recommandations.",
+    "ar": "تتعلق مكافحة الفساد بالمساواة في الولوج إلى الخدمات، والثقة في المؤسسات، واستخدام الموارد العمومية. وتتعلق الرهانات بحماية المبلغين، واستقلال المؤسسة، ومآل التوصيات."
+  },
+  "limits": {
+    "fr": "L’INPPLC n’est pas une juridiction pénale et ne prononce pas de condamnations. Elle intervient dans le cadre de ses compétences et transmet les dossiers aux autorités concernées lorsque la loi le prévoit. Ses recommandations ne se substituent pas aux décisions de justice.",
+    "ar": "الهيئة ليست جهة قضائية زجرية ولا تصدر إدانات. تتدخل في إطار اختصاصاتها وتحيل الملفات إلى السلط المعنية عندما ينص القانون على ذلك. ولا تحل توصياتها محل القرارات القضائية."
+  },
+  "topics": [
+    {
+      "slug": "prevention",
+      "label": {
+        "fr": "Prévention",
+        "ar": "الوقاية"
+      },
+      "body": {
+        "fr": "La prévention de la corruption comprend des mesures d’information, de transparence et de contrôle destinées à réduire les risques. Elle peut impliquer des recommandations aux administrations et la diffusion de bonnes pratiques.",
+        "ar": "تشمل الوقاية من الفساد تدابير للإعلام والشفافية والمراقبة تهدف إلى تقليل المخاطر. وقد تتضمن توصيات للإدارات ونشر الممارسات الجيدة."
+      },
+      "sources": []
+    },
+    {
+      "slug": "signalement",
+      "label": {
+        "fr": "Signalement",
+        "ar": "التبليغ"
+      },
+      "body": {
+        "fr": "Le signalement permet de porter à la connaissance d’une institution des faits susceptibles de relever de sa compétence. Les procédures varient selon les textes et doivent préserver la confidentialité et la sécurité des personnes concernées.",
+        "ar": "يتيح التبليغ إحاطة مؤسسة بوقائع قد تدخل في اختصاصها. وتتفاوت المساطر حسب النصوص، ويتعين أن تحفظ السرية وسلامة الأشخاص المعنيين."
+      },
+      "sources": []
+    }
+  ],
+  "reality": {
+    "findings": [],
+    "viewpoints": [],
+    "note": {
+      "fr": "",
+      "ar": ""
+    }
+  },
+  "keyTerms": [
+    {
+      "term": {
+        "fr": "Corruption",
+        "ar": "الفساد"
+      },
+      "meaning": {
+        "fr": "Usage abusif d’une position ou d’un pouvoir à des fins privées.",
+        "ar": "استغلال مسيء لموقع أو سلطة لأغراض خاصة."
+      }
+    },
+    {
+      "term": {
+        "fr": "Signalant",
+        "ar": "المبلغ"
+      },
+      "meaning": {
+        "fr": "Personne qui porte des faits à la connaissance d’une autorité compétente.",
+        "ar": "شخص يحيط سلطة مختصة بوقائع."
+      }
+    }
+  ],
+  "sources": [],
+  "related": ["institutions-de-gouvernance", "cndh"],
+  "lessons": ["institutions-publiques-reperes", "verifier-une-information"],
+  "needsReview": true,
+  "lastReviewedAt": null,
+  "status": "published"
+}

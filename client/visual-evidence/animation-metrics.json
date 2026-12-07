@@ -1,0 +1,1839 @@
+{
+  "url": "http://127.0.0.1:4173/accueil",
+  "apiMocks": [
+    "/api/stats",
+    "/api/institutions",
+    "/api/lessons"
+  ],
+  "desktop": [
+    {
+      "frame": "before-reveal",
+      "t": 2052.6,
+      "reducedMotion": false,
+      "introPresent": true,
+      "motionReady": false,
+      "heroTitle": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "top": 216.5,
+        "bottom": 401.9,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "top": 457.9,
+        "bottom": 532.3,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "top": 566.3,
+        "bottom": 666.3,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0.3s, 0.3s, 0.3s, 0.25s, 0.25s",
+        "transitionDelay": "0s, 0s, 0s, 0s, 0s",
+        "top": 2813.8,
+        "bottom": 3126.9,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s, 0s, 0s, 0s, 0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s, 0s, 0s, 0s, 0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s, 0s, 0s, 0s, 0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s, 0s, 0s, 0s, 0s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s, 0s, 0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s, 0s, 0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s, 0s, 0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s, 0s, 0s"
+        }
+      ]
+    },
+    {
+      "frame": "desktop-02-hero-0ms",
+      "t": 3806,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 0.998866,
+        "transform": "matrix(1, 0, 0, 1, 0, 0.0272039)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": 192.5,
+        "bottom": 377.9,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 0.941256,
+        "transform": "matrix(1, 0, 0, 1, 0, 1.40985)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": 435.3,
+        "bottom": 509.7,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 0.782394,
+        "transform": "matrix(1, 0, 0, 1, 0, 5.22254)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": 547.5,
+        "bottom": 647.5,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 2813.8,
+        "bottom": 3126.9,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0.998866,
+          "transform": "matrix(1, 0, 0, 1, 0, 0.0272039)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0.987851,
+          "transform": "matrix(1, 0, 0, 1, 0, 0.291572)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0.941256,
+          "transform": "matrix(1, 0, 0, 1, 0, 1.40985)",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "desktop-03-hero-180ms",
+      "t": 4654,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": 192.5,
+        "bottom": 377.9,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": 433.9,
+        "bottom": 508.3,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": 542.3,
+        "bottom": 642.3,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 2813.8,
+        "bottom": 3126.9,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "desktop-04-hero-360ms",
+      "t": 5683.9,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": 192.5,
+        "bottom": 377.9,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": 433.9,
+        "bottom": 508.3,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": 542.3,
+        "bottom": 642.3,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 2813.8,
+        "bottom": 3126.9,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "desktop-05-hero-560ms",
+      "t": 6627.1,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": 192.5,
+        "bottom": 377.9,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": 433.9,
+        "bottom": 508.3,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": 542.3,
+        "bottom": 642.3,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 2813.8,
+        "bottom": 3126.9,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "desktop-06-hero-850ms",
+      "t": 7809.4,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": 192.5,
+        "bottom": 377.9,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": 433.9,
+        "bottom": 508.3,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": 542.3,
+        "bottom": 642.3,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 2813.8,
+        "bottom": 3126.9,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "stats-start",
+      "t": 8506.7,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": -146.5,
+        "bottom": 38.9,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": 94.9,
+        "bottom": 169.3,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": 203.3,
+        "bottom": 303.3,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 2802.8,
+        "bottom": 3115.9,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "stats-340ms",
+      "t": 9343.3,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": -146.5,
+        "bottom": 38.9,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": 94.9,
+        "bottom": 169.3,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": 203.3,
+        "bottom": 303.3,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 2802.8,
+        "bottom": 3115.9,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "stats-840ms",
+      "t": 10317.1,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": -146.5,
+        "bottom": 38.9,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": 94.9,
+        "bottom": 169.3,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": 203.3,
+        "bottom": 303.3,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 2802.8,
+        "bottom": 3115.9,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "dossiers-start",
+      "t": 10819.4,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": -2425.5,
+        "bottom": -2240.1,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": -2184.1,
+        "bottom": -2109.7,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": -2075.7,
+        "bottom": -1975.7,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0.319302,
+        "transform": "matrix(1, 0, 0, 1, 0, 16.3368)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 516.2,
+        "bottom": 829.2,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0.319302,
+          "transform": "matrix(1, 0, 0, 1, 0, 16.3368)",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "dossiers-210ms",
+      "t": 11367,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": -2723.5,
+        "bottom": -2538.1,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": -2482.1,
+        "bottom": -2407.7,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": -2373.7,
+        "bottom": -2273.7,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0.999929,
+        "transform": "matrix(1, 0, 0, 1, 0, 0.00169837)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 201.8,
+        "bottom": 514.9,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0.999929,
+          "transform": "matrix(1, 0, 0, 1, 0, 0.00169837)",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0.996382,
+          "transform": "matrix(1, 0, 0, 1, 0, 0.0868393)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0.97533,
+          "transform": "matrix(1, 0, 0, 1, 0, 0.592079)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0.896569,
+          "transform": "matrix(1, 0, 0, 1, 0, 2.48234)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "dossiers-510ms",
+      "t": 12035.1,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": -2723.5,
+        "bottom": -2538.1,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": -2482.1,
+        "bottom": -2407.7,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": -2373.7,
+        "bottom": -2273.7,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 201.8,
+        "bottom": 514.9,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "dossiers-930ms",
+      "t": 12818,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": -2723.5,
+        "bottom": -2538.1,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": -2482.1,
+        "bottom": -2407.7,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": -2373.7,
+        "bottom": -2273.7,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 201.8,
+        "bottom": 514.9,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    }
+  ],
+  "mobile": [
+    {
+      "frame": "before-reveal",
+      "t": 2178.1,
+      "reducedMotion": false,
+      "introPresent": true,
+      "motionReady": false,
+      "heroTitle": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "top": 196.3,
+        "bottom": 301.3,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "top": 342.3,
+        "bottom": 433.2,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0s",
+        "transitionDelay": "0s",
+        "top": 465.2,
+        "bottom": 618.2,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0.3s, 0.3s, 0.3s, 0.25s, 0.25s",
+        "transitionDelay": "0s, 0s, 0s, 0s, 0s",
+        "top": 5032.5,
+        "bottom": 5345.5,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s, 0s, 0s, 0s, 0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s, 0s, 0s, 0s, 0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s, 0s, 0s, 0s, 0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s, 0s, 0s, 0s, 0s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s, 0s, 0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s, 0s, 0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s, 0s, 0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s, 0s, 0s"
+        }
+      ]
+    },
+    {
+      "frame": "mobile-02-hero-0ms",
+      "t": 4173,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": 172.3,
+        "bottom": 277.3,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": 318.3,
+        "bottom": 409.2,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": 441.2,
+        "bottom": 594.2,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 5032.5,
+        "bottom": 5345.5,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "mobile-03-hero-250ms",
+      "t": 5294.3,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": 172.3,
+        "bottom": 277.3,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": 318.3,
+        "bottom": 409.2,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": 441.2,
+        "bottom": 594.2,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 5032.5,
+        "bottom": 5345.5,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "mobile-04-hero-500ms",
+      "t": 6276.7,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": 172.3,
+        "bottom": 277.3,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": 318.3,
+        "bottom": 409.2,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": 441.2,
+        "bottom": 594.2,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 5032.5,
+        "bottom": 5345.5,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "mobile-05-hero-850ms",
+      "t": 7259.9,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": 172.3,
+        "bottom": 277.3,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": 318.3,
+        "bottom": 409.2,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": 441.2,
+        "bottom": 594.2,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 24)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 5032.5,
+        "bottom": 5345.5,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "dossiers-start",
+      "t": 8115.6,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": -4357.8,
+        "bottom": -4252.7,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": -4211.7,
+        "bottom": -4120.8,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": -4088.8,
+        "bottom": -3935.8,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 0.220104,
+        "transform": "matrix(1, 0, 0, 1, 0, 18.7175)",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 497.2,
+        "bottom": 810.2,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 0.220104,
+          "transform": "matrix(1, 0, 0, 1, 0, 18.7175)",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0.976385,
+          "transform": "matrix(1, 0, 0, 1, 0, 0.566755)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0.900235,
+          "transform": "matrix(1, 0, 0, 1, 0, 2.39435)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0.651795,
+          "transform": "matrix(1, 0, 0, 1, 0, 8.35692)",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "dossiers-300ms",
+      "t": 8799,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": -4566.8,
+        "bottom": -4461.7,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": -4420.7,
+        "bottom": -4329.8,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": -4297.8,
+        "bottom": -4144.8,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 269.5,
+        "bottom": 582.5,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 0.995007,
+          "transform": "matrix(1, 0, 0, 1, 0, 0.119841)",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    },
+    {
+      "frame": "dossiers-750ms",
+      "t": 9824.4,
+      "reducedMotion": false,
+      "introPresent": false,
+      "motionReady": true,
+      "heroTitle": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.12s",
+        "top": -4566.8,
+        "bottom": -4461.7,
+        "text": "Comprendre.Vérifier. Participer.C’est ça, WAAI."
+      },
+      "heroLead": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.36s",
+        "top": -4420.7,
+        "bottom": -4329.8,
+        "text": "WAAI t’aide à comprendre tes institutions, tes droits, l’économie et l"
+      },
+      "heroSearch": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0.48s",
+        "top": -4297.8,
+        "bottom": -4144.8,
+        "text": "RechercherEssaie :ConstitutionParlementHCP"
+      },
+      "firstDossier": {
+        "opacity": 1,
+        "transform": "none",
+        "transitionDuration": "0.65s, 0.65s",
+        "transitionDelay": "0s",
+        "top": 269.5,
+        "bottom": 582.5,
+        "text": "SOCIÉTÉ • 6 MINEau &SécheressePourquoi le Maroc manque d’eau — et quel"
+      },
+      "dossiers": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 24)",
+          "transitionDelay": "0.36s"
+        }
+      ],
+      "stats": [
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.12s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.24s"
+        },
+        {
+          "opacity": 1,
+          "transform": "none",
+          "transitionDelay": "0.36s"
+        }
+      ]
+    }
+  ]
+}

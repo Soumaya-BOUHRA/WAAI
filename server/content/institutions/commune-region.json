@@ -1,0 +1,93 @@
+{
+  "slug": "commune-region",
+  "kind": "institution",
+  "parent": null,
+  "order": 5,
+  "icon": "map-pin",
+  "name": {
+    "fr": "Commune & Région",
+    "ar": "الجماعة والجهة"
+  },
+  "tagline": {
+    "fr": "Les collectivités territoriales de proximité, chargées de services et de développement à l’échelle locale.",
+    "ar": "الجماعات الترابية القريبة من المواطن، المكلفة بالخدمات والتنمية على المستوى المحلي."
+  },
+  "definition": {
+    "fr": "La commune et la région sont des collectivités territoriales. Elles disposent d’une personnalité juridique et de compétences propres, dans le cadre de la libre administration locale prévue par la Constitution. Leur organisation et leurs compétences sont précisées par la loi.",
+    "ar": "الجماعة والجهة جماعتان ترابيتان. تتمتعان بالشخصية القانونية وباختصاصات ذاتية، في إطار التدبير الحر المحلي المنصوص عليه في الدستور. ويحدد القانون تنظيمهما واختصاصاتهما."
+  },
+  "role": {
+    "fr": "La commune assure des services de proximité et la gestion d’équipements locaux. La région contribue au développement économique et social de son territoire et à la coordination des politiques locales. Les deux niveaux travaillent avec l’État et d’autres partenaires selon leurs compétences.",
+    "ar": "تؤمن الجماعة خدمات القرب وتدبير التجهيزات المحلية. وتساهم الجهة في التنمية الاقتصادية والاجتماعية لمجالها وفي تنسيق السياسات المحلية. ويعمل المستويان مع الدولة وشركاء آخرين حسب اختصاصاتهما."
+  },
+  "stakes": {
+    "fr": "Les collectivités territoriales sont au plus près du quotidien : voirie, propreté, équipements, état civil ou développement local. Les enjeux portent sur la qualité des services, la transparence budgétaire, la participation des habitants et l’articulation avec les politiques nationales.",
+    "ar": "الجماعات الترابية أقرب إلى الحياة اليومية: الطرق، والنظافة، والتجهيزات، والحالة المدنية، والتنمية المحلية. وتتعلق الرهانات بجودة الخدمات، وشفافية الميزانية، ومشاركة السكان، والانسجام مع السياسات الوطنية."
+  },
+  "limits": {
+    "fr": "Les collectivités territoriales n’exercent que les compétences que la loi leur attribue. Elles sont soumises à des règles budgétaires et à des contrôles. Leurs décisions doivent respecter la loi et les compétences de l’État et des autres niveaux de collectivités.",
+    "ar": "لا تمارس الجماعات الترابية إلا الاختصاصات التي يمنحها لها القانون. وتخضع لقواعد ميزانياتية ولرقابات. ويتعين أن تحترم قراراتها القانون واختصاصات الدولة ومستويات الجماعات الأخرى."
+  },
+  "topics": [
+    {
+      "slug": "commune",
+      "label": {
+        "fr": "Commune",
+        "ar": "الجماعة"
+      },
+      "body": {
+        "fr": "La commune est le niveau local de base. Elle intervient dans des domaines comme les services de proximité, l’état civil, l’urbanisme local ou la gestion d’équipements. Ses organes délibérants et son administration fonctionnent selon les règles fixées par la loi.",
+        "ar": "الجماعة هي المستوى المحلي الأساسي. تتدخل في مجالات مثل خدمات القرب، والحالة المدنية، والتعمير المحلي، وتدبير التجهيزات. وتعمل أجهزتها التداولية وإدارتها وفق القواعد التي يحددها القانون."
+      },
+      "sources": []
+    },
+    {
+      "slug": "region",
+      "label": {
+        "fr": "Région",
+        "ar": "الجهة"
+      },
+      "body": {
+        "fr": "La région est un niveau de coordination et de développement territorial. Elle élabore des orientations pour son espace et contribue à des projets économiques, sociaux et culturels. Ses compétences sont exercées en lien avec l’État et les autres collectivités.",
+        "ar": "الجهة مستوى للتنسيق والتنمية الترابية. تعد توجيهات لمجالها وتساهم في مشاريع اقتصادية واجتماعية وثقافية. وتمارس اختصاصاتها بالتنسيق مع الدولة والجماعات الأخرى."
+      },
+      "sources": []
+    }
+  ],
+  "reality": {
+    "findings": [],
+    "viewpoints": [],
+    "note": {
+      "fr": "",
+      "ar": ""
+    }
+  },
+  "keyTerms": [
+    {
+      "term": {
+        "fr": "Collectivité territoriale",
+        "ar": "جماعة ترابية"
+      },
+      "meaning": {
+        "fr": "Personne morale publique dotée de compétences locales.",
+        "ar": "شخص اعتباري عام يتمتع باختصاصات محلية."
+      }
+    },
+    {
+      "term": {
+        "fr": "Libre administration",
+        "ar": "التدبير الحر"
+      },
+      "meaning": {
+        "fr": "Principe selon lequel les collectivités gèrent leurs affaires par des organes élus.",
+        "ar": "مبدأ تدبر بموجبه الجماعات شؤونها بواسطة أجهزة منتخبة."
+      }
+    }
+  ],
+  "sources": [],
+  "related": ["gouvernement", "institutions-de-gouvernance"],
+  "lessons": ["institutions-publiques-reperes"],
+  "needsReview": true,
+  "lastReviewedAt": null,
+  "status": "published"
+}

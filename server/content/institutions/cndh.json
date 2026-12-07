@@ -1,0 +1,71 @@
+{
+  "slug": "cndh",
+  "kind": "institution",
+  "parent": "institutions-de-gouvernance",
+  "order": 1,
+  "icon": "shield-check",
+  "name": {
+    "fr": "CNDH",
+    "ar": "المجلس الوطني لحقوق الإنسان"
+  },
+  "tagline": {
+    "fr": "Une institution nationale dédiée au suivi et à la protection des droits humains.",
+    "ar": "مؤسسة وطنية مخصصة لتتبع حقوق الإنسان وحمايتها."
+  },
+  "definition": {
+    "fr": "Le CNDH est une institution nationale de protection des droits humains. Il suit la situation des droits, formule des avis et recommandations, et publie des rapports. Son statut et ses missions sont définis par la loi.",
+    "ar": "المجلس الوطني لحقوق الإنسان مؤسسة وطنية لحماية حقوق الإنسان. يتتبع وضع الحقوق، ويقدم آراءً وتوصيات، وينشر تقارير. ويحدد القانون نظامه ومهامه."
+  },
+  "role": {
+    "fr": "Le CNDH examine des situations liées aux droits humains, reçoit des plaintes selon ses procédures et produit des analyses. Il peut recommander des réformes et contribuer à l’éducation aux droits. Ses rapports sont destinés à éclairer le débat public.",
+    "ar": "يدرس المجلس حالات متعلقة بحقوق الإنسان، ويتلقى الشكايات وفق مساطره، وينتج تحليلات. ويمكنه التوصية بإصلاحات والمساهمة في التربية على الحقوق. وتستهدف تقاريره إنارة النقاش العام."
+  },
+  "stakes": {
+    "fr": "Le suivi des droits humains concerne la dignité, l’égalité et l’accès aux garanties fondamentales. Les enjeux portent sur l’indépendance de l’institution, le suivi de ses recommandations et l’accès du public à une information fiable.",
+    "ar": "يتعلق تتبع حقوق الإنسان بالكرامة والمساواة والولوج إلى الضمانات الأساسية. وتتعلق الرهانات باستقلال المؤسسة، وتتبع توصياتها، وولوج الجمهور إلى معلومة موثوقة."
+  },
+  "limits": {
+    "fr": "Le CNDH n’est pas un tribunal et ne rend pas de décisions juridictionnelles. Il intervient dans le cadre de ses compétences et ne se substitue pas aux voies de recours judiciaires. Ses recommandations n’ont pas toutes un caractère contraignant.",
+    "ar": "المجلس ليس محكمة ولا يصدر قرارات قضائية. يتدخل في إطار اختصاصاته ولا يحل محل سبل الطعن القضائية. وليست كل توصياته ملزمة."
+  },
+  "topics": [
+    {
+      "slug": "suivi-des-droits",
+      "label": {
+        "fr": "Suivi des droits",
+        "ar": "تتبع الحقوق"
+      },
+      "body": {
+        "fr": "Le suivi consiste à observer des situations concrètes, à recueillir des informations et à les analyser au regard des normes relatives aux droits humains. Il permet de formuler des constats et des recommandations documentées.",
+        "ar": "يتمثل التتبع في رصد حالات ملموسة وجمع المعلومات وتحليلها في ضوء معايير حقوق الإنسان. ويتيح صياغة خلاصات وتوصيات موثقة."
+      },
+      "sources": []
+    }
+  ],
+  "reality": {
+    "findings": [],
+    "viewpoints": [],
+    "note": {
+      "fr": "",
+      "ar": ""
+    }
+  },
+  "keyTerms": [
+    {
+      "term": {
+        "fr": "Institution nationale",
+        "ar": "مؤسسة وطنية"
+      },
+      "meaning": {
+        "fr": "Organisme public créé par la loi pour une mission d’intérêt général.",
+        "ar": "هيئة عمومية ينشئها القانون لمهمة ذات نفع عام."
+      }
+    }
+  ],
+  "sources": [],
+  "related": ["institutions-de-gouvernance", "haca"],
+  "lessons": ["droits-et-libertes-reperes"],
+  "needsReview": true,
+  "lastReviewedAt": null,
+  "status": "published"
+}

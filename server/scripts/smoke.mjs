@@ -43,10 +43,13 @@ async function main() {
   const { default: mongoose } = await import('mongoose');
   const { default: User } = await import('../src/models/User.js');
   const { default: Lesson } = await import('../src/models/Lesson.js');
+  const { default: Institution } = await import('../src/models/Institution.js');
+  const { default: Feedback } = await import('../src/models/Feedback.js');
   const { default: FactCheck } = await import('../src/models/FactCheck.js');
   const { default: Quiz } = await import('../src/models/Quiz.js');
   const { default: QuizAttempt } = await import('../src/models/QuizAttempt.js');
   const { seedLessons } = await import('../scripts/seedLessons.js');
+  const { seedInstitutions } = await import('../scripts/seedInstitutions.js');
   const { seedQuizzes } = await import('../scripts/seedQuizzes.js');
   const { disconnectDB } = await import('../src/config/db.js');
 
@@ -256,6 +259,100 @@ async function main() {
     check(await Quiz.countDocuments({ topic: 'fallacies' }), 2, 'quiz sophismes');
   });
 
+  await test('Seed des institutions : 11 fiches publiées, needsReview:true, idempotent', async () => {
+    const first = await seedInstitutions({ log: () => {} });
+    check(first.files, 11, 'fichiers de contenu');
+    check(first.inserted, 11, 'insérées (1er passage)');
+
+    const second = await seedInstitutions({ log: () => {} });
+    check(second.inserted, 0, 'insérées (2e passage)');
+    check(second.skipped, 11, 'ignorées (2e passage)');
+    check(second.total, 11, 'total en base');
+
+    const published = await Institution.countDocuments({
+      status: 'published',
+      needsReview: true,
+    });
+    check(published, 11, 'fiches publiées needsReview');
+    check(await Institution.countDocuments({ 'sources.0': { $exists: true } }), 0, 'aucune source inventée');
+  });
+
+  await test('GET /api/institutions public : 11 fiches, format attendu', async () => {
+    const { status, body } = await api('/institutions');
+    check(status, 200, 'status');
+    check(body.success, true, 'success');
+    check(body.data.institutions.length, 11, 'nombre de fiches');
+    check(body.data.total, 11, 'total');
+
+    const constitution = body.data.institutions.find((item) => item.slug === 'constitution');
+    assert(constitution, 'la fiche constitution doit être présente');
+    assert(Array.isArray(constitution.badges), 'badges attendus');
+    assert(constitution.badges.length > 0, 'au moins un thème par fiche');
+    assert(constitution.readingMinutes?.fr >= 1, 'temps de lecture attendu');
+    assert(constitution.needsReview === true, 'needsReview doit rester vrai');
+    check(constitution.status, 'published', 'statut');
+  });
+
+  await test('GET /api/institutions/:slug public : fiche détaillée + liens', async () => {
+    const { status, body } = await api('/institutions/constitution');
+    check(status, 200, 'status');
+    const { institution, readingMinutes, lessons, related } = body.data;
+    check(institution.slug, 'constitution', 'slug');
+    assert(institution.definition.fr.length > 0 && institution.definition.ar.length > 0, 'définition bilingue');
+    assert(institution.role.fr.length > 0, 'rôle attendu');
+    assert(institution.topics.length > 0, 'thèmes attendus');
+    assert(readingMinutes.fr >= 1, 'temps de lecture');
+    assert(Array.isArray(lessons) && lessons.length > 0, 'leçons liées attendues');
+    assert(Array.isArray(related) && related.length > 0, 'fiches liées attendues');
+  });
+
+  await test('GET /api/institutions famille : enfants rattachés', async () => {
+    const { status, body } = await api('/institutions/institutions-de-gouvernance');
+    check(status, 200, 'status');
+    check(body.data.institution.kind, 'family', 'kind');
+    check(body.data.children.length, 5, 'enfants rattachés');
+    assert(
+      body.data.children.every((child) => child.parent === 'institutions-de-gouvernance'),
+      'parent incorrect',
+    );
+  });
+
+  await test('GET /api/institutions inconnue → 404', async () => {
+    const { status, body } = await api('/institutions/fiche-inexistante');
+    check(status, 404, 'status');
+    check(body.success, false, 'success');
+  });
+
+  await test('Un citoyen ne peut pas lister les brouillons d’institutions (403)', async () => {
+    const { status } = await api('/institutions?status=draft', { token });
+    check(status, 403, 'status');
+  });
+
+  await test('Feedback : création valide, message court et type invalide', async () => {
+    const valid = await api('/feedback', {
+      method: 'POST',
+      body: {
+        targetType: 'institution',
+        targetSlug: 'constitution',
+        message: 'La date de mise à jour semble incorrecte.',
+      },
+    });
+    check(valid.status, 201, 'status création');
+    check(valid.body.data.feedback.targetSlug, 'constitution', 'targetSlug');
+
+    const short = await api('/feedback', {
+      method: 'POST',
+      body: { targetType: 'institution', targetSlug: 'constitution', message: 'court' },
+    });
+    check(short.status, 400, 'message court');
+
+    const badType = await api('/feedback', {
+      method: 'POST',
+      body: { targetType: 'parti', targetSlug: 'constitution', message: 'Un message assez long.' },
+    });
+    check(badType.status, 400, 'type invalide');
+  });
+
   await test('GET /api/lessons public : publiées uniquement, format attendu', async () => {
     const { status, body } = await api('/lessons');
     check(status, 200, 'status');
@@ -452,6 +549,160 @@ async function main() {
     check(body.data.deleted, true, 'deleted');
     const after = await api(`/lessons/${draftSlug}`);
     check(after.status, 404, 'après suppression');
+  });
+
+  const institutionDraftSlug = 'fiche-smoke-test';
+  let institutionDraftId = null;
+
+  await test('Admin : création d’une fiche institution brouillon', async () => {
+    const { status, body } = await api('/institutions', {
+      method: 'POST',
+      token,
+      body: {
+        slug: institutionDraftSlug,
+        kind: 'institution',
+        icon: 'landmark',
+        name: { fr: 'Fiche test', ar: 'بطاقة اختبار' },
+        tagline: { fr: 'Une fiche de test.', ar: 'بطاقة للاختبار.' },
+        definition: { fr: 'Définition de test.', ar: 'تعريف للاختبار.' },
+        role: { fr: 'Rôle de test.', ar: 'دور للاختبار.' },
+        stakes: { fr: 'Enjeux de test.', ar: 'رهانات للاختبار.' },
+        limits: { fr: 'Limites de test.', ar: 'حدود للاختبار.' },
+        status: 'draft',
+      },
+    });
+
+    check(status, 201, 'status');
+    check(body.data.institution.slug, institutionDraftSlug, 'slug');
+    check(body.data.institution.status, 'draft', 'statut');
+    institutionDraftId = body.data.institution._id;
+    assert(institutionDraftId, 'id retourné');
+  });
+
+  await test('Une fiche brouillon reste invisible publiquement', async () => {
+    const detail = await api(`/institutions/${institutionDraftSlug}`);
+    check(detail.status, 404, 'détail public');
+
+    const list = await api('/institutions');
+    check(list.body.data.institutions.length, 11, 'liste publique inchangée');
+  });
+
+  await test('Admin : liste les brouillons d’institutions', async () => {
+    const { status, body } = await api('/institutions?status=draft', { token });
+    check(status, 200, 'status');
+    assert(
+      body.data.institutions.some((item) => item.slug === institutionDraftSlug),
+      'le brouillon doit apparaître pour un admin',
+    );
+  });
+
+  await test('Admin : publication d’une fiche institution', async () => {
+    const { status } = await api(`/institutions/${institutionDraftId}`, {
+      method: 'PUT',
+      token,
+      body: { status: 'published' },
+    });
+    check(status, 200, 'status');
+
+    const detail = await api(`/institutions/${institutionDraftSlug}`);
+    check(detail.status, 200, 'détail public après publication');
+    check(detail.body.data.institution.status, 'published', 'statut publié');
+  });
+
+  const constitutionId = (
+    await Institution.findOne({ slug: 'constitution' }).lean()
+  )._id.toString();
+
+  await test('Vérification : la fiche seedée « constitution » reste en attente', async () => {
+    const { status, body } = await api('/institutions/constitution');
+    check(status, 200, 'status');
+    check(body.data.institution.status, 'published', 'statut');
+    check(body.data.institution.needsReview, true, 'needsReview');
+    check(body.data.institution.verification, 'pending', 'verification');
+  });
+
+  await test('Admin : PATCH vérification « verified » met à jour la base', async () => {
+    const { status, body } = await api(
+      `/institutions/${constitutionId}/verification`,
+      { method: 'PATCH', token, body: { state: 'verified' } },
+    );
+    check(status, 200, 'status');
+    check(body.data.institution.verification, 'verified', 'verification');
+    check(body.data.institution.needsReview, false, 'needsReview');
+    check(body.data.institution.status, 'published', 'status');
+    assert(body.data.institution.lastReviewedAt, 'lastReviewedAt renseigné');
+
+    const stored = await Institution.findById(constitutionId).lean();
+    check(stored.needsReview, false, 'needsReview en base');
+    assert(stored.lastReviewedAt, 'lastReviewedAt en base');
+
+    const publicDetail = await api('/institutions/constitution');
+    check(publicDetail.body.data.institution.verification, 'verified', 'détail public');
+  });
+
+  await test('Vérification : état invalide → 400, sans token → 401', async () => {
+    const invalid = await api(`/institutions/${constitutionId}/verification`, {
+      method: 'PATCH',
+      token,
+      body: { state: 'archived' },
+    });
+    check(invalid.status, 400, 'état invalide');
+
+    const anonymous = await api(`/institutions/${constitutionId}/verification`, {
+      method: 'PATCH',
+      body: { state: 'pending' },
+    });
+    check(anonymous.status, 401, 'sans token');
+  });
+
+  await test('Admin : remise en vérification (pending) persiste', async () => {
+    const { status, body } = await api(
+      `/institutions/${constitutionId}/verification`,
+      { method: 'PATCH', token, body: { state: 'pending' } },
+    );
+    check(status, 200, 'status');
+    check(body.data.institution.verification, 'pending', 'verification');
+    check(body.data.institution.needsReview, true, 'needsReview');
+
+    const stored = await Institution.findById(constitutionId).lean();
+    check(stored.needsReview, true, 'needsReview en base');
+    assert(!stored.lastReviewedAt, 'lastReviewedAt réinitialisé');
+  });
+
+  await test('Validation : observation sans source → 400', async () => {
+    const { status } = await api(`/institutions/${institutionDraftId}`, {
+      method: 'PUT',
+      token,
+      body: {
+        reality: {
+          findings: [{ statement: { fr: 'Une observation.' }, kind: 'report' }],
+        },
+      },
+    });
+    check(status, 400, 'status');
+  });
+
+  await test('Admin : suppression d’une fiche institution', async () => {
+    const { status, body } = await api(`/institutions/${institutionDraftId}`, {
+      method: 'DELETE',
+      token,
+    });
+    check(status, 200, 'status');
+    check(body.data.deleted, true, 'deleted');
+
+    const after = await api(`/institutions/${institutionDraftSlug}`);
+    check(after.status, 404, 'après suppression');
+  });
+
+  await test('Admin : liste des feedback', async () => {
+    const { status, body } = await api('/feedback', { token });
+    check(status, 200, 'status');
+    assert(body.data.total >= 1, 'au moins un feedback');
+    check(await Feedback.countDocuments(), body.data.total, 'total en base');
+    assert(
+      body.data.feedback.every((item) => item.message && item.targetType),
+      'feedback mal formé',
+    );
   });
 
   await test('Assistant : authentification requise (401)', async () => {

@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { initCategories, initialInits } from '../data'
-import { Reveal, scrollToId, useUI } from '../ui'
+import { Reveal } from '../ui'
+import { scrollToId, useUI } from '../ui-hooks'
 import Icon from './Icon'
 
 export default function Initiatives() {
@@ -82,7 +83,7 @@ export default function Initiatives() {
           {inits.map((it, i) => {
             const pct = Math.round((it.people / it.goal) * 100)
             return (
-              <Reveal className="init" key={`${it.t}-${i}`} delay={(i % 2) * 80}>
+              <Reveal className="init" key={`${it.t}-${i}`} delay={(i % 2) * 120}>
                 <div className="init-tags">
                   <span className="chip">{it.cat}</span>
                   <span className="chip chip-red">
@@ -110,7 +111,7 @@ export default function Initiatives() {
           })}
         </div>
 
-        <Reveal delay={120} className="form-card">
+        <Reveal delay={140} className="form-card">
           <h3 className="form-heading">
             <Icon name="lightbulb" size={18} /> Propose une initiative
           </h3>

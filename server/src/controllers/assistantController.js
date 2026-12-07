@@ -1,6 +1,7 @@
 import { env } from '../config/env.js';
 import { askCivicAssistant, assertAiConfigured } from '../services/aiService.js';
 import { findRelevantLessons } from '../services/lessonSearchService.js';
+import { findRelevantInstitutions } from '../services/institutionSearchService.js';
 import { ApiError } from '../utils/ApiError.js';
 import { asyncHandler } from '../utils/asyncHandler.js';
 import { detectGuardrail, REFUSALS } from '../utils/guardrails.js';
@@ -13,6 +14,16 @@ function lessonMetadata(lesson) {
     category: lesson.category,
     needsReview: lesson.needsReview,
     sources: lesson.sources || [],
+  };
+}
+
+function institutionMetadata(institution) {
+  return {
+    slug: institution.slug,
+    name: institution.name,
+    kind: institution.kind,
+    needsReview: institution.needsReview,
+    sources: institution.sources || [],
   };
 }
 
@@ -35,28 +46,41 @@ export const askAssistant = asyncHandler(async (req, res) => {
         answer: REFUSALS[guard][language],
         language,
         lessons: [],
+        institutions: [],
         reason: guard,
         warnings: [],
       },
     });
   }
 
-  const lessons = await findRelevantLessons(question, { limit: 4 });
+  const [lessons, institutions] = await Promise.all([
+    findRelevantLessons(question, { limit: 4 }),
+    findRelevantInstitutions(question, {
+      limit: 3,
+      contextSlug: req.body.contextSlug,
+    }),
+  ]);
 
-  if (lessons.length === 0) {
+  if (lessons.length === 0 && institutions.length === 0) {
     return res.json({
       success: true,
       data: {
         answer: REFUSALS['no-context'][language],
         language,
         lessons: [],
+        institutions: [],
         reason: 'no-context',
         warnings: [],
       },
     });
   }
 
-  const result = await askCivicAssistant({ question, language, lessons });
+  const result = await askCivicAssistant({
+    question,
+    language,
+    lessons,
+    institutions,
+  });
 
   res.json({
     success: true,
@@ -64,6 +88,7 @@ export const askAssistant = asyncHandler(async (req, res) => {
       answer: result.answer,
       language,
       lessons: result.lessons.map(lessonMetadata),
+      institutions: result.institutions.map(institutionMetadata),
       reason: 'grounded',
       warnings: result.warnings,
     },

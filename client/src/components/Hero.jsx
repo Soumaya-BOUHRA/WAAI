@@ -1,7 +1,23 @@
-import { useEffect, useState } from 'react'
-import { fetchStats } from '../api'
-import { Counter, Reveal, scrollToId, useUI } from '../ui'
+import { useEffect, useMemo, useState } from 'react'
+import { fetchInstitutions, fetchLesson, fetchLessons, fetchStats } from '../api'
+import { dossiers } from '../data'
+import { Counter, Reveal } from '../ui'
+import { useUI } from '../ui-hooks'
+import { Link } from '../router'
+import { useNavigate } from '../router-hooks'
+import { useLang } from '../i18n-hooks'
 import Icon, { MoroccoFlag } from './Icon'
+import LogoDots from './LogoDots'
+import LessonBody from './LessonBody'
+import { pickLocalized } from './institution-utils'
+
+function normalize(value) {
+  return (value || '')
+    .toString()
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+}
 
 const METRICS = [
   {
@@ -48,10 +64,6 @@ const copy = {
         <b>Bghiti tfhem, machi ghir tsma3 ?</b> Commence ici.
       </>
     ),
-    searchPlaceholder: 'Chnou bghiti tfhem lyoum ? ex: AMO, élections, commune...',
-    searchBtn: 'Chercher',
-    popular: 'Populaire :',
-    cta1: 'Découvrir les institutions',
     trust: (
       <>
         <span>
@@ -83,10 +95,6 @@ const copy = {
         <b>بغيتي تفهم، ماشي غير تسمع؟</b>
       </>
     ),
-    searchPlaceholder: 'شنو بغيتي تفهم اليوم ؟ مثال: AMO، الانتخابات، الجماعة...',
-    searchBtn: 'بحث',
-    popular: 'الأكثر بحثاً :',
-    cta1: 'اكتشف المؤسسات',
     trust: (
       <>
         <span>
@@ -104,20 +112,15 @@ const copy = {
   },
 }
 
-const tags = ['AMO', 'Parlement', 'Eau', 'Emploi', 'Fact-check']
-const tagLabels = {
-  AMO: 'AMO Santé',
-  Parlement: 'Parlement',
-  Eau: 'Eau & Sécheresse',
-  Emploi: 'Emploi jeunes',
-  'Fact-check': 'Fact-check',
-}
-
 export default function Hero({ lang, onSearch }) {
-  const t = copy[lang]
-  const [value, setValue] = useState('')
+  const t = copy[lang] || copy.fr
+  const { t: translate } = useLang()
+  const navigate = useNavigate()
+  const { openModal, notify } = useUI()
   const [statsData, setStatsData] = useState(null)
-  const { notify } = useUI()
+  const [searchIndex, setSearchIndex] = useState([])
+  const [query, setQuery] = useState('')
+  const [searchOpen, setSearchOpen] = useState(false)
 
   useEffect(() => {
     let alive = true
@@ -133,13 +136,93 @@ export default function Hero({ lang, onSearch }) {
     }
   }, [])
 
-  const submit = (q) => {
-    const term = (q ?? value).trim()
-    if (!term) {
-      notify('Écris un mot : AMO, Parlement, Eau, Emploi…')
+  useEffect(() => {
+    let alive = true
+
+    Promise.all([fetchInstitutions(), fetchLessons({ limit: 12 })])
+      .then(([institutionData, lessonData]) => {
+        if (!alive) return
+        const institutions = (institutionData?.institutions || []).map((item) => ({
+          type: 'institution',
+          slug: item.slug,
+          icon: item.icon || 'landmark',
+          label: pickLocalized(item.name, lang),
+          sub: pickLocalized(item.tagline, lang),
+        }))
+        const lessons = (lessonData?.lessons || []).map((item) => ({
+          type: 'lesson',
+          slug: item.slug,
+          icon: 'book-open',
+          label: pickLocalized(item.title, lang),
+          sub: pickLocalized(item.summary, lang),
+        }))
+        setSearchIndex([...institutions, ...lessons])
+      })
+      .catch(() => {
+        if (alive) setSearchIndex([])
+      })
+
+    return () => {
+      alive = false
+    }
+  }, [lang])
+
+  const normalizedQuery = normalize(query)
+
+  const matches = useMemo(() => {
+    if (normalizedQuery.length < 2) return []
+
+    const dossierItems = dossiers.map((item) => ({
+      type: 'dossier',
+      slug: item.title,
+      icon: item.icon,
+      label: item.title,
+      sub: item.desc,
+    }))
+
+    return [...searchIndex, ...dossierItems]
+      .filter(
+        (item) =>
+          normalize(item.label).includes(normalizedQuery) ||
+          normalize(item.sub).includes(normalizedQuery),
+      )
+      .slice(0, 6)
+  }, [normalizedQuery, searchIndex])
+
+  const showSuggestions = searchOpen && normalizedQuery.length >= 2
+
+  const submitSearch = (event) => {
+    event.preventDefault()
+    const clean = query.trim()
+    if (!clean) return
+    setSearchOpen(false)
+    onSearch?.(clean)
+  }
+
+  const selectSuggestion = async (item) => {
+    setSearchOpen(false)
+
+    if (item.type === 'institution') {
+      navigate(`/institutions/${item.slug}`)
       return
     }
-    onSearch(term)
+
+    if (item.type === 'lesson') {
+      try {
+        const lesson = await fetchLesson(item.slug)
+        openModal({
+          title: pickLocalized(lesson.title, lang),
+          ar: lang !== 'ar' ? pickLocalized(lesson.title, 'ar') : '',
+          body: <LessonBody lesson={lesson} />,
+          hideCta: true,
+        })
+      } catch (err) {
+        notify(err?.message || translate('common.error'))
+      }
+      return
+    }
+
+    onSearch?.(item.label)
   }
 
   const visibleStats = statsData
@@ -151,7 +234,6 @@ export default function Hero({ lang, onSearch }) {
 
   return (
     <section className="hero" id="accueil">
-      <div className="pattern" />
       <div className="aurora aurora-1" />
       <div className="aurora aurora-2" />
       <div className="hero-ring hero-ring-1" />
@@ -159,60 +241,150 @@ export default function Hero({ lang, onSearch }) {
 
       <div className="hero-wrap">
         <div className="hero-copy">
-          <span className="eyebrow hero-anim" style={{ '--i': 0 }}>
-            <span className="dot" /> {t.eyebrow} &nbsp;
+          <span
+            className="eyebrow"
+            data-reveal="up"
+            data-reveal-onload
+            data-reveal-delay="0"
+          >
+            <LogoDots /> {t.eyebrow} &nbsp;
             <MoroccoFlag width={18} /> Maroc
           </span>
-          <h1 className="hero-anim" style={{ '--i': 1 }} lang={lang}>
+          <h1
+            className="hero-line"
+            data-reveal="up"
+            data-reveal-onload
+            data-reveal-delay="120"
+            lang={lang}
+          >
             {t.h1}
           </h1>
-          <p className="ar-big hero-anim" style={{ '--i': 2 }}>
+          <p
+            className="ar-big"
+            data-reveal="up"
+            data-reveal-onload
+            data-reveal-delay="240"
+          >
             اللقاح الفعّال هو <b>وعي</b> الناس !
           </p>
-          <p className="lead hero-anim" style={{ '--i': 3 }}>
+          <p
+            className="lead"
+            data-reveal="up"
+            data-reveal-onload
+            data-reveal-delay="360"
+          >
             {t.lead}
           </p>
 
-          <div className="searchbar hero-anim" style={{ '--i': 4 }}>
-            <input
-              value={value}
-              onChange={(e) => setValue(e.target.value)}
-              onKeyDown={(e) => e.key === 'Enter' && submit()}
-              placeholder={t.searchPlaceholder}
-              aria-label="Recherche"
-            />
-            <button onClick={() => submit()}>
-              <Icon name="search" size={16} /> {t.searchBtn}
-            </button>
+          <div
+            className="hero-search"
+            data-reveal="up"
+            data-reveal-onload
+            data-reveal-delay="480"
+            onBlur={(event) => {
+              if (!event.currentTarget.contains(event.relatedTarget)) {
+                setSearchOpen(false)
+              }
+            }}
+          >
+            <form role="search" onSubmit={submitSearch}>
+              <div className="hero-search-box">
+                <Icon name="search" size={20} />
+                <input
+                  type="search"
+                  value={query}
+                  onChange={(event) => {
+                    setQuery(event.target.value)
+                    setSearchOpen(true)
+                  }}
+                  onFocus={() => setSearchOpen(true)}
+                  placeholder={translate('hero.searchPlaceholder')}
+                  aria-label={translate('hero.searchPlaceholder')}
+                  aria-expanded={showSuggestions}
+                  aria-controls="hero-search-list"
+                  autoComplete="off"
+                />
+                <button type="submit" className="btn btn-red">
+                  {translate('hero.search')}
+                  <span className="btn-orb">
+                    <Icon name="arrow-right" size={15} />
+                  </span>
+                </button>
+              </div>
+
+              {showSuggestions ? (
+                matches.length ? (
+                  <ul className="hero-suggestions" id="hero-search-list" role="listbox">
+                    {matches.map((item) => (
+                      <li key={`${item.type}-${item.slug}`} role="option" aria-selected="false">
+                        <button type="button" onClick={() => selectSuggestion(item)}>
+                          <span className="sug-icon">
+                            <Icon name={item.icon} size={17} />
+                          </span>
+                          <span className="sug-text">
+                            <b>{item.label}</b>
+                            {item.sub ? <small>{item.sub}</small> : null}
+                          </span>
+                          <span className="sug-type">
+                            {translate(`search.type.${item.type}`)}
+                          </span>
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <div className="hero-suggestions empty">
+                    {translate('hero.noSuggestion')}
+                  </div>
+                )
+              ) : null}
+            </form>
+
+            <div className="hero-search-hints">
+              <span>{translate('hero.try')}</span>
+              {['Constitution', 'Parlement', 'HCP'].map((term) => (
+                <button
+                  type="button"
+                  key={term}
+                  onClick={() => {
+                    setQuery(term)
+                    setSearchOpen(true)
+                  }}
+                >
+                  {term}
+                </button>
+              ))}
+            </div>
           </div>
 
-          <div className="hero-ctas hero-anim" style={{ '--i': 5 }}>
-            <button
-              className="btn btn-red"
-              onClick={() => scrollToId('institutions')}
-            >
-              <Icon name="landmark" size={18} /> {t.cta1}
-              <Icon name="arrow-right" size={16} />
-            </button>
+          <div
+            className="hero-ctas"
+            data-reveal="up"
+            data-reveal-onload
+            data-reveal-delay="600"
+          >
+            <Link to="/explorer" className="btn btn-red hero-cta-primary">
+              <Icon name="compass" size={18} />
+              {translate('nav.explore')}
+              <span className="btn-orb">
+                <Icon name="arrow-right" size={15} />
+              </span>
+            </Link>
+            <Link to="/connexion" className="btn btn-white hero-cta-secondary">
+              <Icon name="user" size={18} />
+              {translate('nav.login')}
+              <span className="btn-orb">
+                <Icon name="arrow-right" size={15} />
+              </span>
+            </Link>
           </div>
 
-          <div className="tags hero-anim" style={{ '--i': 6 }}>
-            <span className="tags-label">{t.popular}</span>
-            {tags.map((tag) => (
-              <button
-                key={tag}
-                className="tag"
-                onClick={() => {
-                  setValue(tag)
-                  submit(tag)
-                }}
-              >
-                {tagLabels[tag]}
-              </button>
-            ))}
-          </div>
-
-          <p className="trust hero-anim" style={{ '--i': 7 }}>
+          <p
+            className="trust"
+            data-reveal="up"
+            data-reveal-onload
+            data-reveal-delay="720"
+          >
             {t.trust}
           </p>
         </div>
@@ -221,7 +393,7 @@ export default function Hero({ lang, onSearch }) {
       {showStats && (
         <div className="stats">
           {visibleStats.map((metric, i) => (
-            <Reveal className="stat" key={metric.key} delay={i * 90}>
+            <Reveal className="stat" key={metric.key} delay={i * 120}>
               <i>
                 <Icon name={metric.icon} size={22} />
               </i>
@@ -229,7 +401,7 @@ export default function Hero({ lang, onSearch }) {
                 <b>
                   <Counter to={Number(statsData[metric.key])} />
                 </b>
-                <p>{metric.label[lang]}</p>
+                <p>{metric.label[lang] || metric.label.fr}</p>
               </div>
             </Reveal>
           ))}

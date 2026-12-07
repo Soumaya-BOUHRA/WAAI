@@ -1,0 +1,93 @@
+{
+  "slug": "bank-al-maghrib",
+  "kind": "institution",
+  "parent": "institutions-de-gouvernance",
+  "order": 3,
+  "icon": "building",
+  "name": {
+    "fr": "Bank Al-Maghrib",
+    "ar": "بنك المغرب"
+  },
+  "tagline": {
+    "fr": "La banque centrale du Maroc, chargée notamment de la politique monétaire et de la stabilité financière.",
+    "ar": "البنك المركزي للمغرب، المكلف أساساً بالسياسة النقدية والاستقرار المالي."
+  },
+  "definition": {
+    "fr": "Bank Al-Maghrib est la banque centrale du pays. Elle conduit la politique monétaire, émet la monnaie et contribue à la stabilité du système financier. Ses missions et son statut sont définis par la loi.",
+    "ar": "بنك المغرب هو البنك المركزي للبلاد. يقود السياسة النقدية، ويصدر العملة، ويساهم في استقرار النظام المالي. ويحدد القانون مهامه ونظامه."
+  },
+  "role": {
+    "fr": "La banque centrale agit sur les conditions monétaires et surveille les établissements de crédit dans le cadre de ses compétences. Elle publie des informations économiques et financières et contribue à la stabilité des prix et du système financier.",
+    "ar": "يؤثر البنك المركزي في الظروف النقدية ويراقب مؤسسات الائتمان في إطار اختصاصاته. وينشر معلومات اقتصادية ومالية ويساهم في استقرار الأسعار والنظام المالي."
+  },
+  "stakes": {
+    "fr": "La politique monétaire influence le crédit, l’épargne et le pouvoir d’achat. Les enjeux portent sur l’indépendance de la banque centrale, la clarté de ses décisions et la qualité de l’information économique mise à disposition du public.",
+    "ar": "تؤثر السياسة النقدية في الائتمان والادخار والقدرة الشرائية. وتتعلق الرهانات باستقلال البنك المركزي، ووضوح قراراته، وجودة المعلومة الاقتصادية المتاحة للجمهور."
+  },
+  "limits": {
+    "fr": "Bank Al-Maghrib ne décide pas seule du budget de l’État ni de la politique fiscale. Son action s’inscrit dans un mandat légal et s’articule avec les autres politiques publiques. Elle ne remplace pas les décisions du Gouvernement et du Parlement.",
+    "ar": "لا يقرر بنك المغرب وحده ميزانية الدولة ولا السياسة الجبائية. ويندرج عمله في اختصاص قانوني ويتكامل مع السياسات العمومية الأخرى. ولا يحل محل قرارات الحكومة والبرلمان."
+  },
+  "topics": [
+    {
+      "slug": "politique-monetaire",
+      "label": {
+        "fr": "Politique monétaire",
+        "ar": "السياسة النقدية"
+      },
+      "body": {
+        "fr": "La politique monétaire regroupe les décisions qui influencent la monnaie, le crédit et les taux d’intérêt. Elle vise notamment la stabilité des prix et le soutien à l’activité économique, dans le cadre du mandat de la banque centrale.",
+        "ar": "تجمع السياسة النقدية القرارات التي تؤثر في العملة والائتمان وأسعار الفائدة. وتهدف أساساً إلى استقرار الأسعار ودعم النشاط الاقتصادي، في إطار اختصاص البنك المركزي."
+      },
+      "sources": []
+    },
+    {
+      "slug": "stabilite-financiere",
+      "label": {
+        "fr": "Stabilité financière",
+        "ar": "الاستقرار المالي"
+      },
+      "body": {
+        "fr": "La stabilité financière désigne la capacité du système financier à fonctionner sans crises majeures. La banque centrale surveille les risques et peut prendre des mesures prudentielle dans son domaine de compétence.",
+        "ar": "يعني الاستقرار المالي قدرة النظام المالي على العمل دون أزمات كبرى. ويراقب البنك المركزي المخاطر ويمكنه اتخاذ تدابير احترازية في مجال اختصاصه."
+      },
+      "sources": []
+    }
+  ],
+  "reality": {
+    "findings": [],
+    "viewpoints": [],
+    "note": {
+      "fr": "",
+      "ar": ""
+    }
+  },
+  "keyTerms": [
+    {
+      "term": {
+        "fr": "Banque centrale",
+        "ar": "البنك المركزي"
+      },
+      "meaning": {
+        "fr": "Institution chargée de la monnaie et de la stabilité du système financier.",
+        "ar": "مؤسسة مكلفة بالعملة واستقرار النظام المالي."
+      }
+    },
+    {
+      "term": {
+        "fr": "Taux d’intérêt",
+        "ar": "سعر الفائدة"
+      },
+      "meaning": {
+        "fr": "Coût du crédit ou rémunération de l’épargne, influencé par la politique monétaire.",
+        "ar": "كلفة الائتمان أو عائد الادخار، ويتأثر بالسياسة النقدية."
+      }
+    }
+  ],
+  "sources": [],
+  "related": ["institutions-de-gouvernance", "hcp"],
+  "lessons": ["economie-notions-de-base"],
+  "needsReview": true,
+  "lastReviewedAt": null,
+  "status": "published"
+}

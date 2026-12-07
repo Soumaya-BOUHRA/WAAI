@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { scrollToId, useUI } from '../ui'
+import { scrollToId, useUI } from '../ui-hooks'
 import Icon from './Icon'
 
 export default function Modal() {
@@ -30,15 +30,17 @@ export default function Modal() {
         </div>
         <p className="modal-ar">{modal?.ar}</p>
         <div className="modal-body">{modal?.body}</div>
-        <button
-          className="btn btn-red full modal-cta"
-          onClick={() => {
-            closeModal()
-            scrollToId('quiz')
-          }}
-        >
-          Tester ce que j’ai compris →
-        </button>
+        {modal?.hideCta ? null : (
+          <button
+            className="btn btn-red full modal-cta"
+            onClick={() => {
+              closeModal()
+              scrollToId('quiz')
+            }}
+          >
+            Tester ce que j’ai compris →
+          </button>
+        )}
       </div>
     </div>
   )

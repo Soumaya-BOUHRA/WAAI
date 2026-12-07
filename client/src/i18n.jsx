@@ -1,0 +1,756 @@
+import { useCallback, useEffect, useMemo, useState } from 'react'
+import { LanguageContext } from './i18n-context'
+import { useLang } from './i18n-hooks'
+
+const LANG_KEY = 'waai_lang'
+
+const fr = {
+  'common.home': 'Accueil',
+  'common.backHome': 'Retour à l’accueil',
+  'common.language': 'Langue',
+  'common.loading': 'Chargement…',
+  'common.save': 'Enregistrer',
+  'common.saving': 'Enregistrement…',
+  'common.retry': 'Réessayer',
+  'common.error': 'Une erreur est survenue.',
+  'common.logout': 'Se déconnecter',
+  'common.dashboard': 'Tableau de bord',
+  'common.seeAll': 'Tout voir',
+  'common.optional': 'facultatif',
+  'common.or': 'ou',
+  'common.required': 'Champ requis',
+  'common.close': 'Fermer',
+  'common.cancel': 'Annuler',
+  'common.discover': 'Découvrir',
+  'common.read': 'Lire',
+
+  'hero.searchPlaceholder': 'Rechercher une institution, une leçon, un dossier…',
+  'hero.search': 'Rechercher',
+  'hero.try': 'Essaie :',
+  'hero.noSuggestion': 'Aucune suggestion pour le moment.',
+  'search.type.institution': 'Institution',
+  'search.type.lesson': 'Leçon',
+  'search.type.dossier': 'Dossier',
+
+  'explore.institutionsDesc': 'Qui décide, qui contrôle, et comment ça fonctionne.',
+  'explore.verifyDesc': 'Décomposer une info, repérer les biais, remonter à la source.',
+  'explore.lessonsDesc': 'Des leçons courtes et sourcées, en français et en arabe.',
+  'explore.quizDesc': 'Teste ta compréhension et repère ce qui reste flou.',
+
+  'weekly.all': 'Toutes les leçons',
+  'weekly.loadError': 'Impossible de charger les leçons pour le moment.',
+  'weekly.empty': 'Aucune leçon publiée pour le moment.',
+
+  'inst.review': 'Contenu en cours de vérification',
+  'inst.verified': 'Contenu vérifié',
+  'inst.status.draft': 'Brouillon',
+  'inst.status.pending': 'En cours de vérification',
+  'inst.status.verified': 'Contenu vérifié',
+  'inst.admin.title': 'Validation du contenu',
+  'inst.admin.verified': 'Marquer comme vérifié',
+  'inst.admin.pending': 'Remettre en vérification',
+  'inst.admin.draft': 'Passer en brouillon',
+  'inst.admin.saved': 'Statut de vérification mis à jour.',
+  'inst.admin.error': 'Impossible de mettre à jour le statut.',
+  'inst.open': 'Ouvrir la fiche',
+  'inst.all': 'Toutes les fiches',
+  'inst.title': 'Institutions',
+  'inst.subtitle':
+    'Des fiches claires pour comprendre qui fait quoi, avec les limites et les sources.',
+  'inst.loadError': 'Impossible de charger les fiches pour le moment.',
+  'inst.empty': 'Aucune fiche publiée pour le moment.',
+  'inst.disclaimer':
+    'Ces fiches sont pédagogiques et générales. Elles ne remplacent pas un texte juridique ni un conseil personnalisé.',
+  'inst.notFound': 'Cette fiche n’existe pas ou n’est pas encore publiée.',
+  'inst.toc': 'Dans cette fiche',
+  'inst.lastReview': 'Dernière vérification',
+  'inst.pending': 'à venir',
+  'inst.ask': 'Poser une question',
+  'inst.reviewNote':
+    'Cette fiche est en cours de relecture. Les observations sans source ne sont pas affichées.',
+  'inst.section.definition': 'Définition',
+  'inst.section.role': 'Rôle et missions',
+  'inst.section.stakes': 'Enjeux',
+  'inst.section.limits': 'Limites',
+  'inst.section.practice': 'Dans la pratique',
+  'inst.section.topics': 'Thèmes',
+  'inst.section.terms': 'Termes clés',
+  'inst.section.sources': 'Sources',
+  'inst.section.related': 'Pour aller plus loin',
+  'inst.framework': 'Ce que prévoit le cadre',
+  'inst.observations': 'Ce que l’on observe',
+  'inst.noFindings': 'Aucune observation sourcée n’est disponible pour le moment.',
+  'inst.viewpoints': 'Points de vue',
+  'inst.observationNote':
+    'Ces observations sont attribuées à leurs sources. WAAI ne prend pas position.',
+  'inst.sourcesMissing': 'Sources à compléter.',
+  'inst.noTopics': 'Thèmes à compléter.',
+  'inst.noTerms': 'Glossaire à compléter.',
+  'inst.noRelated': 'Liens à compléter.',
+  'inst.children': 'Institutions rattachées',
+  'inst.relatedInstitutions': 'Fiches liées',
+  'inst.relatedLessons': 'Leçons liées',
+  'inst.backToFiche': 'Retour à la fiche',
+
+  'feedback.title': 'Signaler une erreur',
+  'feedback.report': 'Signaler une erreur',
+  'feedback.message': 'Décris l’erreur ou la précision à apporter',
+  'feedback.placeholder': 'Ex. : une date, une source ou une formulation à corriger…',
+  'feedback.email': 'Email (facultatif)',
+  'feedback.submit': 'Envoyer',
+  'feedback.sent': 'Merci ! Ton signalement a bien été envoyé.',
+  'feedback.tooShort': 'Ajoute un peu plus de détails (10 caractères minimum).',
+
+  'assistant.title': 'Assistant civique',
+  'assistant.subtitle':
+    'Pose une question sur une institution ou une leçon. Les réponses s’appuient sur les contenus WAAI.',
+  'assistant.context': 'Question sur',
+  'assistant.question': 'Ta question',
+  'assistant.placeholder': 'Ex. : quel est le rôle du Parlement ?',
+  'assistant.ask': 'Demander',
+  'assistant.answer': 'Réponse',
+  'assistant.tooShort': 'Écris une question un peu plus longue.',
+  'assistant.lessonsUsed': 'Leçons utilisées',
+  'assistant.institutionsUsed': 'Fiches utilisées',
+  'assistant.note':
+    'Réponse générée à partir des contenus WAAI. Vérifie toujours les sources officielles.',
+
+  'nav.login': 'Connexion',
+  'nav.join': 'Rejoindre WAAI',
+  'nav.logout': 'Déconnexion',
+  'nav.explore': 'Explorer',
+  'nav.institutions': 'Institutions',
+  'nav.lessons': 'Leçons',
+  'nav.verify': 'Vérifier',
+  'nav.dossiers': 'Dossiers',
+  'nav.rights': 'Droits & Démarches',
+  'nav.quiz': 'Quiz',
+  'nav.initiatives': 'Initiatives',
+  'nav.community': 'Communauté',
+  'nav.methodology': 'Méthodologie',
+  'nav.verifyInfo': 'Vérifier une info',
+  'nav.menu': 'Menu',
+  'nav.openMenu': 'Ouvrir le menu',
+  'nav.closeMenu': 'Fermer le menu',
+
+  'explorer.title': 'Explorer WAAI',
+  'explorer.subtitle':
+    'Choisis une section pour comprendre, vérifier et agir.',
+  'explorer.institutions': 'Comprends qui fait quoi au Maroc.',
+  'explorer.lessons': 'Apprends avec des contenus sourcés et vérifiés.',
+  'explorer.verify': 'Vérifie un message avant de le partager.',
+  'explorer.rights': 'Connais tes droits et tes démarches.',
+  'explorer.quiz': 'Teste ton esprit critique.',
+  'explorer.initiatives': 'Découvre et rejoins des actions citoyennes.',
+  'explorer.methodology': 'Vois comment WAAI vérifie et corrige.',
+
+  'auth.brandTagline': 'CONSCIENCE • MAROC',
+  'auth.joinTitle': 'Ta curiosité construit ton avenir.',
+  'auth.joinDesc':
+    'Rejoins WAAI pour apprendre, comprendre, explorer et suivre ton parcours citoyen.',
+  'auth.benefit1': 'Explore les institutions',
+  'auth.benefit2': 'Apprends à vérifier l’information',
+  'auth.benefit3': 'Suis ton parcours citoyen',
+  'auth.benefit4': 'Enregistre tes contenus préférés',
+  'auth.createAccount': 'Créer un compte',
+  'auth.signIn': 'Se connecter',
+  'auth.continueGoogle': 'Continuer avec Google',
+  'auth.guest': 'Explorer WAAI en invité',
+  'auth.haveAccount': 'Déjà un compte ?',
+  'auth.noAccount': 'Pas encore de compte ?',
+  'auth.forgot': 'Mot de passe oublié ?',
+  'auth.loginTitle': 'Bon retour sur WAAI.',
+  'auth.loginDesc': 'Connecte-toi pour retrouver ton parcours citoyen.',
+  'auth.registerTitle': 'Rejoins la communauté WAAI.',
+  'auth.registerDesc': 'Quelques informations suffisent pour commencer.',
+  'auth.forgotTitle': 'Réinitialiser ton mot de passe.',
+  'auth.forgotDesc':
+    'Indique ton email. Si un compte existe, un lien de réinitialisation sera généré.',
+  'auth.forgotSent':
+    'Si un compte correspond à cet email, un lien de réinitialisation a été généré.',
+  'auth.devLink': 'Lien de développement (email non configuré) :',
+  'auth.resetTitle': 'Choisis un nouveau mot de passe.',
+  'auth.resetDesc': 'Ton lien est à usage unique et expire rapidement.',
+  'auth.resetInvalid': 'Ce lien de réinitialisation est invalide ou a expiré.',
+  'auth.newPassword': 'Nouveau mot de passe',
+  'auth.confirmPassword': 'Confirmer le mot de passe',
+  'auth.currentPassword': 'Mot de passe actuel',
+  'auth.firstName': 'Prénom',
+  'auth.lastName': 'Nom',
+  'auth.displayName': 'Nom affiché',
+  'auth.email': 'Email',
+  'auth.acceptTerms': 'J’accepte les',
+  'auth.termsLink': 'conditions d’utilisation',
+  'auth.and': 'et la',
+  'auth.privacyLink': 'politique de confidentialité',
+  'auth.passwordHint': '8 caractères minimum, dont une lettre et un chiffre.',
+  'auth.showPassword': 'Afficher le mot de passe',
+  'auth.hidePassword': 'Masquer le mot de passe',
+  'auth.backLogin': 'Retour à la connexion',
+  'auth.backRegister': 'Créer un compte',
+  'auth.submitRegister': 'Créer mon compte',
+  'auth.submitLogin': 'Se connecter',
+  'auth.submitForgot': 'Envoyer le lien',
+  'auth.submitReset': 'Réinitialiser le mot de passe',
+  'auth.legalBanner':
+    'Page de démonstration : ce contenu juridique doit être remplacé par un texte validé avant toute mise en production.',
+  'auth.termsTitle': 'Conditions d’utilisation',
+  'auth.privacyTitle': 'Politique de confidentialité',
+  'auth.termsBody':
+    'WAAI est une plateforme éducative indépendante, neutre et non partisane. Les présentes conditions doivent encore être rédigées et validées juridiquement. Aucune clause contractuelle définitive n’est fournie à ce stade.',
+  'auth.privacyBody':
+    'WAAI ne collecte que les informations nécessaires au fonctionnement du compte. La politique de confidentialité définitive, incluant les durées de conservation et les droits des utilisateurs, doit encore être rédigée et validée.',
+  'auth.googleUnavailable':
+    'La connexion Google n’est pas configurée sur ce serveur.',
+  'auth.googleLoading': 'Chargement de Google…',
+  'auth.googleError': 'Google est momentanément indisponible.',
+  'auth.secureNote':
+    'Connexion sécurisée. WAAI ne partage jamais ton mot de passe.',
+  'auth.errRequired': 'Ce champ est requis.',
+  'auth.errEmail': 'Adresse email invalide.',
+  'auth.errPassword': 'Le mot de passe doit contenir au moins 8 caractères, une lettre et un chiffre.',
+  'auth.errPasswordMatch': 'Les mots de passe ne correspondent pas.',
+  'auth.errTerms': 'Tu dois accepter les conditions pour continuer.',
+  'auth.errGeneric': 'Impossible de continuer. Vérifie les informations saisies.',
+  'auth.errInvalidCredentials': 'Email ou mot de passe incorrect.',
+  'auth.errEmailExists': 'Un compte existe déjà avec cet email.',
+  'auth.errTooMany': 'Trop de tentatives. Réessaie dans quelques minutes.',
+  'auth.errNetwork':
+    'Connexion au serveur impossible. Vérifie ta connexion puis réessaie.',
+  'auth.errServer':
+    'Le serveur a rencontré une erreur. Réessaie dans un instant.',
+  'auth.errToken': 'Ce lien est invalide ou a expiré.',
+  'auth.googleOnly':
+    'Ce compte utilise Google. Connecte-toi avec Google ou définis un mot de passe depuis tes paramètres.',
+
+  'dash.menu': 'Menu du tableau de bord',
+  'dash.overview': 'Vue d’ensemble',
+  'dash.profile': 'Mon profil',
+  'dash.journey': 'Mon parcours',
+  'dash.lessons': 'Mes leçons',
+  'dash.favorites': 'Mes favoris',
+  'dash.quizzes': 'Mes quiz',
+  'dash.badges': 'Mes badges',
+  'dash.settings': 'Paramètres',
+  'dash.overviewDesc': 'Ton activité et tes prochaines étapes sur WAAI.',
+  'dash.profileDesc': 'Gère tes informations personnelles et ta sécurité.',
+  'dash.journeyDesc': 'Visualise ta progression dans les parcours WAAI.',
+  'dash.lessonsDesc': 'Retrouve tes leçons terminées et celles à découvrir.',
+  'dash.favoritesDesc': 'Les contenus que tu as enregistrés pour plus tard.',
+  'dash.quizzesDesc': 'Ton historique de quiz et tes scores réels.',
+  'dash.badgesDesc': 'Les distinctions obtenues grâce à ton parcours.',
+  'dash.settingsDesc': 'Langue, sécurité et préférences de ton compte.',
+  'dash.welcome': 'Bienvenue sur WAAI, {name}.',
+  'dash.welcomeSub': 'Continue ton parcours citoyen à ton rythme.',
+  'dash.memberSince': 'Membre depuis',
+  'dash.statsLessons': 'Leçons du parcours',
+  'dash.statsCompleted': 'Leçons terminées',
+  'dash.statsFavorites': 'Favoris',
+  'dash.statsQuizzes': 'Quiz complétés',
+  'dash.statsBest': 'Meilleur score',
+  'dash.continue': 'Reprendre l’apprentissage',
+  'dash.continueDesc': 'La prochaine leçon recommandée pour toi.',
+  'dash.recommended': 'Recommandé pour toi',
+  'dash.recentQuizzes': 'Derniers quiz',
+  'dash.achievements': 'Badges',
+  'dash.noData': 'Aucune donnée pour le moment.',
+  'dash.emptyLessons':
+    'Aucune leçon terminée pour l’instant. Commence par une leçon recommandée.',
+  'dash.emptyFavorites':
+    'Aucun favori. Enregistre une leçon depuis ton parcours pour la retrouver ici.',
+  'dash.emptyQuizzes':
+    'Aucun quiz complété. Les résultats apparaîtront ici après ta première tentative.',
+  'dash.emptyBadges':
+    'Aucun badge pour l’instant. Termine une leçon ou un quiz pour commencer.',
+  'dash.explore': 'Explorer les leçons',
+  'dash.markComplete': 'Marquer comme terminée',
+  'dash.completed': 'Terminée',
+  'dash.save': 'Enregistrer',
+  'dash.saved': 'Enregistré',
+  'dash.remove': 'Retirer',
+  'dash.openLesson': 'Ouvrir',
+  'dash.level': 'Niveau',
+  'dash.category': 'Parcours',
+  'dash.progress': 'Progression',
+  'dash.pathways': 'Parcours disponibles',
+  'dash.currentPath': 'Parcours en cours',
+  'dash.nextLesson': 'Prochaine leçon',
+  'dash.overall': 'Progression globale',
+  'dash.recentlyViewed': 'Consultées récemment',
+  'dash.completedLessons': 'Leçons terminées',
+  'dash.allLessons': 'À découvrir',
+  'dash.quizHistory': 'Historique des quiz',
+  'dash.bestScore': 'Meilleur score',
+  'dash.averageScore': 'Score moyen',
+  'dash.totalAttempts': 'Tentatives',
+  'dash.score': 'Score',
+  'dash.date': 'Date',
+  'dash.badgeEarned': 'Obtenu',
+  'dash.badgeLocked': 'À débloquer',
+  'dash.earned': '{earned} sur {total} badges obtenus',
+  'dash.settingsLanguage': 'Langue préférée',
+  'dash.settingsLanguageDesc':
+    'Cette langue est utilisée dans ton espace personnel et tes recommandations.',
+  'dash.settingsProfile': 'Informations du profil',
+  'dash.settingsPassword': 'Sécurité du compte',
+  'dash.settingsNotifications': 'Notifications',
+  'dash.settingsAccount': 'Compte',
+  'dash.notificationsSoon':
+    'Les préférences de notifications ne sont pas encore disponibles.',
+  'dash.deleteSoon':
+    'La suppression de compte sera disponible prochainement. Contacte l’équipe WAAI pour toute demande.',
+  'dash.accountInfo': 'Informations du compte',
+  'dash.readOnlyEmail':
+    'L’email ne peut pas être modifié depuis cette page.',
+  'dash.avatarUrl': 'URL de l’avatar',
+  'dash.bio': 'Présentation',
+  'dash.changePassword': 'Modifier le mot de passe',
+  'dash.currentPassword': 'Mot de passe actuel',
+  'dash.newPassword': 'Nouveau mot de passe',
+  'dash.confirmNewPassword': 'Confirmer le nouveau mot de passe',
+  'dash.passwordChanged': 'Mot de passe mis à jour.',
+  'dash.profileSaved': 'Profil mis à jour.',
+  'dash.languageSaved': 'Langue mise à jour.',
+  'dash.noPassword':
+    'Ton compte utilise Google. Tu peux définir un mot de passe pour te connecter également par email.',
+  'dash.role': 'Rôle',
+  'dash.provider': 'Connexion',
+  'dash.local': 'Email et mot de passe',
+  'dash.google': 'Google',
+  'dash.roleCitizen': 'Citoyen',
+  'dash.roleModerator': 'Modérateur',
+  'dash.roleAdmin': 'Administrateur',
+  'dash.viewJourney': 'Voir mon parcours',
+  'dash.browseLessons': 'Parcourir les leçons',
+  'dash.exploreFavorites': 'Voir mes favoris',
+  'dash.continueLearning': 'Continuer',
+  'dash.lessonCompletedSuccess': 'Leçon marquée comme terminée.',
+  'dash.favoriteAdded': 'Ajouté à tes favoris.',
+  'dash.favoriteRemoved': 'Retiré de tes favoris.',
+  'dash.newBadge': 'Nouveau badge débloqué !',
+  'dash.loadError': 'Impossible de charger ces données.',
+  'dash.tryAgain': 'Réessayer',
+  'dash.logoutConfirm': 'Se déconnecter de WAAI ?',
+  'dash.teacher': 'WAAI',
+
+  'cat.institutions': 'Institutions',
+  'cat.rights': 'Droits',
+  'cat.social': 'Société',
+  'cat.economy': 'Économie',
+  'cat.media-literacy': 'Éducation aux médias',
+  'level.beginner': 'Débutant',
+  'level.intermediate': 'Intermédiaire',
+  'level.advanced': 'Avancé',
+
+  'notfound.title': 'Page introuvable',
+  'notfound.desc': 'Cette page n’existe pas ou a été déplacée.',
+}
+
+const ar = {
+  'common.home': 'الرئيسية',
+  'common.backHome': 'العودة إلى الرئيسية',
+  'common.language': 'اللغة',
+  'common.loading': 'جار التحميل…',
+  'common.save': 'حفظ',
+  'common.saving': 'جار الحفظ…',
+  'common.retry': 'إعادة المحاولة',
+  'common.error': 'حدث خطأ.',
+  'common.logout': 'تسجيل الخروج',
+  'common.dashboard': 'لوحة التحكم',
+  'common.seeAll': 'عرض الكل',
+  'common.optional': 'اختياري',
+  'common.or': 'أو',
+  'common.required': 'حقل مطلوب',
+  'common.close': 'إغلاق',
+  'common.cancel': 'إلغاء',
+  'common.discover': 'اكتشف',
+  'common.read': 'اقرأ',
+
+  'hero.searchPlaceholder': 'ابحث عن مؤسسة أو درس أو ملف…',
+  'hero.search': 'بحث',
+  'hero.try': 'جرّب:',
+  'hero.noSuggestion': 'لا توجد اقتراحات حالياً.',
+  'search.type.institution': 'مؤسسة',
+  'search.type.lesson': 'درس',
+  'search.type.dossier': 'ملف',
+
+  'explore.institutionsDesc': 'من يقرر، من يراقب، وكيف تعمل المؤسسات.',
+  'explore.verifyDesc': 'فكّك الخبر، اكتشف التحيزات، وارجع إلى المصدر.',
+  'explore.lessonsDesc': 'دروس قصيرة موثقة بالعربية والفرنسية.',
+  'explore.quizDesc': 'اختبر فهمك وحدد ما يزال غامضاً.',
+
+  'weekly.all': 'كل الدروس',
+  'weekly.loadError': 'تعذر تحميل الدروس حالياً.',
+  'weekly.empty': 'لا توجد دروس منشورة حالياً.',
+
+  'inst.review': 'محتوى قيد التحقق',
+  'inst.verified': 'محتوى موثّق',
+  'inst.status.draft': 'مسودة',
+  'inst.status.pending': 'قيد التحقق',
+  'inst.status.verified': 'محتوى موثّق',
+  'inst.admin.title': 'التحقق من المحتوى',
+  'inst.admin.verified': 'تحديد كموثّق',
+  'inst.admin.pending': 'إعادة إلى قيد التحقق',
+  'inst.admin.draft': 'تحويل إلى مسودة',
+  'inst.admin.saved': 'تم تحديث حالة التحقق.',
+  'inst.admin.error': 'تعذر تحديث الحالة.',
+  'inst.open': 'فتح البطاقة',
+  'inst.all': 'كل البطاقات',
+  'inst.title': 'المؤسسات',
+  'inst.subtitle': 'بطاقات واضحة لفهم من يفعل ماذا، مع الحدود والمصادر.',
+  'inst.loadError': 'تعذر تحميل البطاقات حالياً.',
+  'inst.empty': 'لا توجد بطاقات منشورة حالياً.',
+  'inst.disclaimer':
+    'هذه البطاقات تربوية وعامة، ولا تعوض النص القانوني أو الاستشارة الشخصية.',
+  'inst.notFound': 'هذه البطاقة غير موجودة أو لم تُنشر بعد.',
+  'inst.toc': 'في هذه البطاقة',
+  'inst.lastReview': 'آخر تحقق',
+  'inst.pending': 'قريباً',
+  'inst.ask': 'اطرح سؤالاً',
+  'inst.reviewNote': 'هذه البطاقة قيد المراجعة. لا تُعرض الملاحظات غير الموثقة.',
+  'inst.section.definition': 'التعريف',
+  'inst.section.role': 'الدور والمهام',
+  'inst.section.stakes': 'الرهانات',
+  'inst.section.limits': 'الحدود',
+  'inst.section.practice': 'في الممارسة',
+  'inst.section.topics': 'المواضيع',
+  'inst.section.terms': 'مصطلحات أساسية',
+  'inst.section.sources': 'المصادر',
+  'inst.section.related': 'للمزيد',
+  'inst.framework': 'ما يحدده الإطار',
+  'inst.observations': 'ما نلاحظه',
+  'inst.noFindings': 'لا توجد ملاحظات موثقة حالياً.',
+  'inst.viewpoints': 'وجهات النظر',
+  'inst.observationNote': 'هذه الملاحظات منسوبة إلى مصادرها. وعي لا يتبنى موقفاً.',
+  'inst.sourcesMissing': 'المصادر قيد الإكمال.',
+  'inst.noTopics': 'المواضيع قيد الإكمال.',
+  'inst.noTerms': 'المعجم قيد الإكمال.',
+  'inst.noRelated': 'الروابط قيد الإكمال.',
+  'inst.children': 'مؤسسات تابعة',
+  'inst.relatedInstitutions': 'بطاقات مرتبطة',
+  'inst.relatedLessons': 'دروس مرتبطة',
+  'inst.backToFiche': 'العودة إلى البطاقة',
+
+  'feedback.title': 'الإبلاغ عن خطأ',
+  'feedback.report': 'الإبلاغ عن خطأ',
+  'feedback.message': 'صف الخطأ أو التصحيح المطلوب',
+  'feedback.placeholder': 'مثال: تاريخ أو مصدر أو صياغة تحتاج تصحيحاً…',
+  'feedback.email': 'البريد الإلكتروني (اختياري)',
+  'feedback.submit': 'إرسال',
+  'feedback.sent': 'شكراً! تم إرسال تبليغك.',
+  'feedback.tooShort': 'أضف تفاصيل أكثر (10 أحرف على الأقل).',
+
+  'assistant.title': 'المساعد المدني',
+  'assistant.subtitle': 'اطرح سؤالاً حول مؤسسة أو درس. تعتمد الأجوبة على محتويات وعي.',
+  'assistant.context': 'سؤال حول',
+  'assistant.question': 'سؤالك',
+  'assistant.placeholder': 'مثال: ما دور البرلمان؟',
+  'assistant.ask': 'اسأل',
+  'assistant.answer': 'الجواب',
+  'assistant.tooShort': 'اكتب سؤالاً أطول قليلاً.',
+  'assistant.lessonsUsed': 'الدروس المستخدمة',
+  'assistant.institutionsUsed': 'البطاقات المستخدمة',
+  'assistant.note': 'جواب مُولّد من محتويات وعي. تحقق دائماً من المصادر الرسمية.',
+
+  'nav.login': 'تسجيل الدخول',
+  'nav.join': 'انضم إلى وعي',
+  'nav.logout': 'تسجيل الخروج',
+  'nav.explore': 'استكشاف',
+  'nav.institutions': 'المؤسسات',
+  'nav.lessons': 'الدروس',
+  'nav.verify': 'التحقق',
+  'nav.dossiers': 'الملفات',
+  'nav.rights': 'الحقوق والإجراءات',
+  'nav.quiz': 'اختبار',
+  'nav.initiatives': 'المبادرات',
+  'nav.community': 'المجتمع',
+  'nav.methodology': 'المنهجية',
+  'nav.verifyInfo': 'التحقق من معلومة',
+  'nav.menu': 'القائمة',
+  'nav.openMenu': 'فتح القائمة',
+  'nav.closeMenu': 'إغلاق القائمة',
+
+  'explorer.title': 'استكشاف وعي',
+  'explorer.subtitle': 'اختر قسماً للفهم والتحقق والعمل.',
+  'explorer.institutions': 'افهم من يفعل ماذا في المغرب.',
+  'explorer.lessons': 'تعلّم بمحتويات موثقة ومستندة إلى مصادر.',
+  'explorer.verify': 'تحقق من رسالة قبل مشاركتها.',
+  'explorer.rights': 'تعرّف على حقوقك وإجراءاتك.',
+  'explorer.quiz': 'اختبر تفكيرك النقدي.',
+  'explorer.initiatives': 'اكتشف وانضم إلى مبادرات مدنية.',
+  'explorer.methodology': 'انظر كيف يتحقق وعي ويصحّح.',
+
+  'auth.brandTagline': 'وعي • المغرب',
+  'auth.joinTitle': 'فضولك يبني مستقبلك.',
+  'auth.joinDesc':
+    'انضم إلى وعي لتتعلم وتفهم وتستكشف وتتابع مسارك المدني.',
+  'auth.benefit1': 'استكشف المؤسسات',
+  'auth.benefit2': 'تعلّم التحقق من المعلومة',
+  'auth.benefit3': 'تابع مسارك المدني',
+  'auth.benefit4': 'احفظ المحتويات المفضلة',
+  'auth.createAccount': 'إنشاء حساب',
+  'auth.signIn': 'تسجيل الدخول',
+  'auth.continueGoogle': 'المتابعة مع Google',
+  'auth.guest': 'استكشف وعي كزائر',
+  'auth.haveAccount': 'لديك حساب بالفعل؟',
+  'auth.noAccount': 'ليس لديك حساب؟',
+  'auth.forgot': 'نسيت كلمة المرور؟',
+  'auth.loginTitle': 'مرحباً بعودتك إلى وعي.',
+  'auth.loginDesc': 'سجّل الدخول لمتابعة مسارك المدني.',
+  'auth.registerTitle': 'انضم إلى مجتمع وعي.',
+  'auth.registerDesc': 'بعض المعلومات تكفي للبدء.',
+  'auth.forgotTitle': 'إعادة تعيين كلمة المرور.',
+  'auth.forgotDesc':
+    'أدخل بريدك الإلكتروني. إذا كان الحساب موجوداً، سيتم إنشاء رابط لإعادة التعيين.',
+  'auth.forgotSent':
+    'إذا كان هناك حساب بهذا البريد، فقد تم إنشاء رابط لإعادة التعيين.',
+  'auth.devLink': 'رابط للتطوير (البريد غير مهيأ):',
+  'auth.resetTitle': 'اختر كلمة مرور جديدة.',
+  'auth.resetDesc': 'الرابط صالح لمرة واحدة وينتهي بسرعة.',
+  'auth.resetInvalid': 'رابط إعادة التعيين غير صالح أو منتهي الصلاحية.',
+  'auth.newPassword': 'كلمة المرور الجديدة',
+  'auth.confirmPassword': 'تأكيد كلمة المرور',
+  'auth.currentPassword': 'كلمة المرور الحالية',
+  'auth.firstName': 'الاسم الشخصي',
+  'auth.lastName': 'الاسم العائلي',
+  'auth.displayName': 'الاسم المعروض',
+  'auth.email': 'البريد الإلكتروني',
+  'auth.acceptTerms': 'أوافق على',
+  'auth.termsLink': 'شروط الاستخدام',
+  'auth.and': 'و',
+  'auth.privacyLink': 'سياسة الخصوصية',
+  'auth.passwordHint': '8 أحرف على الأقل، تتضمن حرفاً ورقماً.',
+  'auth.showPassword': 'إظهار كلمة المرور',
+  'auth.hidePassword': 'إخفاء كلمة المرور',
+  'auth.backLogin': 'العودة لتسجيل الدخول',
+  'auth.backRegister': 'إنشاء حساب',
+  'auth.submitRegister': 'إنشاء حسابي',
+  'auth.submitLogin': 'تسجيل الدخول',
+  'auth.submitForgot': 'إرسال الرابط',
+  'auth.submitReset': 'إعادة تعيين كلمة المرور',
+  'auth.legalBanner':
+    'صفحة تجريبية: يجب استبدال هذا المحتوى القانوني بنص معتمد قبل النشر النهائي.',
+  'auth.termsTitle': 'شروط الاستخدام',
+  'auth.privacyTitle': 'سياسة الخصوصية',
+  'auth.termsBody':
+    'وعي منصة تعليمية مستقلة ومحايدة وغير حزبية. يجب كتابة هذه الشروط والتحقق منها قانونياً. لا تُقدَّم أي بنود تعاقدية نهائية في هذه المرحلة.',
+  'auth.privacyBody':
+    'لا يجمع وعي إلا المعلومات الضرورية لتشغيل الحساب. يجب إعداد سياسة خصوصية نهائية تتضمن مدد الحفظ وحقوق المستخدمين والتحقق منها.',
+  'auth.googleUnavailable': 'تسجيل الدخول عبر Google غير مهيأ على هذا الخادم.',
+  'auth.googleLoading': 'جار تحميل Google…',
+  'auth.googleError': 'Google غير متاح مؤقتاً.',
+  'auth.secureNote': 'اتصال آمن. لا يشارك وعي كلمة مرورك أبداً.',
+  'auth.errRequired': 'هذا الحقل مطلوب.',
+  'auth.errEmail': 'البريد الإلكتروني غير صالح.',
+  'auth.errPassword':
+    'يجب أن تتضمن كلمة المرور 8 أحرف على الأقل وحرفاً ورقماً.',
+  'auth.errPasswordMatch': 'كلمتا المرور غير متطابقتين.',
+  'auth.errTerms': 'يجب الموافقة على الشروط للمتابعة.',
+  'auth.errGeneric': 'تعذر المتابعة. تحقق من المعلومات المدخلة.',
+  'auth.errInvalidCredentials': 'البريد الإلكتروني أو كلمة المرور غير صحيحة.',
+  'auth.errEmailExists': 'يوجد حساب بالفعل بهذا البريد الإلكتروني.',
+  'auth.errTooMany': 'محاولات كثيرة. أعد المحاولة بعد بضع دقائق.',
+  'auth.errNetwork': 'تعذر الاتصال بالخادم. تحقق من اتصالك ثم أعد المحاولة.',
+  'auth.errServer': 'حدث خطأ في الخادم. أعد المحاولة بعد قليل.',
+  'auth.errToken': 'هذا الرابط غير صالح أو منتهي الصلاحية.',
+  'auth.googleOnly':
+    'هذا الحساب يستخدم Google. سجّل الدخول عبر Google أو حدد كلمة مرور من الإعدادات.',
+
+  'dash.menu': 'قائمة لوحة التحكم',
+  'dash.overview': 'نظرة عامة',
+  'dash.profile': 'ملفي',
+  'dash.journey': 'مساري',
+  'dash.lessons': 'دروسي',
+  'dash.favorites': 'المفضلة',
+  'dash.quizzes': 'اختباراتي',
+  'dash.badges': 'أوسمتي',
+  'dash.settings': 'الإعدادات',
+  'dash.overviewDesc': 'نشاطك وخطواتك القادمة على وعي.',
+  'dash.profileDesc': 'أدر معلوماتك الشخصية وأمان حسابك.',
+  'dash.journeyDesc': 'شاهد تقدمك في مسارات وعي.',
+  'dash.lessonsDesc': 'استرجع الدروس المكتملة والتي لم تكتشفها بعد.',
+  'dash.favoritesDesc': 'المحتويات التي حفظتها لوقت لاحق.',
+  'dash.quizzesDesc': 'سجل اختباراتك ونتائجك الحقيقية.',
+  'dash.badgesDesc': 'الشارات التي حصلت عليها من خلال مسارك.',
+  'dash.settingsDesc': 'اللغة والأمان وتفضيلات حسابك.',
+  'dash.welcome': 'مرحباً بك في وعي، {name}.',
+  'dash.welcomeSub': 'تابع مسارك المدني بالوتيرة التي تناسبك.',
+  'dash.memberSince': 'عضو منذ',
+  'dash.statsLessons': 'دروس المسار',
+  'dash.statsCompleted': 'دروس مكتملة',
+  'dash.statsFavorites': 'المفضلة',
+  'dash.statsQuizzes': 'اختبارات مكتملة',
+  'dash.statsBest': 'أفضل نتيجة',
+  'dash.continue': 'متابعة التعلم',
+  'dash.continueDesc': 'الدرس التالي المقترح لك.',
+  'dash.recommended': 'مقترح لك',
+  'dash.recentQuizzes': 'آخر الاختبارات',
+  'dash.achievements': 'الشارات',
+  'dash.noData': 'لا توجد بيانات حالياً.',
+  'dash.emptyLessons':
+    'لا يوجد درس مكتمل بعد. ابدأ بدرس مقترح.',
+  'dash.emptyFavorites':
+    'لا توجد مفضلة. احفظ درساً من مسارك لتجده هنا.',
+  'dash.emptyQuizzes':
+    'لا يوجد اختبار مكتمل. ستظهر النتائج هنا بعد أول محاولة.',
+  'dash.emptyBadges':
+    'لا توجد شارات بعد. أكمل درساً أو اختباراً للبدء.',
+  'dash.explore': 'استكشاف الدروس',
+  'dash.markComplete': 'تحديد كمكتمل',
+  'dash.completed': 'مكتمل',
+  'dash.save': 'حفظ',
+  'dash.saved': 'محفوظ',
+  'dash.remove': 'إزالة',
+  'dash.openLesson': 'فتح',
+  'dash.level': 'المستوى',
+  'dash.category': 'المسار',
+  'dash.progress': 'التقدم',
+  'dash.pathways': 'المسارات المتاحة',
+  'dash.currentPath': 'المسار الحالي',
+  'dash.nextLesson': 'الدرس التالي',
+  'dash.overall': 'التقدم الإجمالي',
+  'dash.recentlyViewed': 'تمت مشاهدتها مؤخراً',
+  'dash.completedLessons': 'دروس مكتملة',
+  'dash.allLessons': 'للاكتشاف',
+  'dash.quizHistory': 'سجل الاختبارات',
+  'dash.bestScore': 'أفضل نتيجة',
+  'dash.averageScore': 'المعدل',
+  'dash.totalAttempts': 'المحاولات',
+  'dash.score': 'النتيجة',
+  'dash.date': 'التاريخ',
+  'dash.badgeEarned': 'تم الحصول عليه',
+  'dash.badgeLocked': 'للفتح',
+  'dash.earned': '{earned} من {total} شارات',
+  'dash.settingsLanguage': 'اللغة المفضلة',
+  'dash.settingsLanguageDesc':
+    'تُستخدم هذه اللغة في مساحتك الشخصية وفي توصياتك.',
+  'dash.settingsProfile': 'معلومات الملف',
+  'dash.settingsPassword': 'أمان الحساب',
+  'dash.settingsNotifications': 'الإشعارات',
+  'dash.settingsAccount': 'الحساب',
+  'dash.notificationsSoon': 'تفضيلات الإشعارات غير متاحة بعد.',
+  'dash.deleteSoon':
+    'سيكون حذف الحساب متاحاً قريباً. تواصل مع فريق وعي لأي طلب.',
+  'dash.accountInfo': 'معلومات الحساب',
+  'dash.readOnlyEmail': 'لا يمكن تعديل البريد من هذه الصفحة.',
+  'dash.avatarUrl': 'رابط الصورة الرمزية',
+  'dash.bio': 'نبذة',
+  'dash.changePassword': 'تغيير كلمة المرور',
+  'dash.currentPassword': 'كلمة المرور الحالية',
+  'dash.newPassword': 'كلمة المرور الجديدة',
+  'dash.confirmNewPassword': 'تأكيد كلمة المرور الجديدة',
+  'dash.passwordChanged': 'تم تحديث كلمة المرور.',
+  'dash.profileSaved': 'تم تحديث الملف.',
+  'dash.languageSaved': 'تم تحديث اللغة.',
+  'dash.noPassword':
+    'حسابك يستخدم Google. يمكنك تحديد كلمة مرور لتسجيل الدخول بالبريد أيضاً.',
+  'dash.role': 'الدور',
+  'dash.provider': 'طريقة الدخول',
+  'dash.local': 'البريد وكلمة المرور',
+  'dash.google': 'Google',
+  'dash.roleCitizen': 'مواطن',
+  'dash.roleModerator': 'مشرف',
+  'dash.roleAdmin': 'مسؤول',
+  'dash.viewJourney': 'عرض مساري',
+  'dash.browseLessons': 'تصفح الدروس',
+  'dash.exploreFavorites': 'عرض المفضلة',
+  'dash.continueLearning': 'متابعة',
+  'dash.lessonCompletedSuccess': 'تم تحديد الدرس كمكتمل.',
+  'dash.favoriteAdded': 'أُضيف إلى المفضلة.',
+  'dash.favoriteRemoved': 'أُزيل من المفضلة.',
+  'dash.newBadge': 'تم فتح شارة جديدة!',
+  'dash.loadError': 'تعذر تحميل هذه البيانات.',
+  'dash.tryAgain': 'إعادة المحاولة',
+  'dash.logoutConfirm': 'تسجيل الخروج من وعي؟',
+  'dash.teacher': 'وعي',
+
+  'cat.institutions': 'المؤسسات',
+  'cat.rights': 'الحقوق',
+  'cat.social': 'المجتمع',
+  'cat.economy': 'الاقتصاد',
+  'cat.media-literacy': 'التربية الإعلامية',
+  'level.beginner': 'مبتدئ',
+  'level.intermediate': 'متوسط',
+  'level.advanced': 'متقدم',
+
+  'notfound.title': 'الصفحة غير موجودة',
+  'notfound.desc': 'هذه الصفحة غير موجودة أو تم نقلها.',
+}
+
+const messages = { fr, ar }
+
+function interpolate(template, vars) {
+  if (!vars) return template
+  return Object.keys(vars).reduce(
+    (acc, key) => acc.replaceAll(`{${key}}`, String(vars[key])),
+    template,
+  )
+}
+
+export function LanguageProvider({ children }) {
+  const [lang, setLangState] = useState(() => {
+    if (typeof window === 'undefined') return 'fr'
+    const stored = window.localStorage.getItem(LANG_KEY)
+    return stored === 'ar' || stored === 'fr' ? stored : 'fr'
+  })
+
+  const setLang = useCallback((next) => {
+    if (next !== 'ar' && next !== 'fr') return
+    setLangState(next)
+    if (typeof window !== 'undefined') {
+      window.localStorage.setItem(LANG_KEY, next)
+    }
+  }, [])
+
+  useEffect(() => {
+    if (typeof document !== 'undefined') {
+      document.documentElement.lang = lang
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr'
+    }
+  }, [lang])
+
+  const t = useCallback(
+    (key, vars) => {
+      const dict = messages[lang] || messages.fr
+      const value = dict[key] ?? messages.fr[key] ?? key
+      return interpolate(value, vars)
+    },
+    [lang],
+  )
+
+  const value = useMemo(
+    () => ({ lang, setLang, t, dir: lang === 'ar' ? 'rtl' : 'ltr' }),
+    [lang, setLang, t],
+  )
+
+  return (
+    <LanguageContext.Provider value={value}>
+      {children}
+    </LanguageContext.Provider>
+  )
+}
+
+export function LangSwitch({ className = '' }) {
+  const { lang, setLang } = useLang()
+
+  return (
+    <div className={`lang-switch ${className}`.trim()} role="group" aria-label="Langue">
+      <button
+        type="button"
+        className={lang === 'fr' ? 'on' : ''}
+        onClick={() => setLang('fr')}
+        aria-pressed={lang === 'fr'}
+      >
+        FR
+      </button>
+      <button
+        type="button"
+        className={lang === 'ar' ? 'on' : ''}
+        onClick={() => setLang('ar')}
+        aria-pressed={lang === 'ar'}
+      >
+        العربية
+      </button>
+    </div>
+  )
+}

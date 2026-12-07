@@ -1,0 +1,103 @@
+{
+  "slug": "justice",
+  "kind": "institution",
+  "parent": null,
+  "order": 4,
+  "icon": "scale",
+  "name": {
+    "fr": "La Justice",
+    "ar": "القضاء"
+  },
+  "tagline": {
+    "fr": "Le pouvoir chargé de trancher les litiges et de garantir les droits dans le cadre de la loi.",
+    "ar": "السلطة المكلفة بالفصل في النزاعات وضمان الحقوق في إطار القانون."
+  },
+  "definition": {
+    "fr": "La Justice est l’institution qui rend des décisions juridictionnelles. Elle tranche les litiges entre personnes, entre personnes et administrations, et juge les infractions selon la loi. Elle constitue un pouvoir distinct dont l’indépendance est un principe constitutionnel.",
+    "ar": "القضاء هو المؤسسة التي تصدر قرارات قضائية. يفصل في النزاعات بين الأشخاص، وبين الأشخاص والإدارات، ويحاكم الجرائم وفق القانون. ويُعد سلطة مستقلة يعتبر استقلالها مبدأ دستورياً."
+  },
+  "role": {
+    "fr": "Les juridictions appliquent les règles de droit aux situations qui leur sont soumises. Elles garantissent le droit à la défense, la présomption d’innocence et la motivation des décisions. Elles peuvent aussi contrôler la légalité de certains actes administratifs.",
+    "ar": "تطبق المحاكم قواعد القانون على الحالات المعروضة عليها. وتضمن الحق في الدفاع، وقرينة البراءة، وتعليل القرارات. ويمكنها أيضاً مراقبة مشروعية بعض القرارات الإدارية."
+  },
+  "stakes": {
+    "fr": "L’accès à la justice, la durée des procédures, l’indépendance des juges et la clarté des décisions sont des enjeux centraux. Pour le citoyen, comprendre l’organisation judiciaire aide à savoir vers quelle juridiction s’orienter et quelles garanties existent.",
+    "ar": "يُعد الولوج إلى العدالة، ومدة المساطر، واستقلال القضاة، ووضوح القرارات من الرهانات الأساسية. وبالنسبة للمواطن، يساعد فهم التنظيم القضائي على معرفة الجهة القضائية المختصة والضمانات المتاحة."
+  },
+  "limits": {
+    "fr": "La Justice ne peut pas agir en dehors des affaires dont elle est saisie et doit respecter les procédures. Ses décisions sont susceptibles de voies de recours selon les cas. Elle ne remplace ni le législateur ni l’administration, mais contrôle leurs actes dans les limites prévues par la loi.",
+    "ar": "لا يمكن للقضاء أن يتصرف خارج القضايا المعروضة عليه، ويتعين عليه احترام المساطر. وتخضع قراراته لسبل الطعن حسب الحالات. ولا يحل محل المشرع أو الإدارة، بل يراقب أعمالهما في الحدود التي يحددها القانون."
+  },
+  "topics": [
+    {
+      "slug": "independance",
+      "label": {
+        "fr": "Indépendance",
+        "ar": "الاستقلال"
+      },
+      "body": {
+        "fr": "L’indépendance de la justice signifie que les juges ne doivent pas recevoir d’instructions dans l’exercice de leur fonction juridictionnelle. Elle suppose des garanties statutaires et des mécanismes de contrôle disciplinaire. Les modalités concrètes sont fixées par le cadre constitutionnel et légal.",
+        "ar": "استقلال القضاء يعني ألا يتلقى القضاة تعليمات في ممارسة وظيفتهم القضائية. ويفترض ذلك ضمانات نظامية وآليات للمراقبة التأديبية. وتحدد الإطار الدستوري والقانوني التفاصيل العملية."
+      },
+      "sources": []
+    },
+    {
+      "slug": "proces-equitable",
+      "label": {
+        "fr": "Procès équitable",
+        "ar": "المحاكمة العادلة"
+      },
+      "body": {
+        "fr": "Le procès équitable repose sur des garanties comme le droit d’être entendu, le droit à un défenseur, l’égalité des parties et l’impartialité du juge. Ces garanties visent à assurer une décision fondée sur les faits et le droit. Leur application dépend des procédures et des recours disponibles.",
+        "ar": "تقوم المحاكمة العادلة على ضمانات مثل حق الاستماع، والحق في محامٍ، والمساواة بين الأطراف، وحياد القاضي. وتهدف هذه الضمانات إلى ضمان قرار مبني على الوقائع والقانون. ويتوقف تطبيقها على المساطر وسبل الطعن المتاحة."
+      },
+      "sources": []
+    }
+  ],
+  "reality": {
+    "findings": [],
+    "viewpoints": [],
+    "note": {
+      "fr": "",
+      "ar": ""
+    }
+  },
+  "keyTerms": [
+    {
+      "term": {
+        "fr": "Juridiction",
+        "ar": "جهة قضائية"
+      },
+      "meaning": {
+        "fr": "Organe chargé de juger un type de litige ou d’infraction.",
+        "ar": "جهاز مكلف بالفصل في نوع من النزاعات أو الجرائم."
+      }
+    },
+    {
+      "term": {
+        "fr": "Voie de recours",
+        "ar": "سبيل الطعن"
+      },
+      "meaning": {
+        "fr": "Moyen prévu par la loi pour contester une décision.",
+        "ar": "وسيلة يحددها القانون للطعن في قرار."
+      }
+    },
+    {
+      "term": {
+        "fr": "Présomption d’innocence",
+        "ar": "قرينة البراءة"
+      },
+      "meaning": {
+        "fr": "Principe selon lequel une personne est considérée innocente tant qu’une décision ne l’a pas déclarée coupable.",
+        "ar": "مبدأ يُعتبر بموجبه الشخص بريئاً إلى أن يصدر قرار يثبت إدانته."
+      }
+    }
+  ],
+  "sources": [],
+  "related": ["constitution", "parlement", "gouvernement"],
+  "lessons": ["droits-et-libertes-reperes", "institutions-publiques-reperes"],
+  "needsReview": true,
+  "lastReviewedAt": null,
+  "status": "published"
+}

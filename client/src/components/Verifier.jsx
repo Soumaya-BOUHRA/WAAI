@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { analysisChecks, claimCategories, facts } from '../data'
-import { Reveal, useUI } from '../ui'
+import { Reveal } from '../ui'
+import { useUI } from '../ui-hooks'
 import Icon from './Icon'
 
 const DEFAULT_CLAIM =
@@ -177,8 +178,13 @@ export default function Verifier() {
             ))}
           </div>
           <div>
-            {shownFacts.map((f) => (
-              <div className="fact" key={f.t}>
+            {shownFacts.map((f, i) => (
+              <Reveal
+                as="div"
+                className="fact"
+                key={f.t}
+                delay={(i % 4) * 120}
+              >
                 <div className="fact-top">
                   <h4>{f.t}</h4>
                   <span className={`badge ${f.cls}`}>{f.v}</span>
@@ -187,7 +193,7 @@ export default function Verifier() {
                 <p className="fact-src">
                   <Icon name="link" size={13} /> Source : {f.src}
                 </p>
-              </div>
+              </Reveal>
             ))}
             {!shownFacts.length && (
               <p className="empty-note">Aucun résultat.</p>

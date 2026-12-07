@@ -1,0 +1,503 @@
+/* ============================================================
+   WAAI — theme layer
+   Light theme is the default. Dark theme is opt-in via
+   html[data-theme="dark"] and persisted in localStorage.
+   ============================================================ */
+
+/* No star/geometric pattern anywhere: the cream background stays plain. */
+.pattern,
+.intro-pattern {
+  display: none !important;
+}
+
+/* ---------- Theme toggle (header) ---------- */
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 999px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--navy);
+  transition:
+    background-color var(--dur) var(--ease-out),
+    border-color var(--dur) var(--ease-out),
+    color var(--dur) var(--ease-out),
+    transform var(--dur) var(--ease-out);
+}
+
+.theme-toggle:hover {
+  border-color: var(--teal);
+  color: var(--teal-ink);
+}
+
+.theme-toggle:active {
+  transform: scale(0.96);
+}
+
+.theme-toggle svg {
+  pointer-events: none;
+}
+
+/* ---------- Dark theme surfaces ---------- */
+
+html[data-theme='dark'] body {
+  background: var(--cream);
+  color: var(--ink);
+}
+
+html[data-theme='dark'] header {
+  background: rgba(11, 18, 32, 0.88);
+  border-bottom-color: transparent;
+}
+
+html[data-theme='dark'] header.scrolled {
+  background: rgba(11, 18, 32, 0.9);
+  border-bottom-color: var(--border);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme='dark'] .topbar {
+  background: #06142b;
+}
+
+html[data-theme='dark'] .logo-img {
+  border-color: var(--border);
+  background: var(--card);
+}
+
+html[data-theme='dark'] .logo-txt strong,
+html[data-theme='dark'] .logo-txt small {
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .logo-txt strong i {
+  color: #ff5c8a;
+}
+
+html[data-theme='dark'] .links a {
+  color: var(--muted);
+}
+
+html[data-theme='dark'] .links a:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .inst-toc nav a.is-active {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--ink);
+  box-shadow: inset 3px 0 0 var(--teal);
+}
+
+html[data-theme='dark'] .links a.active {
+  background: transparent;
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .links a.nav-community {
+  color: #4fe0d3;
+  background: rgba(79, 224, 211, 0.12);
+  border-color: rgba(79, 224, 211, 0.35);
+}
+
+html[data-theme='dark'] .links a.nav-community:hover,
+html[data-theme='dark'] .links a.nav-community.active {
+  color: #06251f;
+  background: #4fe0d3;
+  border-color: #4fe0d3;
+}
+
+html[data-theme='dark'] .lang {
+  background: var(--card);
+  border-color: var(--border);
+}
+
+html[data-theme='dark'] .lang button {
+  color: var(--muted);
+}
+
+html[data-theme='dark'] .lang button.on {
+  background: var(--red);
+  color: #fff;
+}
+
+html[data-theme='dark'] .theme-toggle {
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .burger {
+  background: #1b2a44;
+}
+
+html[data-theme='dark'] .hero {
+  background:
+    radial-gradient(900px 500px at 85% 0%, #16233a 0%, transparent 60%),
+    radial-gradient(700px 400px at 0% 100%, #101a2b 0%, transparent 55%),
+    var(--cream);
+}
+
+html[data-theme='dark'] .hero-wrap::before {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(11, 18, 32, 0.82) 0%,
+    rgba(11, 18, 32, 0.55) 45%,
+    transparent 72%
+  );
+}
+
+html[data-theme='dark'] .hero h1,
+html[data-theme='dark'] .ar-big,
+html[data-theme='dark'] .lead b,
+html[data-theme='dark'] .stat b {
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .hero h1 .r {
+  color: #ff5c8a;
+}
+
+html[data-theme='dark'] .hero h1 .t {
+  color: var(--teal);
+}
+
+html[data-theme='dark'] .lead {
+  color: var(--muted);
+}
+
+html[data-theme='dark'] .eyebrow {
+  background: var(--card);
+  border-color: var(--border);
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .hero-search-box,
+html[data-theme='dark'] .searchbar {
+  background: var(--card);
+  border-color: var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-theme='dark'] .hero-search-box input,
+html[data-theme='dark'] .searchbar input {
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .hero-search-box input::placeholder,
+html[data-theme='dark'] .searchbar input::placeholder {
+  color: var(--muted);
+}
+
+html[data-theme='dark'] .hero-search-hints button,
+html[data-theme='dark'] .hero-suggestions,
+html[data-theme='dark'] .hero-suggestions li button {
+  background: var(--card);
+  border-color: var(--border);
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .hero-suggestions li button:hover,
+html[data-theme='dark'] .hero-suggestions li button:focus-visible {
+  background: var(--sand);
+}
+
+html[data-theme='dark'] .btn-white {
+  background: var(--card);
+  border-color: var(--border);
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .btn-white:hover {
+  border-color: var(--teal);
+}
+
+html[data-theme='dark'] .btn-navy {
+  background: #1b2a44;
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .btn-navy:hover {
+  background: #24375a;
+}
+
+html[data-theme='dark'] .chip {
+  background: var(--sand);
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .filters button {
+  background: var(--card);
+  border-color: var(--border);
+  color: var(--muted);
+}
+
+html[data-theme='dark'] .filters button.on {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+}
+
+html[data-theme='dark'] .stat,
+html[data-theme='dark'] .pillar,
+html[data-theme='dark'] .fact,
+html[data-theme='dark'] .dossier,
+html[data-theme='dark'] .acc,
+html[data-theme='dark'] .form-card,
+html[data-theme='dark'] .init,
+html[data-theme='dark'] .newsletter,
+html[data-theme='dark'] .lesson-card,
+html[data-theme='dark'] .method-card,
+html[data-theme='dark'] .method-note,
+html[data-theme='dark'] .weekly-card,
+html[data-theme='dark'] .explorer-card,
+html[data-theme='dark'] .inst-card,
+html[data-theme='dark'] .inst-state,
+html[data-theme='dark'] .inst-toc,
+html[data-theme='dark'] .inst-detail-head,
+html[data-theme='dark'] .inst-block,
+html[data-theme='dark'] .mini-card,
+html[data-theme='dark'] .screen-head,
+html[data-theme='dark'] .mobile-nav,
+html[data-theme='dark'] .modal-box,
+html[data-theme='dark'] .menu-panel,
+html[data-theme='dark'] .method-trust span,
+html[data-theme='dark'] .lesson-link:hover {
+  background: var(--card);
+  border-color: var(--border);
+}
+
+html[data-theme='dark'] .form-card input,
+html[data-theme='dark'] .form-card select,
+html[data-theme='dark'] .qopts button,
+html[data-theme='dark'] .mini-textarea {
+  background: var(--sand);
+  border-color: var(--border);
+  color: var(--ink);
+}
+
+/* Dark theme: borders instead of elevation shadows. */
+html[data-theme='dark'] .inst-card:hover,
+html[data-theme='dark'] .dossier:hover,
+html[data-theme='dark'] .weekly-card:hover,
+html[data-theme='dark'] .lesson-card:hover,
+html[data-theme='dark'] .init:hover,
+html[data-theme='dark'] .dash-stat:hover,
+html[data-theme='dark'] .dash-card:hover,
+html[data-theme='dark'] .w-post:hover,
+html[data-theme='dark'] .w-community-card:hover,
+html[data-theme='dark'] .w-course-card:hover,
+html[data-theme='dark'] .w-discussion-card:hover {
+  box-shadow: none;
+  border-color: #3d5679;
+}
+
+html[data-theme='dark'] .qopts button {
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .qopts button.good {
+  background: rgba(34, 197, 94, 0.16);
+  border-color: #22c55e;
+}
+
+html[data-theme='dark'] .qopts button.bad {
+  background: rgba(239, 68, 68, 0.16);
+  border-color: #ef4444;
+}
+
+html[data-theme='dark'] .modal-body,
+html[data-theme='dark'] .debate p {
+  color: var(--muted);
+}
+
+html[data-theme='dark'] .modal-close {
+  background: var(--sand);
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .menu-panel a {
+  background: var(--sand);
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .menu-panel a:hover {
+  background: #1d2940;
+}
+
+html[data-theme='dark'] .menu-panel a.active {
+  background: var(--red);
+  color: #fff;
+}
+
+html[data-theme='dark'] .store,
+html[data-theme='dark'] .screen,
+html[data-theme='dark'] .like {
+  background: var(--card);
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .screen {
+  background: var(--sand);
+}
+
+html[data-theme='dark'] .newsletter form,
+html[data-theme='dark'] .step {
+  background: var(--sand);
+  border-color: var(--border);
+}
+
+html[data-theme='dark'] .newsletter input {
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .debate {
+  background: rgba(0, 183, 173, 0.1);
+}
+
+html[data-theme='dark'] .inst-page-note,
+html[data-theme='dark'] .inst-col,
+html[data-theme='dark'] .topic-block,
+html[data-theme='dark'] .terms-list > div,
+html[data-theme='dark'] .source-list li,
+html[data-theme='dark'] .lesson-link {
+  background: var(--sand);
+  border-color: var(--border);
+}
+
+html[data-theme='dark'] .inst-detail-icon,
+html[data-theme='dark'] .inst-admin-panel {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+html[data-theme='dark'] .inst-review-note {
+  background: rgba(245, 158, 11, 0.14);
+  color: #f2c66d;
+}
+
+html[data-theme='dark'] .inst-skeleton,
+html[data-theme='dark'] .weekly-skeleton,
+html[data-theme='dark'] .dash-skeleton .sk {
+  background: linear-gradient(
+    100deg,
+    rgba(255, 255, 255, 0.05) 20%,
+    rgba(255, 255, 255, 0.1) 40%,
+    rgba(255, 255, 255, 0.05) 60%
+  );
+}
+
+html[data-theme='dark'] .inst-card::before,
+html[data-theme='dark'] .inst-detail-head::before {
+  opacity: 0.9;
+}
+
+html[data-theme='dark'] .method-icon {
+  background: rgba(0, 183, 173, 0.14);
+}
+
+html[data-theme='dark'] .toast {
+  background: #1b2a44;
+  color: var(--ink);
+}
+
+html[data-theme='dark'] footer {
+  background: #06142b;
+}
+
+html[data-theme='dark'] .intro {
+  background:
+    radial-gradient(1200px 700px at 50% -10%, #10213d 0%, #081427 55%, #040b16 100%);
+}
+
+/* ---------- Dark theme typography ---------- */
+
+html[data-theme='dark'] h1,
+html[data-theme='dark'] h2,
+html[data-theme='dark'] h3,
+html[data-theme='dark'] h4,
+html[data-theme='dark'] h5,
+html[data-theme='dark'] h6 {
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .sec-head h2 span,
+html[data-theme='dark'] .droits-title span,
+html[data-theme='dark'] .quiz-title span {
+  color: #ff5c8a;
+}
+
+html[data-theme='dark'] .kicker {
+  color: var(--teal);
+}
+
+html[data-theme='dark'] .inst-card p,
+html[data-theme='dark'] .lesson-card p,
+html[data-theme='dark'] .weekly-card p,
+html[data-theme='dark'] .explorer-card p,
+html[data-theme='dark'] .method-card p,
+html[data-theme='dark'] .sec-head p {
+  color: var(--muted);
+}
+
+html[data-theme='dark'] .lesson-sources a,
+html[data-theme='dark'] .source-list b,
+html[data-theme='dark'] .terms-list dt,
+html[data-theme='dark'] .inst-toc b,
+html[data-theme='dark'] .inst-toc nav a:hover,
+html[data-theme='dark'] .lesson-modal-summary,
+html[data-theme='dark'] .lesson-src-title {
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .inst-toc nav a {
+  color: var(--muted);
+}
+
+html[data-theme='dark'] .inst-toc nav a:hover {
+  background: var(--sand);
+}
+
+/* ---------- Auth & dashboard dark polish ---------- */
+
+html[data-theme='dark'] .auth-page,
+html[data-theme='dark'] .auth-shell,
+html[data-theme='dark'] .dash-shell {
+  background: var(--cream);
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .auth-card,
+html[data-theme='dark'] .auth-panel,
+html[data-theme='dark'] .dash-card,
+html[data-theme='dark'] .dash-stat,
+html[data-theme='dark'] .dash-lesson,
+html[data-theme='dark'] .dash-badge-card,
+html[data-theme='dark'] .dash-pathway,
+html[data-theme='dark'] .dash-continue,
+html[data-theme='dark'] .dash-profile-card,
+html[data-theme='dark'] .dash-sidebar {
+  background: var(--card);
+  border-color: var(--border);
+  color: var(--ink);
+}
+
+html[data-theme='dark'] .auth-card input,
+html[data-theme='dark'] .auth-card select,
+html[data-theme='dark'] .dash-card input,
+html[data-theme='dark'] .dash-card select,
+html[data-theme='dark'] .dash-card textarea {
+  background: var(--sand);
+  border-color: var(--border);
+  color: var(--ink);
+}
+
+/* ---------- Reduced motion for theme toggle ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-toggle {
+    transition: none;
+  }
+}

@@ -1,0 +1,434 @@
+/* ============================================================
+   WAAI — motion system
+   One reveal mechanism: [data-reveal] + [data-revealed="true"].
+   Content is visible by default; hiding only happens under
+   .waai-motion-ready (added by JS after feature detection).
+   ============================================================ */
+
+/* ---------- Reveal ---------- */
+
+/* Only transform + opacity are animated. `will-change` is set by
+   MotionProvider for the short duration of the reveal, never while
+   an element simply waits off-screen. */
+.waai-motion-ready [data-reveal] {
+  transition:
+    opacity var(--dur-slow) var(--ease-out),
+    transform var(--dur-slow) var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.waai-motion-ready [data-reveal]:not([data-revealed='true']) {
+  opacity: 0;
+}
+
+.waai-motion-ready [data-reveal='up']:not([data-revealed='true']) {
+  transform: translate3d(0, var(--reveal-distance), 0);
+}
+
+.waai-motion-ready [data-reveal='down']:not([data-revealed='true']) {
+  transform: translate3d(0, calc(var(--reveal-distance) * -1), 0);
+}
+
+.waai-motion-ready [data-reveal='left']:not([data-revealed='true']) {
+  transform: translate3d(
+    calc(var(--dir) * -1 * var(--reveal-distance)),
+    0,
+    0
+  );
+}
+
+.waai-motion-ready [data-reveal='right']:not([data-revealed='true']) {
+  transform: translate3d(calc(var(--dir) * var(--reveal-distance)), 0, 0);
+}
+
+.waai-motion-ready [data-reveal='scale']:not([data-revealed='true']) {
+  transform: scale(0.97);
+}
+
+.waai-motion-ready [data-reveal='fade']:not([data-revealed='true']) {
+  transform: none;
+}
+
+.waai-motion-ready [data-reveal][data-revealed='true'] {
+  opacity: 1;
+  transform: none;
+  will-change: auto;
+}
+
+/* ---------- Shared hover polish ---------- */
+
+.dash-stat,
+.dash-badge-card,
+.dash-pathway,
+.dash-card,
+.dash-lesson,
+.dash-continue,
+.dash-profile-card,
+.fact,
+.form-card,
+.quiz,
+.newsletter,
+.method-trust,
+.method-process,
+.method-note,
+.w-post,
+.w-widget,
+.w-community-card,
+.w-course-card,
+.w-discussion-card,
+.w-btn,
+.dossier,
+.weekly-card,
+.lesson-card,
+.explore-card,
+.inst-card,
+.init,
+.store {
+  transition:
+    transform var(--dur) var(--ease-out),
+    box-shadow var(--dur) var(--ease-out),
+    border-color var(--dur) var(--ease-out),
+    background-color var(--dur) var(--ease-out),
+    color var(--dur) var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dash-stat:hover,
+  .dash-badge-card:hover,
+  .dash-pathway:hover,
+  .fact:hover,
+  .form-card:hover,
+  .w-post:hover,
+  .w-widget:hover,
+  .w-community-card:hover,
+  .w-course-card:hover,
+  .w-discussion-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .dash-card:hover,
+  .dash-continue:hover,
+  .dash-profile-card:hover,
+  .w-widget:hover {
+    border-color: var(--border);
+  }
+
+  .quiz:hover,
+  .newsletter:hover,
+  .method-trust:hover,
+  .method-process:hover,
+  .method-note:hover {
+    border-color: var(--border);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .weekly-open:hover svg,
+  .lesson-open:hover svg,
+  .inst-card:hover .inst-btn svg {
+    transform: translateX(3px);
+  }
+}
+
+.weekly-open svg,
+.lesson-open svg,
+.inst-btn svg {
+  transition: transform var(--dur) var(--ease-out);
+}
+
+[dir='rtl'] .weekly-open:hover svg,
+[dir='rtl'] .lesson-open:hover svg,
+[dir='rtl'] .inst-card:hover .inst-btn svg {
+  transform: translateX(-3px);
+}
+
+/* ---------- Kill switch ---------- */
+
+.waai-motion-off [data-reveal],
+.waai-motion-off [data-reveal]:not([data-revealed='true']) {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+  will-change: auto !important;
+}
+
+.waai-motion-off .hero-anim,
+.waai-motion-off .hero.is-revealed .hero-anim {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+  will-change: auto !important;
+}
+
+.waai-motion-off *,
+.waai-motion-off *::before,
+.waai-motion-off *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  transition-delay: 0ms !important;
+}
+
+/* ---------- Pause when the tab is hidden ---------- */
+/* Decorative/loader/skeleton animations stop consuming frames while
+   the document is not visible. MotionProvider toggles this class. */
+.waai-motion-paused *,
+.waai-motion-paused *::before,
+.waai-motion-paused *::after {
+  animation-play-state: paused !important;
+}
+
+/* ---------- Reduced motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal],
+  [data-reveal]:not([data-revealed='true']),
+  .waai-motion-ready [data-reveal],
+  .waai-motion-ready [data-reveal]:not([data-revealed='true']) {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+    transition-delay: 0ms !important;
+    will-change: auto !important;
+  }
+
+  .dash-stat,
+  .dash-badge-card,
+  .dash-pathway,
+  .dash-card,
+  .dash-lesson,
+  .dash-continue,
+  .dash-profile-card,
+  .fact,
+  .form-card,
+  .quiz,
+  .newsletter,
+  .method-trust,
+  .method-process,
+  .method-note,
+  .w-post,
+  .w-widget,
+  .w-community-card,
+  .w-course-card,
+  .w-discussion-card,
+  .w-btn,
+  .dossier,
+  .weekly-card,
+  .lesson-card,
+  .explore-card,
+  .inst-card,
+  .init,
+  .store,
+  .weekly-open svg,
+  .lesson-open svg,
+  .inst-btn svg {
+    transition: none;
+  }
+
+  .btn:hover,
+  .dossier:hover,
+  .weekly-card:hover,
+  .lesson-card:hover,
+  .method-card:hover,
+  .init:hover,
+  .inst-card:hover,
+  .inst-card:hover .inst-icon,
+  .explore-card:hover,
+  .dash-lesson:hover,
+  .dash-stat:hover,
+  .dash-badge-card:hover,
+  .dash-pathway:hover,
+  .fact:hover,
+  .form-card:hover,
+  .w-post:hover,
+  .w-widget:hover,
+  .w-community-card:hover,
+  .w-course-card:hover,
+  .w-discussion-card:hover,
+  .weekly-open:hover svg,
+  .lesson-open:hover svg,
+  .inst-btn:hover svg {
+    transform: none;
+  }
+}
+
+/* ---------- Page transitions ---------- */
+
+.waai-motion-ready .page-view {
+  animation: pageIn var(--dur) var(--ease-out) both;
+}
+
+@keyframes pageIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.page-view h1:focus {
+  outline: none;
+}
+
+/* When the browser runs a View Transition, skip the CSS fallback. */
+.waai-vt-supported .page-view {
+  animation: none;
+}
+
+.waai-motion-off .page-view {
+  animation: none !important;
+}
+
+::view-transition-old(root) {
+  animation: vtOut 240ms var(--ease-out) both;
+}
+
+::view-transition-new(root) {
+  animation: vtIn var(--dur) var(--ease-out) both;
+}
+
+@keyframes vtOut {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes vtIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-view {
+    animation: none !important;
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none !important;
+  }
+}
+
+/* ---------- Reading progress ---------- */
+
+.reading-progress {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 3px;
+  z-index: 60;
+  pointer-events: none;
+  background: transparent;
+}
+
+.reading-progress i {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform: scaleX(var(--p, 0));
+  transform-origin: left;
+  background: linear-gradient(90deg, var(--teal), var(--red));
+}
+
+[dir='rtl'] .reading-progress i {
+  transform-origin: right;
+}
+
+.reading-progress.is-native i {
+  animation: readingGrow linear both;
+}
+
+@supports (animation-timeline: scroll()) {
+  .reading-progress.is-native i {
+    animation-timeline: scroll(root block);
+  }
+}
+
+@keyframes readingGrow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reading-progress i {
+    animation: none !important;
+    transform: scaleX(var(--p, 0)) !important;
+  }
+}
+
+.waai-motion-off .reading-progress i {
+  animation: none !important;
+}
+
+/* ---------- Table of contents ---------- */
+
+.inst-toc nav a.is-active {
+  background: var(--cream);
+  color: var(--navy);
+  font-weight: 800;
+  box-shadow: inset 3px 0 0 var(--teal);
+}
+
+[dir='rtl'] .inst-toc nav a.is-active {
+  box-shadow: inset -3px 0 0 var(--teal);
+}
+
+/* ---------- Feedback accents ---------- */
+
+.waai-motion-ready .inst-detail-head .badge {
+  animation: badgeBounce 320ms var(--ease-out) both;
+}
+
+@keyframes badgeBounce {
+  0% {
+    transform: none;
+  }
+  35% {
+    transform: scale(1.1);
+  }
+  70% {
+    transform: scale(0.98);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+.field-error {
+  animation: fadeUpIn 180ms var(--ease-out) both;
+}
+
+.feedback-sent {
+  animation: fadeUpIn 220ms var(--ease-out) both;
+}
+
+@keyframes fadeUpIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -3px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .waai-motion-ready .inst-detail-head .badge,
+  .field-error,
+  .feedback-sent {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,3445 @@
+{
+  "url": "http://127.0.0.1:4173/accueil",
+  "scenarios": [
+    {
+      "name": "desktop-dossiers",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "deviceScaleFactor": 1,
+        "mobile": false
+      },
+      "actionWall": 1796335135976,
+      "frames": [
+        {
+          "file": "frame-00001.jpg",
+          "chromeTimestamp": 1796335136.001121
+        },
+        {
+          "file": "frame-00002.jpg",
+          "chromeTimestamp": 1796335136.067785
+        },
+        {
+          "file": "frame-00003.jpg",
+          "chromeTimestamp": 1796335136.117783
+        },
+        {
+          "file": "frame-00004.jpg",
+          "chromeTimestamp": 1796335136.184447
+        },
+        {
+          "file": "frame-00005.jpg",
+          "chromeTimestamp": 1796335136.234445
+        },
+        {
+          "file": "frame-00006.jpg",
+          "chromeTimestamp": 1796335136.284443
+        },
+        {
+          "file": "frame-00007.jpg",
+          "chromeTimestamp": 1796335136.334441
+        },
+        {
+          "file": "frame-00008.jpg",
+          "chromeTimestamp": 1796335136.434437
+        },
+        {
+          "file": "frame-00009.jpg",
+          "chromeTimestamp": 1796335136.401105
+        },
+        {
+          "file": "frame-00010.jpg",
+          "chromeTimestamp": 1796335136.517767
+        },
+        {
+          "file": "frame-00011.jpg",
+          "chromeTimestamp": 1796335136.567765
+        },
+        {
+          "file": "frame-00012.jpg",
+          "chromeTimestamp": 1796335136.601096
+        },
+        {
+          "file": "frame-00013.jpg",
+          "chromeTimestamp": 1796335136.617763
+        },
+        {
+          "file": "frame-00014.jpg",
+          "chromeTimestamp": 1796335136.684427
+        },
+        {
+          "file": "frame-00015.jpg",
+          "chromeTimestamp": 1796335136.717759
+        },
+        {
+          "file": "frame-00016.jpg",
+          "chromeTimestamp": 1796335136.767757
+        },
+        {
+          "file": "frame-00017.jpg",
+          "chromeTimestamp": 1796335136.801089
+        },
+        {
+          "file": "frame-00018.jpg",
+          "chromeTimestamp": 1796335136.834421
+        },
+        {
+          "file": "frame-00019.jpg",
+          "chromeTimestamp": 1796335136.884418
+        },
+        {
+          "file": "frame-00020.jpg",
+          "chromeTimestamp": 1796335136.917751
+        },
+        {
+          "file": "frame-00021.jpg",
+          "chromeTimestamp": 1796335136.967748
+        },
+        {
+          "file": "frame-00022.jpg",
+          "chromeTimestamp": 1796335137.017747
+        },
+        {
+          "file": "frame-00023.jpg",
+          "chromeTimestamp": 1796335137.067745
+        },
+        {
+          "file": "frame-00024.jpg",
+          "chromeTimestamp": 1796335137.151075
+        },
+        {
+          "file": "frame-00025.jpg",
+          "chromeTimestamp": 1796335137.234405
+        }
+      ],
+      "samples": [
+        {
+          "dtMs": 13,
+          "scrollY": 0,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2813.8,
+              "bottom": 3126.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2813.8,
+              "bottom": 3126.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2813.8,
+              "bottom": 3126.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2813.8,
+              "bottom": 3126.9
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770,
+              "bottom": 849
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770,
+              "bottom": 849
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770,
+              "bottom": 849
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770,
+              "bottom": 849
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 2736.2,
+            "bottom": 2795.8
+          }
+        },
+        {
+          "dtMs": 71,
+          "scrollY": 0,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2813.8,
+              "bottom": 3126.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2813.8,
+              "bottom": 3126.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2813.8,
+              "bottom": 3126.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2813.8,
+              "bottom": 3126.9
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770,
+              "bottom": 849
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770,
+              "bottom": 849
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770,
+              "bottom": 849
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770,
+              "bottom": 849
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 2736.2,
+            "bottom": 2795.8
+          }
+        },
+        {
+          "dtMs": 166,
+          "scrollY": 0,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2813.8,
+              "bottom": 3126.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2813.8,
+              "bottom": 3126.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2813.8,
+              "bottom": 3126.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2813.8,
+              "bottom": 3126.9
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770,
+              "bottom": 849
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770,
+              "bottom": 849
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770,
+              "bottom": 849
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770,
+              "bottom": 849
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 2736.2,
+            "bottom": 2795.8
+          }
+        },
+        {
+          "dtMs": 226,
+          "scrollY": 0,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2813.8,
+              "bottom": 3126.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2813.8,
+              "bottom": 3126.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2813.8,
+              "bottom": 3126.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2813.8,
+              "bottom": 3126.9
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770,
+              "bottom": 849
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770,
+              "bottom": 849
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770,
+              "bottom": 849
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770,
+              "bottom": 849
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 2736.2,
+            "bottom": 2795.8
+          }
+        },
+        {
+          "dtMs": 323,
+          "scrollY": 23,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2790.8,
+              "bottom": 3103.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2790.8,
+              "bottom": 3103.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2790.8,
+              "bottom": 3103.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2790.8,
+              "bottom": 3103.9
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 747,
+              "bottom": 826
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 747,
+              "bottom": 826
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 747,
+              "bottom": 826
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 747,
+              "bottom": 826
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 2713.2,
+            "bottom": 2772.8
+          }
+        },
+        {
+          "dtMs": 396,
+          "scrollY": 355,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2458.8,
+              "bottom": 2771.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2458.8,
+              "bottom": 2771.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2458.8,
+              "bottom": 2771.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2458.8,
+              "bottom": 2771.9
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 415,
+              "bottom": 494
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 415,
+              "bottom": 494
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 415,
+              "bottom": 494
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 415,
+              "bottom": 494
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 2381.2,
+            "bottom": 2440.8
+          }
+        },
+        {
+          "dtMs": 484,
+          "scrollY": 1111,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1702.8,
+              "bottom": 2015.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1702.8,
+              "bottom": 2015.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1702.8,
+              "bottom": 2015.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1702.8,
+              "bottom": 2015.9
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -341,
+              "bottom": -262
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -341,
+              "bottom": -262
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -341,
+              "bottom": -262
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -341,
+              "bottom": -262
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 1625.2,
+            "bottom": 1684.8
+          }
+        },
+        {
+          "dtMs": 595,
+          "scrollY": 1946,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 867.8,
+              "bottom": 1180.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 867.8,
+              "bottom": 1180.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 867.8,
+              "bottom": 1180.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 867.8,
+              "bottom": 1180.9
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1176,
+              "bottom": -1097
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1176,
+              "bottom": -1097
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1176,
+              "bottom": -1097
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1176,
+              "bottom": -1097
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 790.2,
+            "bottom": 849.8
+          }
+        },
+        {
+          "dtMs": 665,
+          "scrollY": 2251,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 562.8,
+              "bottom": 875.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 562.8,
+              "bottom": 875.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 562.8,
+              "bottom": 875.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 562.8,
+              "bottom": 875.9
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1481,
+              "bottom": -1402
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1481,
+              "bottom": -1402
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1481,
+              "bottom": -1402
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1481,
+              "bottom": -1402
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 485.2,
+            "bottom": 544.8
+          }
+        },
+        {
+          "dtMs": 745,
+          "scrollY": 2375,
+          "dossiers": [
+            {
+              "opacity": 0.319638,
+              "transform": "matrix(1, 0, 0, 1, 0, 16.3287)",
+              "top": 431.2,
+              "bottom": 744.2
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 438.8,
+              "bottom": 751.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 438.8,
+              "bottom": 751.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 438.8,
+              "bottom": 751.9
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1605,
+              "bottom": -1526
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1605,
+              "bottom": -1526
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1605,
+              "bottom": -1526
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1605,
+              "bottom": -1526
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0.491886,
+            "transform": "matrix(1, 0, 0, 1, 0, 12.1947)",
+            "top": 349.4,
+            "bottom": 409
+          }
+        },
+        {
+          "dtMs": 809,
+          "scrollY": 2461,
+          "dossiers": [
+            {
+              "opacity": 0.684615,
+              "transform": "matrix(1, 0, 0, 1, 0, 7.56923)",
+              "top": 336.4,
+              "bottom": 649.5
+            },
+            {
+              "opacity": 0.0914438,
+              "transform": "matrix(1, 0, 0, 1, 0, 21.8053)",
+              "top": 350.6,
+              "bottom": 663.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 352.8,
+              "bottom": 665.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 352.8,
+              "bottom": 665.9
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1691,
+              "bottom": -1612
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1691,
+              "bottom": -1612
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1691,
+              "bottom": -1612
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1691,
+              "bottom": -1612
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0.774737,
+            "transform": "matrix(1, 0, 0, 1, 0, 5.40631)",
+            "top": 256.6,
+            "bottom": 316.3
+          }
+        },
+        {
+          "dtMs": 882,
+          "scrollY": 2531,
+          "dossiers": [
+            {
+              "opacity": 0.840797,
+              "transform": "matrix(1, 0, 0, 1, 0, 3.82087)",
+              "top": 262.7,
+              "bottom": 575.7
+            },
+            {
+              "opacity": 0.475827,
+              "transform": "matrix(1, 0, 0, 1, 0, 12.5802)",
+              "top": 271.4,
+              "bottom": 584.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 282.8,
+              "bottom": 595.9
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 282.8,
+              "bottom": 595.9
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1761,
+              "bottom": -1682
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1761,
+              "bottom": -1682
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1761,
+              "bottom": -1682
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1761,
+              "bottom": -1682
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0.888698,
+            "transform": "matrix(1, 0, 0, 1, 0, 2.67126)",
+            "top": 183.8,
+            "bottom": 243.5
+          }
+        },
+        {
+          "dtMs": 948,
+          "scrollY": 2558,
+          "dossiers": [
+            {
+              "opacity": 0.923135,
+              "transform": "matrix(1, 0, 0, 1, 0, 1.84477)",
+              "top": 233.7,
+              "bottom": 546.8
+            },
+            {
+              "opacity": 0.723851,
+              "transform": "matrix(1, 0, 0, 1, 0, 6.62758)",
+              "top": 238.5,
+              "bottom": 551.5
+            },
+            {
+              "opacity": 0.178309,
+              "transform": "matrix(1, 0, 0, 1, 0, 19.7206)",
+              "top": 251.6,
+              "bottom": 564.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 255.8,
+              "bottom": 568.9
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1788,
+              "bottom": -1709
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1788,
+              "bottom": -1709
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1788,
+              "bottom": -1709
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1788,
+              "bottom": -1709
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0.947737,
+            "transform": "matrix(1, 0, 0, 1, 0, 1.25432)",
+            "top": 155.4,
+            "bottom": 215.1
+          }
+        },
+        {
+          "dtMs": 1014,
+          "scrollY": 2583,
+          "dossiers": [
+            {
+              "opacity": 0.965214,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.834868)",
+              "top": 207.7,
+              "bottom": 520.7
+            },
+            {
+              "opacity": 0.861951,
+              "transform": "matrix(1, 0, 0, 1, 0, 3.31318)",
+              "top": 210.2,
+              "bottom": 523.2
+            },
+            {
+              "opacity": 0.536532,
+              "transform": "matrix(1, 0, 0, 1, 0, 11.1232)",
+              "top": 218,
+              "bottom": 531
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 230.8,
+              "bottom": 543.9
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1813,
+              "bottom": -1734
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1813,
+              "bottom": -1734
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1813,
+              "bottom": -1734
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1813,
+              "bottom": -1734
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0.977445,
+            "transform": "matrix(1, 0, 0, 1, 0, 0.541317)",
+            "top": 129.7,
+            "bottom": 189.4
+          }
+        },
+        {
+          "dtMs": 1098,
+          "scrollY": 2588,
+          "dossiers": [
+            {
+              "opacity": 0.989016,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.26361)",
+              "top": 202.1,
+              "bottom": 515.2
+            },
+            {
+              "opacity": 0.945615,
+              "transform": "matrix(1, 0, 0, 1, 0, 1.30524)",
+              "top": 203.1,
+              "bottom": 516.2
+            },
+            {
+              "opacity": 0.796675,
+              "transform": "matrix(1, 0, 0, 1, 0, 4.87981)",
+              "top": 206.7,
+              "bottom": 519.8
+            },
+            {
+              "opacity": 0.356198,
+              "transform": "matrix(1, 0, 0, 1, 0, 15.4513)",
+              "top": 217.3,
+              "bottom": 530.4
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1818,
+              "bottom": -1739
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1818,
+              "bottom": -1739
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1818,
+              "bottom": -1739
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1818,
+              "bottom": -1739
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0.993652,
+            "transform": "matrix(1, 0, 0, 1, 0, 0.15236)",
+            "top": 124.3,
+            "bottom": 184
+          }
+        },
+        {
+          "dtMs": 1171,
+          "scrollY": 2588,
+          "dossiers": [
+            {
+              "opacity": 0.997622,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.0570817)",
+              "top": 201.9,
+              "bottom": 515
+            },
+            {
+              "opacity": 0.98117,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.45193)",
+              "top": 202.3,
+              "bottom": 515.4
+            },
+            {
+              "opacity": 0.917043,
+              "transform": "matrix(1, 0, 0, 1, 0, 1.99098)",
+              "top": 203.8,
+              "bottom": 516.9
+            },
+            {
+              "opacity": 0.704467,
+              "transform": "matrix(1, 0, 0, 1, 0, 7.09279)",
+              "top": 208.9,
+              "bottom": 522
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1818,
+              "bottom": -1739
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1818,
+              "bottom": -1739
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1818,
+              "bottom": -1739
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1818,
+              "bottom": -1739
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0.998961,
+            "transform": "matrix(1, 0, 0, 1, 0, 0.0249279)",
+            "top": 124.2,
+            "bottom": 183.9
+          }
+        },
+        {
+          "dtMs": 1245,
+          "scrollY": 2588,
+          "dossiers": [
+            {
+              "opacity": 0.999649,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.0084231)",
+              "top": 201.9,
+              "bottom": 514.9
+            },
+            {
+              "opacity": 0.993281,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.161257)",
+              "top": 202,
+              "bottom": 515.1
+            },
+            {
+              "opacity": 0.962181,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.907654)",
+              "top": 202.8,
+              "bottom": 515.8
+            },
+            {
+              "opacity": 0.851719,
+              "transform": "matrix(1, 0, 0, 1, 0, 3.55874)",
+              "top": 205.4,
+              "bottom": 518.5
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1818,
+              "bottom": -1739
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1818,
+              "bottom": -1739
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1818,
+              "bottom": -1739
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1818,
+              "bottom": -1739
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0.999929,
+            "transform": "matrix(1, 0, 0, 1, 0, 0.00169847)",
+            "top": 124.2,
+            "bottom": 183.8
+          }
+        },
+        {
+          "dtMs": 1320,
+          "scrollY": 2588,
+          "dossiers": [
+            {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 3.55271e-14)",
+              "top": 201.8,
+              "bottom": 514.9
+            },
+            {
+              "opacity": 0.998865,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.0272506)",
+              "top": 201.9,
+              "bottom": 514.9
+            },
+            {
+              "opacity": 0.98784,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.291851)",
+              "top": 202.1,
+              "bottom": 515.2
+            },
+            {
+              "opacity": 0.941213,
+              "transform": "matrix(1, 0, 0, 1, 0, 1.41089)",
+              "top": 203.3,
+              "bottom": 516.3
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1818,
+              "bottom": -1739
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1818,
+              "bottom": -1739
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1818,
+              "bottom": -1739
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -1818,
+              "bottom": -1739
+            }
+          ],
+          "sectionHead": {
+            "opacity": 1,
+            "transform": "none",
+            "top": 124.2,
+            "bottom": 183.8
+          }
+        }
+      ]
+    },
+    {
+      "name": "mobile-dossiers",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "deviceScaleFactor": 2,
+        "mobile": true
+      },
+      "actionWall": 1796335142122,
+      "frames": [
+        {
+          "file": "frame-00001.jpg",
+          "chromeTimestamp": 1796335142.150875
+        },
+        {
+          "file": "frame-00002.jpg",
+          "chromeTimestamp": 1796335142.167541
+        },
+        {
+          "file": "frame-00003.jpg",
+          "chromeTimestamp": 1796335142.184207
+        },
+        {
+          "file": "frame-00004.jpg",
+          "chromeTimestamp": 1796335142.217539
+        },
+        {
+          "file": "frame-00005.jpg",
+          "chromeTimestamp": 1796335142.234205
+        },
+        {
+          "file": "frame-00006.jpg",
+          "chromeTimestamp": 1796335142.284203
+        },
+        {
+          "file": "frame-00007.jpg",
+          "chromeTimestamp": 1796335142.317535
+        },
+        {
+          "file": "frame-00008.jpg",
+          "chromeTimestamp": 1796335142.334201
+        },
+        {
+          "file": "frame-00009.jpg",
+          "chromeTimestamp": 1796335142.367533
+        },
+        {
+          "file": "frame-00010.jpg",
+          "chromeTimestamp": 1796335142.417531
+        },
+        {
+          "file": "frame-00011.jpg",
+          "chromeTimestamp": 1796335142.434197
+        },
+        {
+          "file": "frame-00012.jpg",
+          "chromeTimestamp": 1796335142.450863
+        },
+        {
+          "file": "frame-00013.jpg",
+          "chromeTimestamp": 1796335142.467529
+        },
+        {
+          "file": "frame-00014.jpg",
+          "chromeTimestamp": 1796335142.517527
+        },
+        {
+          "file": "frame-00015.jpg",
+          "chromeTimestamp": 1796335142.534193
+        },
+        {
+          "file": "frame-00016.jpg",
+          "chromeTimestamp": 1796335142.550859
+        },
+        {
+          "file": "frame-00017.jpg",
+          "chromeTimestamp": 1796335142.584191
+        },
+        {
+          "file": "frame-00018.jpg",
+          "chromeTimestamp": 1796335142.600857
+        },
+        {
+          "file": "frame-00019.jpg",
+          "chromeTimestamp": 1796335142.617523
+        },
+        {
+          "file": "frame-00020.jpg",
+          "chromeTimestamp": 1796335142.634189
+        },
+        {
+          "file": "frame-00021.jpg",
+          "chromeTimestamp": 1796335142.650855
+        },
+        {
+          "file": "frame-00022.jpg",
+          "chromeTimestamp": 1796335142.684187
+        },
+        {
+          "file": "frame-00023.jpg",
+          "chromeTimestamp": 1796335142.700853
+        },
+        {
+          "file": "frame-00024.jpg",
+          "chromeTimestamp": 1796335142.717519
+        },
+        {
+          "file": "frame-00025.jpg",
+          "chromeTimestamp": 1796335142.734184
+        },
+        {
+          "file": "frame-00026.jpg",
+          "chromeTimestamp": 1796335142.750851
+        },
+        {
+          "file": "frame-00027.jpg",
+          "chromeTimestamp": 1796335142.767516
+        },
+        {
+          "file": "frame-00028.jpg",
+          "chromeTimestamp": 1796335142.784182
+        },
+        {
+          "file": "frame-00029.jpg",
+          "chromeTimestamp": 1796335142.800849
+        },
+        {
+          "file": "frame-00030.jpg",
+          "chromeTimestamp": 1796335142.817515
+        },
+        {
+          "file": "frame-00031.jpg",
+          "chromeTimestamp": 1796335142.834181
+        },
+        {
+          "file": "frame-00032.jpg",
+          "chromeTimestamp": 1796335142.850847
+        },
+        {
+          "file": "frame-00033.jpg",
+          "chromeTimestamp": 1796335142.884179
+        },
+        {
+          "file": "frame-00034.jpg",
+          "chromeTimestamp": 1796335142.900845
+        },
+        {
+          "file": "frame-00035.jpg",
+          "chromeTimestamp": 1796335142.934177
+        },
+        {
+          "file": "frame-00036.jpg",
+          "chromeTimestamp": 1796335142.950843
+        },
+        {
+          "file": "frame-00037.jpg",
+          "chromeTimestamp": 1796335142.967508
+        },
+        {
+          "file": "frame-00038.jpg",
+          "chromeTimestamp": 1796335142.984175
+        },
+        {
+          "file": "frame-00039.jpg",
+          "chromeTimestamp": 1796335143.000841
+        },
+        {
+          "file": "frame-00040.jpg",
+          "chromeTimestamp": 1796335143.034173
+        },
+        {
+          "file": "frame-00041.jpg",
+          "chromeTimestamp": 1796335143.050839
+        },
+        {
+          "file": "frame-00042.jpg",
+          "chromeTimestamp": 1796335143.084171
+        },
+        {
+          "file": "frame-00043.jpg",
+          "chromeTimestamp": 1796335143.100837
+        },
+        {
+          "file": "frame-00044.jpg",
+          "chromeTimestamp": 1796335143.117503
+        },
+        {
+          "file": "frame-00045.jpg",
+          "chromeTimestamp": 1796335143.15083
+        },
+        {
+          "file": "frame-00046.jpg",
+          "chromeTimestamp": 1796335143.1675
+        },
+        {
+          "file": "frame-00047.jpg",
+          "chromeTimestamp": 1796335143.184167
+        },
+        {
+          "file": "frame-00048.jpg",
+          "chromeTimestamp": 1796335143.217499
+        },
+        {
+          "file": "frame-00049.jpg",
+          "chromeTimestamp": 1796335143.234165
+        },
+        {
+          "file": "frame-00050.jpg",
+          "chromeTimestamp": 1796335143.267497
+        },
+        {
+          "file": "frame-00051.jpg",
+          "chromeTimestamp": 1796335143.284163
+        },
+        {
+          "file": "frame-00052.jpg",
+          "chromeTimestamp": 1796335143.317495
+        },
+        {
+          "file": "frame-00053.jpg",
+          "chromeTimestamp": 1796335143.350827
+        },
+        {
+          "file": "frame-00054.jpg",
+          "chromeTimestamp": 1796335143.367493
+        },
+        {
+          "file": "frame-00055.jpg",
+          "chromeTimestamp": 1796335143.384159
+        },
+        {
+          "file": "frame-00056.jpg",
+          "chromeTimestamp": 1796335143.417491
+        }
+      ],
+      "samples": [
+        {
+          "dtMs": 7,
+          "scrollY": 0,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5032.5,
+              "bottom": 5345.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5359.5,
+              "bottom": 5672.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5686.6,
+              "bottom": 5999.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 6013.6,
+              "bottom": 6305.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 791.7,
+              "bottom": 870.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 906.7,
+              "bottom": 985.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 997.7,
+              "bottom": 1076.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1088.7,
+              "bottom": 1167.7
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4878.8,
+            "bottom": 5014.5
+          }
+        },
+        {
+          "dtMs": 116,
+          "scrollY": 0,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5032.5,
+              "bottom": 5345.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5359.5,
+              "bottom": 5672.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5686.6,
+              "bottom": 5999.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 6013.6,
+              "bottom": 6305.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 791.7,
+              "bottom": 870.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 906.7,
+              "bottom": 985.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 997.7,
+              "bottom": 1076.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1088.7,
+              "bottom": 1167.7
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4878.8,
+            "bottom": 5014.5
+          }
+        },
+        {
+          "dtMs": 206,
+          "scrollY": 21,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5011.5,
+              "bottom": 5324.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5338.5,
+              "bottom": 5651.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5665.6,
+              "bottom": 5978.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5992.6,
+              "bottom": 6284.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 770.7,
+              "bottom": 849.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 885.7,
+              "bottom": 964.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 976.7,
+              "bottom": 1055.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1067.7,
+              "bottom": 1146.7
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4857.8,
+            "bottom": 4993.5
+          }
+        },
+        {
+          "dtMs": 280,
+          "scrollY": 363,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4669.5,
+              "bottom": 4982.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4996.5,
+              "bottom": 5309.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5323.6,
+              "bottom": 5636.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5650.6,
+              "bottom": 5942.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 428.7,
+              "bottom": 507.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 543.7,
+              "bottom": 622.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 634.7,
+              "bottom": 713.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 725.7,
+              "bottom": 804.7
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4515.8,
+            "bottom": 4651.5
+          }
+        },
+        {
+          "dtMs": 397,
+          "scrollY": 1288,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 3744.5,
+              "bottom": 4057.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4071.5,
+              "bottom": 4384.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4398.6,
+              "bottom": 4711.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4725.6,
+              "bottom": 5017.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -496.3,
+              "bottom": -417.3
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": -381.3,
+              "bottom": -302.3
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": -290.3,
+              "bottom": -211.3
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": -199.3,
+              "bottom": -120.3
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 3590.8,
+            "bottom": 3726.5
+          }
+        },
+        {
+          "dtMs": 472,
+          "scrollY": 2951,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2081.5,
+              "bottom": 2394.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2408.5,
+              "bottom": 2721.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2735.6,
+              "bottom": 3048.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 3062.6,
+              "bottom": 3354.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -2159.3,
+              "bottom": -2080.3
+            },
+            {
+              "opacity": 0.199285,
+              "transform": "matrix(1, 0, 0, 1, 0, 19.2171)",
+              "top": -2049.1,
+              "bottom": -1970.1
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": -1953.3,
+              "bottom": -1874.3
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": -1862.3,
+              "bottom": -1783.3
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 1927.8,
+            "bottom": 2063.5
+          }
+        },
+        {
+          "dtMs": 568,
+          "scrollY": 3350,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1682.5,
+              "bottom": 1995.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2009.5,
+              "bottom": 2322.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2336.6,
+              "bottom": 2649.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2663.6,
+              "bottom": 2955.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -2558.3,
+              "bottom": -2479.3
+            },
+            {
+              "opacity": 0.475765,
+              "transform": "matrix(1, 0, 0, 1, 0, 12.5816)",
+              "top": -2454.7,
+              "bottom": -2375.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": -2352.3,
+              "bottom": -2273.3
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": -2261.3,
+              "bottom": -2182.3
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 1528.8,
+            "bottom": 1664.5
+          }
+        },
+        {
+          "dtMs": 665,
+          "scrollY": 3943,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1089.5,
+              "bottom": 1402.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1416.5,
+              "bottom": 1729.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1743.6,
+              "bottom": 2056.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 2070.6,
+              "bottom": 2362.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -3151.3,
+              "bottom": -3072.3
+            },
+            {
+              "opacity": 0.835128,
+              "transform": "matrix(1, 0, 0, 1, 0, 3.95693)",
+              "top": -3056.4,
+              "bottom": -2977.4
+            },
+            {
+              "opacity": 0.459929,
+              "transform": "matrix(1, 0, 0, 1, 0, 12.9617)",
+              "top": -2956.4,
+              "bottom": -2877.4
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": -2854.3,
+              "bottom": -2775.3
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 935.8,
+            "bottom": 1071.5
+          }
+        },
+        {
+          "dtMs": 753,
+          "scrollY": 4250,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 782.5,
+              "bottom": 1095.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1109.5,
+              "bottom": 1422.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1436.6,
+              "bottom": 1749.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1763.6,
+              "bottom": 2055.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -3458.3,
+              "bottom": -3379.3
+            },
+            {
+              "opacity": 0.94565,
+              "transform": "matrix(1, 0, 0, 1, 0, 1.30439)",
+              "top": -3366,
+              "bottom": -3287
+            },
+            {
+              "opacity": 0.79679,
+              "transform": "matrix(1, 0, 0, 1, 0, 4.87703)",
+              "top": -3271.5,
+              "bottom": -3192.5
+            },
+            {
+              "opacity": 0.260812,
+              "transform": "matrix(1, 0, 0, 1, 0, 17.7405)",
+              "top": -3167.6,
+              "bottom": -3088.6
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 628.8,
+            "bottom": 764.5
+          }
+        },
+        {
+          "dtMs": 844,
+          "scrollY": 4396,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 636.5,
+              "bottom": 949.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 963.5,
+              "bottom": 1276.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1290.6,
+              "bottom": 1603.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1617.6,
+              "bottom": 1909.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -3604.3,
+              "bottom": -3525.3
+            },
+            {
+              "opacity": 0.976377,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.566952)",
+              "top": -3512.8,
+              "bottom": -3433.8
+            },
+            {
+              "opacity": 0.900207,
+              "transform": "matrix(1, 0, 0, 1, 0, 2.39504)",
+              "top": -3419.9,
+              "bottom": -3340.9
+            },
+            {
+              "opacity": 0.590844,
+              "transform": "matrix(1, 0, 0, 1, 0, 9.81974)",
+              "top": -3321.5,
+              "bottom": -3242.5
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0.409547,
+            "transform": "matrix(1, 0, 0, 1, 0, 14.1709)",
+            "top": 472.9,
+            "bottom": 608.6
+          }
+        },
+        {
+          "dtMs": 934,
+          "scrollY": 4571,
+          "dossiers": [
+            {
+              "opacity": 0.564357,
+              "transform": "matrix(1, 0, 0, 1, 0, 10.4554)",
+              "top": 447.9,
+              "bottom": 761
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 788.5,
+              "bottom": 1101.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1115.6,
+              "bottom": 1428.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1442.6,
+              "bottom": 1734.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -3779.3,
+              "bottom": -3700.3
+            },
+            {
+              "opacity": 0.996378,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.0869193)",
+              "top": -3688.2,
+              "bottom": -3609.2
+            },
+            {
+              "opacity": 0.975315,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.592441)",
+              "top": -3596.7,
+              "bottom": -3517.7
+            },
+            {
+              "opacity": 0.87592,
+              "transform": "matrix(1, 0, 0, 1, 0, 2.97792)",
+              "top": -3503.4,
+              "bottom": -3424.4
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0.810359,
+            "transform": "matrix(1, 0, 0, 1, 0, 4.55138)",
+            "top": 288.3,
+            "bottom": 424
+          }
+        },
+        {
+          "dtMs": 1024,
+          "scrollY": 4651,
+          "dossiers": [
+            {
+              "opacity": 0.8103,
+              "transform": "matrix(1, 0, 0, 1, 0, 4.5528)",
+              "top": 362,
+              "bottom": 675.1
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 708.5,
+              "bottom": 1021.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1035.6,
+              "bottom": 1348.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1362.6,
+              "bottom": 1654.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -3859.3,
+              "bottom": -3780.3
+            },
+            {
+              "opacity": 0.999601,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.00956972)",
+              "top": -3768.3,
+              "bottom": -3689.3
+            },
+            {
+              "opacity": 0.992876,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.170983)",
+              "top": -3677.2,
+              "bottom": -3598.2
+            },
+            {
+              "opacity": 0.951702,
+              "transform": "matrix(1, 0, 0, 1, 0, 1.15916)",
+              "top": -3585.2,
+              "bottom": -3506.2
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0.923109,
+            "transform": "matrix(1, 0, 0, 1, 0, 1.84538)",
+            "top": 205.6,
+            "bottom": 341.3
+          }
+        },
+        {
+          "dtMs": 1136,
+          "scrollY": 4710,
+          "dossiers": [
+            {
+              "opacity": 0.936533,
+              "transform": "matrix(1, 0, 0, 1, 0, 1.52321)",
+              "top": 300,
+              "bottom": 613
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 649.5,
+              "bottom": 962.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 976.6,
+              "bottom": 1289.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1303.6,
+              "bottom": 1595.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -3918.3,
+              "bottom": -3839.3
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -3827.3,
+              "bottom": -3748.3
+            },
+            {
+              "opacity": 0.999227,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.0185576)",
+              "top": -3736.3,
+              "bottom": -3657.3
+            },
+            {
+              "opacity": 0.987223,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.306659)",
+              "top": -3645,
+              "bottom": -3566
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0.977447,
+            "transform": "matrix(1, 0, 0, 1, 0, 0.54128)",
+            "top": 145.3,
+            "bottom": 281
+          }
+        },
+        {
+          "dtMs": 1215,
+          "scrollY": 4736,
+          "dossiers": [
+            {
+              "opacity": 0.982046,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.430886)",
+              "top": 272.9,
+              "bottom": 585.9
+            },
+            {
+              "opacity": 0.475737,
+              "transform": "matrix(1, 0, 0, 1, 0, 12.5823)",
+              "top": 612.1,
+              "bottom": 925.2
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 950.6,
+              "bottom": 1263.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1277.6,
+              "bottom": 1569.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -3944.3,
+              "bottom": -3865.3
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -3853.3,
+              "bottom": -3774.3
+            },
+            {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 3.80323e-06)",
+              "top": -3762.3,
+              "bottom": -3683.3
+            },
+            {
+              "opacity": 0.997959,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.0489887)",
+              "top": -3671.3,
+              "bottom": -3592.3
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0.995308,
+            "transform": "matrix(1, 0, 0, 1, 0, 0.112613)",
+            "top": 118.9,
+            "bottom": 254.6
+          }
+        },
+        {
+          "dtMs": 1282,
+          "scrollY": 4739,
+          "dossiers": [
+            {
+              "opacity": 0.991581,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.202048)",
+              "top": 269.7,
+              "bottom": 582.7
+            },
+            {
+              "opacity": 0.673878,
+              "transform": "matrix(1, 0, 0, 1, 0, 7.82692)",
+              "top": 604.3,
+              "bottom": 917.4
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 947.6,
+              "bottom": 1260.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 1274.6,
+              "bottom": 1566.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -3947.3,
+              "bottom": -3868.3
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -3856.3,
+              "bottom": -3777.3
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": -3765.3,
+              "bottom": -3686.3
+            },
+            {
+              "opacity": 0.999495,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.0121203)",
+              "top": -3674.3,
+              "bottom": -3595.3
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0.998394,
+            "transform": "matrix(1, 0, 0, 1, 0, 0.0385359)",
+            "top": 115.8,
+            "bottom": 251.5
+          }
+        }
+      ]
+    },
+    {
+      "name": "mobile-stats",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "deviceScaleFactor": 2,
+        "mobile": true
+      },
+      "actionWall": 1796335148005,
+      "frames": [
+        {
+          "file": "frame-00001.jpg",
+          "chromeTimestamp": 1796335148.033973
+        },
+        {
+          "file": "frame-00002.jpg",
+          "chromeTimestamp": 1796335148.050639
+        },
+        {
+          "file": "frame-00003.jpg",
+          "chromeTimestamp": 1796335148.067305
+        },
+        {
+          "file": "frame-00004.jpg",
+          "chromeTimestamp": 1796335148.100637
+        },
+        {
+          "file": "frame-00005.jpg",
+          "chromeTimestamp": 1796335148.117303
+        },
+        {
+          "file": "frame-00006.jpg",
+          "chromeTimestamp": 1796335148.200633
+        },
+        {
+          "file": "frame-00007.jpg",
+          "chromeTimestamp": 1796335148.233965
+        },
+        {
+          "file": "frame-00008.jpg",
+          "chromeTimestamp": 1796335148.250631
+        },
+        {
+          "file": "frame-00009.jpg",
+          "chromeTimestamp": 1796335148.283963
+        },
+        {
+          "file": "frame-00010.jpg",
+          "chromeTimestamp": 1796335148.317295
+        },
+        {
+          "file": "frame-00011.jpg",
+          "chromeTimestamp": 1796335148.333961
+        },
+        {
+          "file": "frame-00012.jpg",
+          "chromeTimestamp": 1796335148.367293
+        },
+        {
+          "file": "frame-00013.jpg",
+          "chromeTimestamp": 1796335148.383959
+        },
+        {
+          "file": "frame-00014.jpg",
+          "chromeTimestamp": 1796335148.417291
+        },
+        {
+          "file": "frame-00015.jpg",
+          "chromeTimestamp": 1796335148.483954
+        },
+        {
+          "file": "frame-00016.jpg",
+          "chromeTimestamp": 1796335148.500621
+        },
+        {
+          "file": "frame-00017.jpg",
+          "chromeTimestamp": 1796335148.517287
+        },
+        {
+          "file": "frame-00018.jpg",
+          "chromeTimestamp": 1796335148.567284
+        },
+        {
+          "file": "frame-00019.jpg",
+          "chromeTimestamp": 1796335148.617283
+        },
+        {
+          "file": "frame-00020.jpg",
+          "chromeTimestamp": 1796335148.633949
+        },
+        {
+          "file": "frame-00021.jpg",
+          "chromeTimestamp": 1796335148.683947
+        },
+        {
+          "file": "frame-00022.jpg",
+          "chromeTimestamp": 1796335148.717279
+        },
+        {
+          "file": "frame-00023.jpg",
+          "chromeTimestamp": 1796335148.733945
+        },
+        {
+          "file": "frame-00024.jpg",
+          "chromeTimestamp": 1796335148.783943
+        },
+        {
+          "file": "frame-00025.jpg",
+          "chromeTimestamp": 1796335148.800608
+        },
+        {
+          "file": "frame-00026.jpg",
+          "chromeTimestamp": 1796335148.817275
+        },
+        {
+          "file": "frame-00027.jpg",
+          "chromeTimestamp": 1796335148.850607
+        },
+        {
+          "file": "frame-00028.jpg",
+          "chromeTimestamp": 1796335148.883939
+        },
+        {
+          "file": "frame-00029.jpg",
+          "chromeTimestamp": 1796335148.900605
+        },
+        {
+          "file": "frame-00030.jpg",
+          "chromeTimestamp": 1796335148.933937
+        },
+        {
+          "file": "frame-00031.jpg",
+          "chromeTimestamp": 1796335148.967268
+        },
+        {
+          "file": "frame-00032.jpg",
+          "chromeTimestamp": 1796335149.0006
+        },
+        {
+          "file": "frame-00033.jpg",
+          "chromeTimestamp": 1796335149.017266
+        },
+        {
+          "file": "frame-00034.jpg",
+          "chromeTimestamp": 1796335149.033932
+        },
+        {
+          "file": "frame-00035.jpg",
+          "chromeTimestamp": 1796335149.083931
+        },
+        {
+          "file": "frame-00036.jpg",
+          "chromeTimestamp": 1796335149.16726
+        },
+        {
+          "file": "frame-00037.jpg",
+          "chromeTimestamp": 1796335149.183927
+        },
+        {
+          "file": "frame-00038.jpg",
+          "chromeTimestamp": 1796335149.200592
+        },
+        {
+          "file": "frame-00039.jpg",
+          "chromeTimestamp": 1796335149.217259
+        },
+        {
+          "file": "frame-00040.jpg",
+          "chromeTimestamp": 1796335149.250591
+        }
+      ],
+      "samples": [
+        {
+          "dtMs": 8,
+          "scrollY": 0,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5032.5,
+              "bottom": 5345.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5359.5,
+              "bottom": 5672.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5686.6,
+              "bottom": 5999.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 6013.6,
+              "bottom": 6305.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 452.7,
+              "bottom": 531.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 567.7,
+              "bottom": 646.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 658.7,
+              "bottom": 737.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 749.7,
+              "bottom": 828.7
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4878.8,
+            "bottom": 5014.5
+          }
+        },
+        {
+          "dtMs": 113,
+          "scrollY": 0,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5032.5,
+              "bottom": 5345.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5359.5,
+              "bottom": 5672.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5686.6,
+              "bottom": 5999.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 6013.6,
+              "bottom": 6305.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 452.7,
+              "bottom": 531.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 567.7,
+              "bottom": 646.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 658.7,
+              "bottom": 737.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 749.7,
+              "bottom": 828.7
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4878.8,
+            "bottom": 5014.5
+          }
+        },
+        {
+          "dtMs": 174,
+          "scrollY": 103,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4929.5,
+              "bottom": 5242.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5256.5,
+              "bottom": 5569.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5583.6,
+              "bottom": 5896.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5910.6,
+              "bottom": 6202.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 349.7,
+              "bottom": 428.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 464.7,
+              "bottom": 543.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 555.7,
+              "bottom": 634.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 646.7,
+              "bottom": 725.7
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4775.8,
+            "bottom": 4911.5
+          }
+        },
+        {
+          "dtMs": 252,
+          "scrollY": 171,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4861.5,
+              "bottom": 5174.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5188.5,
+              "bottom": 5501.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5515.6,
+              "bottom": 5828.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5842.6,
+              "bottom": 6134.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 281.7,
+              "bottom": 360.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 396.7,
+              "bottom": 475.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 487.7,
+              "bottom": 566.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 578.7,
+              "bottom": 657.7
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4707.8,
+            "bottom": 4843.5
+          }
+        },
+        {
+          "dtMs": 322,
+          "scrollY": 186,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4846.5,
+              "bottom": 5159.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5173.5,
+              "bottom": 5486.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5500.6,
+              "bottom": 5813.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5827.6,
+              "bottom": 6119.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 266.7,
+              "bottom": 345.7
+            },
+            {
+              "opacity": 0.475855,
+              "transform": "matrix(1, 0, 0, 1, 0, 12.5795)",
+              "top": 370.3,
+              "bottom": 449.3
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 472.7,
+              "bottom": 551.7
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 563.7,
+              "bottom": 642.7
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4692.8,
+            "bottom": 4828.5
+          }
+        },
+        {
+          "dtMs": 408,
+          "scrollY": 186,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4846.5,
+              "bottom": 5159.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5173.5,
+              "bottom": 5486.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5500.6,
+              "bottom": 5813.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5827.6,
+              "bottom": 6119.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 266.7,
+              "bottom": 345.7
+            },
+            {
+              "opacity": 0.723962,
+              "transform": "matrix(1, 0, 0, 1, 0, 6.62492)",
+              "top": 364.3,
+              "bottom": 443.3
+            },
+            {
+              "opacity": 0.178564,
+              "transform": "matrix(1, 0, 0, 1, 0, 19.7145)",
+              "top": 468.4,
+              "bottom": 547.4
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 563.7,
+              "bottom": 642.7
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4692.8,
+            "bottom": 4828.5
+          }
+        },
+        {
+          "dtMs": 549,
+          "scrollY": 186,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4846.5,
+              "bottom": 5159.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5173.5,
+              "bottom": 5486.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5500.6,
+              "bottom": 5813.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5827.6,
+              "bottom": 6119.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 266.7,
+              "bottom": 345.7
+            },
+            {
+              "opacity": 0.884466,
+              "transform": "matrix(1, 0, 0, 1, 0, 2.77281)",
+              "top": 360.4,
+              "bottom": 439.4
+            },
+            {
+              "opacity": 0.603499,
+              "transform": "matrix(1, 0, 0, 1, 0, 9.51603)",
+              "top": 458.2,
+              "bottom": 537.2
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 563.7,
+              "bottom": 642.7
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4692.8,
+            "bottom": 4828.5
+          }
+        },
+        {
+          "dtMs": 648,
+          "scrollY": 186,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4846.5,
+              "bottom": 5159.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5173.5,
+              "bottom": 5486.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5500.6,
+              "bottom": 5813.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5827.6,
+              "bottom": 6119.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 266.7,
+              "bottom": 345.7
+            },
+            {
+              "opacity": 0.981197,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.451263)",
+              "top": 358.1,
+              "bottom": 437.1
+            },
+            {
+              "opacity": 0.917141,
+              "transform": "matrix(1, 0, 0, 1, 0, 1.98861)",
+              "top": 450.7,
+              "bottom": 529.7
+            },
+            {
+              "opacity": 0.70478,
+              "transform": "matrix(1, 0, 0, 1, 0, 7.08528)",
+              "top": 546.8,
+              "bottom": 625.8
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4692.8,
+            "bottom": 4828.5
+          }
+        },
+        {
+          "dtMs": 737,
+          "scrollY": 186,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4846.5,
+              "bottom": 5159.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5173.5,
+              "bottom": 5486.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5500.6,
+              "bottom": 5813.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5827.6,
+              "bottom": 6119.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 266.7,
+              "bottom": 345.7
+            },
+            {
+              "opacity": 0.996372,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.0870605)",
+              "top": 357.8,
+              "bottom": 436.8
+            },
+            {
+              "opacity": 0.975288,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.593078)",
+              "top": 449.3,
+              "bottom": 528.3
+            },
+            {
+              "opacity": 0.896425,
+              "transform": "matrix(1, 0, 0, 1, 0, 2.4858)",
+              "top": 542.2,
+              "bottom": 621.2
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4692.8,
+            "bottom": 4828.5
+          }
+        },
+        {
+          "dtMs": 828,
+          "scrollY": 186,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4846.5,
+              "bottom": 5159.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5173.5,
+              "bottom": 5486.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5500.6,
+              "bottom": 5813.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5827.6,
+              "bottom": 6119.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 266.7,
+              "bottom": 345.7
+            },
+            {
+              "opacity": 0.999602,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.00956305)",
+              "top": 357.7,
+              "bottom": 436.7
+            },
+            {
+              "opacity": 0.992878,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.170927)",
+              "top": 448.8,
+              "bottom": 527.8
+            },
+            {
+              "opacity": 0.960561,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.946538)",
+              "top": 540.6,
+              "bottom": 619.6
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4692.8,
+            "bottom": 4828.5
+          }
+        },
+        {
+          "dtMs": 924,
+          "scrollY": 186,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4846.5,
+              "bottom": 5159.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5173.5,
+              "bottom": 5486.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5500.6,
+              "bottom": 5813.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5827.6,
+              "bottom": 6119.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 266.7,
+              "bottom": 345.7
+            },
+            {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 4.90985e-07)",
+              "top": 357.7,
+              "bottom": 436.7
+            },
+            {
+              "opacity": 0.998756,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.0298507)",
+              "top": 448.7,
+              "bottom": 527.7
+            },
+            {
+              "opacity": 0.9872,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.307189)",
+              "top": 540,
+              "bottom": 619
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4692.8,
+            "bottom": 4828.5
+          }
+        },
+        {
+          "dtMs": 1045,
+          "scrollY": 186,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4846.5,
+              "bottom": 5159.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5173.5,
+              "bottom": 5486.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5500.6,
+              "bottom": 5813.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5827.6,
+              "bottom": 6119.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 266.7,
+              "bottom": 345.7
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 357.7,
+              "bottom": 436.7
+            },
+            {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 3.60407e-06)",
+              "top": 448.7,
+              "bottom": 527.7
+            },
+            {
+              "opacity": 0.998647,
+              "transform": "matrix(1, 0, 0, 1, 0, 0.0324643)",
+              "top": 539.7,
+              "bottom": 618.7
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4692.8,
+            "bottom": 4828.5
+          }
+        },
+        {
+          "dtMs": 1157,
+          "scrollY": 186,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4846.5,
+              "bottom": 5159.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5173.5,
+              "bottom": 5486.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5500.6,
+              "bottom": 5813.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5827.6,
+              "bottom": 6119.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 266.7,
+              "bottom": 345.7
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 357.7,
+              "bottom": 436.7
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 448.7,
+              "bottom": 527.7
+            },
+            {
+              "opacity": 0.999999,
+              "transform": "matrix(1, 0, 0, 1, 0, 1.29897e-05)",
+              "top": 539.7,
+              "bottom": 618.7
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4692.8,
+            "bottom": 4828.5
+          }
+        },
+        {
+          "dtMs": 1252,
+          "scrollY": 186,
+          "dossiers": [
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 4846.5,
+              "bottom": 5159.5
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5173.5,
+              "bottom": 5486.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5500.6,
+              "bottom": 5813.6
+            },
+            {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 24)",
+              "top": 5827.6,
+              "bottom": 6119.1
+            }
+          ],
+          "stats": [
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 266.7,
+              "bottom": 345.7
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 357.7,
+              "bottom": 436.7
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 448.7,
+              "bottom": 527.7
+            },
+            {
+              "opacity": 1,
+              "transform": "none",
+              "top": 539.7,
+              "bottom": 618.7
+            }
+          ],
+          "sectionHead": {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 24)",
+            "top": 4692.8,
+            "bottom": 4828.5
+          }
+        }
+      ]
+    }
+  ]
+}

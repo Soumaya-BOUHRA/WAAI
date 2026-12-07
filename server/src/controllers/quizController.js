@@ -2,6 +2,7 @@ import Quiz from '../models/Quiz.js';
 import QuizAttempt from '../models/QuizAttempt.js';
 import { ApiError } from '../utils/ApiError.js';
 import { asyncHandler } from '../utils/asyncHandler.js';
+import { syncAchievements } from '../services/progressService.js';
 
 function quizSummary(quiz) {
   return {
@@ -121,6 +122,8 @@ export const submitAttempt = asyncHandler(async (req, res) => {
     score,
   });
 
+  const newAchievements = await syncAchievements(req.user);
+
   res.status(201).json({
     success: true,
     data: {
@@ -128,6 +131,7 @@ export const submitAttempt = asyncHandler(async (req, res) => {
       quiz: quizSummary(quiz),
       score,
       results,
+      newAchievements,
     },
   });
 });

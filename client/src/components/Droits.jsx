@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { cnieSteps, droits } from '../data'
-import { useUI } from '../ui'
+import { Reveal } from '../ui'
+import { useUI } from '../ui-hooks'
 import Icon from './Icon'
 
 export default function Droits() {
@@ -23,7 +24,7 @@ export default function Droits() {
   const done = checked.filter(Boolean).length
 
   return (
-    <div id="droits">
+    <Reveal id="droits" className="droits" delay={120}>
       <div className="kicker">06 • Droits & Démarches</div>
       <h2 className="droits-title">
         Tes droits, <span>en pratique</span>
@@ -86,6 +87,6 @@ export default function Droits() {
           {done === cnieSteps.length ? ' — Dossier prêt !' : ''}
         </p>
       </div>
-    </div>
+    </Reveal>
   )
 }

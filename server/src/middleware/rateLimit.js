@@ -45,3 +45,9 @@ export const quizAttemptLimiter = jsonLimiter({
   message: 'Trop de tentatives de quiz. Réessaie dans quelques minutes.',
   keyGenerator: (req) => req.user?.id || 'anonymous',
 });
+
+export const feedbackLimiter = jsonLimiter({
+  windowMs: 15 * 60 * 1000,
+  limit: 20,
+  message: 'Trop de signalements. Réessaie dans quelques minutes.',
+});

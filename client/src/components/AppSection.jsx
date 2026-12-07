@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { LOGO_URL } from '../data'
-import { Reveal, scrollToId, useUI } from '../ui'
+import { Reveal } from '../ui'
+import { scrollToId, useUI } from '../ui-hooks'
 import Icon from './Icon'
 
 export default function AppSection() {

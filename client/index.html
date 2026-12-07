@@ -9,6 +9,19 @@
       content="WAAI وعي — Plateforme marocaine indépendante d'éducation citoyenne. Comprendre, vérifier, participer."
     />
     <meta name="theme-color" content="#082a58" />
+    <script>
+      (function () {
+        try {
+          var theme = window.localStorage.getItem('waai-theme')
+          if (theme === 'dark' || theme === 'light') {
+            document.documentElement.setAttribute('data-theme', theme)
+            document.documentElement.style.colorScheme = theme
+          }
+        } catch (error) {
+          /* stockage indisponible */
+        }
+      })()
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link

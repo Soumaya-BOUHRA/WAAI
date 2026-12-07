@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { quizData } from '../data'
-import { useUI } from '../ui'
+import { Reveal } from '../ui'
+import { useUI } from '../ui-hooks'
 import Icon from './Icon'
 
 const letters = ['A', 'B', 'C', 'D']
@@ -45,7 +46,7 @@ export default function Quiz() {
         : `En apprentissage • ${score}/5`
 
   return (
-    <div className="quiz">
+    <Reveal className="quiz">
       <div className="kicker">05 • Esprit critique</div>
       <h2 className="quiz-title">
         Quiz WAAI <Icon name="brain" size={26} />
@@ -64,7 +65,7 @@ export default function Quiz() {
             </span>
           </div>
           <div className="qprog">
-            <i style={{ width: `${((qi + 1) / quizData.length) * 100}%` }} />
+            <i style={{ '--progress': (qi + 1) / quizData.length }} />
           </div>
 
           <h3 className="qtext">{current.q}</h3>
@@ -86,7 +87,22 @@ export default function Quiz() {
             })}
           </div>
 
-          <p className="qfeedback">{answered ? current.exp : '\u00A0'}</p>
+          {answered ? (
+            <p
+              key={qi}
+              className={`qfeedback ${picked === current.good ? 'is-good' : 'is-bad'}`}
+            >
+              <Icon
+                name={picked === current.good ? 'check' : 'x'}
+                size={15}
+              />
+              <span>{current.exp}</span>
+            </p>
+          ) : (
+            <p className="qfeedback" aria-hidden="true">
+              {'\u00A0'}
+            </p>
+          )}
 
           {answered && (
             <button className="btn btn-navy full" onClick={next}>
@@ -122,6 +138,6 @@ export default function Quiz() {
           </div>
         </div>
       )}
-    </div>
+    </Reveal>
   )
 }

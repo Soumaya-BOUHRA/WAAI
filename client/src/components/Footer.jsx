@@ -1,12 +1,8 @@
-import { scrollToId, useUI } from '../ui'
+import { Link } from '../router'
+import { useUI } from '../ui-hooks'
 
 export default function Footer() {
   const { notify } = useUI()
-
-  const link = (id) => (e) => {
-    e.preventDefault()
-    scrollToId(id)
-  }
 
   return (
     <footer>
@@ -18,30 +14,22 @@ export default function Footer() {
             expliquons, nous vérifions, nous relions — nous ne faisons campagne
             pour personne.
           </p>
-          <p className="foot-ar">اللقاح الفعّال هو وعي الناس</p>
+          <p className="foot-ar">اللقاح الفعّال هو وعي الناس !</p>
         </div>
         <div>
           <b>Explorer</b>
           <br />
-          <a href="#institutions" onClick={link('institutions')}>
-            Institutions
-          </a>
+          <Link to="/institutions">Institutions</Link>
           <br />
-          <a href="#verifier" onClick={link('verifier')}>
-            Fact-check
-          </a>
+          <Link to="/communaute">Communauté</Link>
           <br />
-          <a href="#droits" onClick={link('droits')}>
-            Droits & Démarches
-          </a>
+          <Link to="/accueil#verifier">Fact-check</Link>
           <br />
-          <a href="#dossiers" onClick={link('dossiers')}>
-            Dossiers
-          </a>
+          <Link to="/accueil#droits">Droits &amp; Démarches</Link>
           <br />
-          <a href="#lecons" onClick={link('lecons')}>
-            Leçons publiées
-          </a>
+          <Link to="/accueil#dossiers">Dossiers</Link>
+          <br />
+          <Link to="/accueil#lecons">Leçons publiées</Link>
         </div>
         <div>
           <b>Principes</b>
@@ -54,9 +42,7 @@ export default function Footer() {
           <br />
           Respect du débat
           <br />
-          <a href="#methodologie" onClick={link('methodologie')}>
-            Méthodologie & transparence
-          </a>
+          <Link to="/accueil#methodologie">Méthodologie &amp; transparence</Link>
         </div>
         <div>
           <b>Contact</b>

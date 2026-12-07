@@ -52,14 +52,37 @@ export function clipAtWord(value, maxChars) {
   return `${(lastSpace > maxChars * 0.6 ? sliced.slice(0, lastSpace) : sliced).trimEnd()}…`;
 }
 
+function splitName(user) {
+  const full = typeof user.name === 'string' ? user.name.trim() : '';
+  const parts = full.split(/\s+/).filter(Boolean);
+  return {
+    firstName: parts[0] || '',
+    lastName: parts.slice(1).join(' '),
+  };
+}
+
 export function publicUser(user) {
+  const fallback = splitName(user);
+
   return {
     id: user._id.toString(),
     name: user.name,
+    firstName: user.firstName || fallback.firstName,
+    lastName: user.lastName || fallback.lastName,
     displayName: user.displayName,
     email: user.email,
     role: user.role,
     language: user.language,
+    provider: user.provider || 'local',
+    avatarUrl: user.avatarUrl || '',
+    bio: user.bio || '',
     createdAt: user.createdAt,
+    lastLoginAt: user.lastLoginAt || null,
+    stats: {
+      favorites: Array.isArray(user.favorites) ? user.favorites.length : 0,
+      completedLessons: Array.isArray(user.completedLessons)
+        ? user.completedLessons.length
+        : 0,
+    },
   };
 }

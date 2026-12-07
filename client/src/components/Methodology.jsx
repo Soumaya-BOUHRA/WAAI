@@ -46,7 +46,7 @@ export default function Methodology() {
     <section className="section" id="methodologie">
       <Reveal className="sec-head">
         <div>
-          <div className="kicker">Méthodologie</div>
+          <div className="kicker">05 • Méthodologie</div>
           <h2>
             Méthodologie et <span>transparence</span>
           </h2>
@@ -56,11 +56,26 @@ export default function Methodology() {
         </div>
       </Reveal>
 
+      <Reveal className="method-trust">
+        <span>
+          <Icon name="link" size={18} /> Sources citées
+        </span>
+        <span>
+          <Icon name="shield" size={18} /> Aucune affiliation politique
+        </span>
+        <span>
+          <Icon name="globe" size={18} /> Bilingue français / arabe
+        </span>
+        <span>
+          <Icon name="refresh" size={18} /> Corrections visibles
+        </span>
+      </Reveal>
+
       <div className="method-grid">
         {principles.map((principle, i) => (
           <Reveal
             key={principle.title}
-            delay={(i % 3) * 70}
+            delay={(i % 3) * 120}
             className="method-card"
           >
             <span className="method-icon">

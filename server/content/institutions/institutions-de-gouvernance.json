@@ -1,0 +1,105 @@
+{
+  "slug": "institutions-de-gouvernance",
+  "kind": "family",
+  "parent": null,
+  "order": 6,
+  "icon": "shield",
+  "name": {
+    "fr": "Institutions de gouvernance",
+    "ar": "مؤسسات الحكامة"
+  },
+  "tagline": {
+    "fr": "Des institutions spécialisées qui régulent, protègent des droits, produisent des données ou luttent contre la corruption.",
+    "ar": "مؤسسات متخصصة تنظم وتحمي الحقوق وتنتج المعطيات أو تكافح الفساد."
+  },
+  "definition": {
+    "fr": "Cette famille regroupe plusieurs institutions publiques spécialisées. Elles ne font pas partie des trois pouvoirs classiques, mais exercent des missions de régulation, de protection, de contrôle ou de production de connaissances. Leur création et leurs compétences sont fixées par la loi.",
+    "ar": "تضم هذه العائلة عدة مؤسسات عمومية متخصصة. لا تنتمي إلى السلط الثلاث الكلاسيكية، لكنها تمارس مهام التنظيم أو الحماية أو المراقبة أو إنتاج المعرفة. ويحدد القانون إنشاءها واختصاصاتها."
+  },
+  "role": {
+    "fr": "Les institutions de gouvernance produisent des avis, des rapports ou des données, et peuvent exercer des pouvoirs de régulation dans leur domaine. Elles contribuent à la transparence et au débat public. Chaque institution a un mandat propre et des limites fixées par son texte fondateur.",
+    "ar": "تنتج مؤسسات الحكامة آراءً أو تقارير أو معطيات، ويمكنها ممارسة سلط تنظيمية في مجالها. وتساهم في الشفافية والنقاش العام. ولكل مؤسسة اختصاص ذاتي وحدود يحددها نصها المؤسس."
+  },
+  "stakes": {
+    "fr": "Ces institutions sont des sources utiles pour comprendre des sujets comme les droits humains, l’audiovisuel, la monnaie, la lutte contre la corruption ou les statistiques. Les enjeux portent sur leur indépendance, la publicité de leurs travaux et l’usage rigoureux de leurs données.",
+    "ar": "تُعد هذه المؤسسات مصادر مفيدة لفهم مواضيع مثل حقوق الإنسان، والسمعي البصري، والعملة، ومكافحة الفساد، والإحصاء. وتتعلق الرهانات باستقلالها، وعلنية أعمالها، والاستخدام الدقيق لمعطياتها."
+  },
+  "limits": {
+    "fr": "Chaque institution intervient uniquement dans son domaine de compétence. Elle ne remplace ni le Parlement, ni le Gouvernement, ni la Justice. Ses décisions ou recommandations peuvent être encadrées par des procédures et des voies de recours prévues par la loi.",
+    "ar": "تتدخل كل مؤسسة فقط في مجال اختصاصها. ولا تحل محل البرلمان ولا الحكومة ولا القضاء. ويمكن أن تخضع قراراتها أو توصياتها لإجراءات وسبل طعن يحددها القانون."
+  },
+  "topics": [
+    {
+      "slug": "droits-humains",
+      "label": {
+        "fr": "Droits humains",
+        "ar": "حقوق الإنسان"
+      },
+      "body": {
+        "fr": "Certaines institutions sont chargées de suivre la situation des droits humains, de formuler des recommandations et de contribuer à leur protection. Leur action s’appuie sur des textes nationaux et internationaux et sur des rapports publics.",
+        "ar": "تُكلف بعض المؤسسات بتتبع وضع حقوق الإنسان، وتقديم توصيات، والمساهمة في حمايتها. ويستند عملها إلى نصوص وطنية ودولية وإلى تقارير علنية."
+      },
+      "sources": []
+    },
+    {
+      "slug": "donnees-officielles",
+      "label": {
+        "fr": "Données officielles",
+        "ar": "المعطيات الرسمية"
+      },
+      "body": {
+        "fr": "Les données statistiques officielles aident à décrire la population, l’emploi, l’économie ou les conditions de vie. Elles doivent être lues avec leur définition, leur période et leur méthode de production. Une donnée sans contexte peut être mal interprétée.",
+        "ar": "تساعد المعطيات الإحصائية الرسمية على وصف السكان والتشغيل والاقتصاد وظروف العيش. وينبغي قراءتها مع تعريفها وفترتها ومنهجية إنتاجها. وقد يُساء تفسير معطى دون سياق."
+      },
+      "sources": []
+    },
+    {
+      "slug": "anti-corruption",
+      "label": {
+        "fr": "Anti-corruption",
+        "ar": "مكافحة الفساد"
+      },
+      "body": {
+        "fr": "Les institutions de lutte contre la corruption peuvent recevoir des signalements, produire des rapports et recommander des mesures de prévention. Leur efficacité dépend des garanties d’indépendance, de la protection des signalants et de la suite donnée aux dossiers.",
+        "ar": "يمكن لمؤسسات مكافحة الفساد تلقي التبليغات وإنتاج تقارير والتوصية بتدابير وقائية. وتتوقف نجاعتها على ضمانات الاستقلال وحماية المبلغين ومآل الملفات."
+      },
+      "sources": []
+    }
+  ],
+  "reality": {
+    "findings": [],
+    "viewpoints": [],
+    "note": {
+      "fr": "",
+      "ar": ""
+    }
+  },
+  "keyTerms": [
+    {
+      "term": {
+        "fr": "Régulation",
+        "ar": "التنظيم"
+      },
+      "meaning": {
+        "fr": "Action d’encadrer un secteur selon des règles et des standards.",
+        "ar": "عمل تأطير قطاع وفق قواعد ومعايير."
+      }
+    },
+    {
+      "term": {
+        "fr": "Recommandation",
+        "ar": "توصية"
+      },
+      "meaning": {
+        "fr": "Avis proposant une orientation sans nécessairement avoir force obligatoire.",
+        "ar": "رأي يقترح توجيهاً دون أن يكون ملزماً بالضرورة."
+      }
+    }
+  ],
+  "sources": [],
+  "related": ["cndh", "haca", "bank-al-maghrib", "inpplc", "hcp"],
+  "lessons": ["institutions-publiques-reperes"],
+  "needsReview": true,
+  "lastReviewedAt": null,
+  "status": "published"
+}
