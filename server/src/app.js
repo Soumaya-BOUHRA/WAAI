@@ -1,3 +1,4 @@
+
 import express from 'express';
 import helmet from 'helmet';
 import cors from 'cors';
@@ -5,6 +6,7 @@ import { env, isProduction } from './config/env.js';
 import { connectDB } from './config/db.js';
 import { asyncHandler } from './utils/asyncHandler.js';
 import { errorHandler, notFound } from './middleware/error.js';
+
 import healthRoutes from './routes/healthRoutes.js';
 import authRoutes from './routes/authRoutes.js';
 import lessonRoutes from './routes/lessonRoutes.js';
@@ -25,6 +27,7 @@ const allowedOrigins = new Set(env.CLIENT_URLS);
 const localDevOrigin = /^https?:\/\/(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/;
 
 app.use(helmet());
+
 app.use(
   cors({
     origin(origin, callback) {
@@ -46,7 +49,24 @@ app.use(
     credentials: false,
   }),
 );
+
 app.use(express.json({ limit: '100kb' }));
+
+// Route racine
+app.get('/', (_req, res) => {
+  res.status(200).json({
+    success: true,
+    message: 'WAAI API is running successfully 🚀',
+    version: '1.0.0',
+    endpoints: {
+      health: '/api/health',
+      auth: '/api/auth',
+      lessons: '/api/lessons',
+      institutions: '/api/institutions',
+      assistant: '/api/assistant',
+    },
+  });
+});
 
 app.use('/api/health', healthRoutes);
 
@@ -54,6 +74,7 @@ const ensureDatabase = asyncHandler(async (_req, _res, next) => {
   await connectDB();
   next();
 });
+
 app.use('/api', ensureDatabase);
 
 app.use('/api/auth', authRoutes);
@@ -70,3 +91,4 @@ app.use(notFound);
 app.use(errorHandler);
 
 export default app;
+
